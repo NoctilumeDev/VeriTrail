@@ -12195,3 +12195,24 @@ human+AI全项目检查。
   README默认可见区出现，不改变workflow、runtime、tests、oracle或doc467/doc468/doc469。
 - 当前为`READER_VISIBLE_PUBLIC_PROJECTION_CORRECTION_CANDIDATE_NOT_QUALIFIED`。完整资格链闭合后仍须从新exact main独立建立
   implementation qualification recovery；不得直接冻结doc467或启动public Review、外部开源系统集成、R2–R6及R1后全项目检查。
+
+## R1 global composition authority private implementation资格恢复（2026-11-29）
+
+- PR #535已经把[文档470](470-r1-global-composition-ci-budget-correction-reader-visible-public-projection-correction.md)精确合入
+  `main@8bb738eb00ef7184ed08947f2437424423f11097`；original/exact-main Public CI与Browser Smoke均attempt 1 SUCCESS。
+- fresh README/doc467/doc468/doc469/doc470 Render与AGENTS/milestones raw observations各有唯一qualifying PASS；doc467 formal #1–#3的
+  HTTP 503 / PARTIAL / ERROR / UNKNOWN、旧root stale identity及全部setup history按原identity保留。
+- independent reconciliation、179-artifact finite closeout与post-closeout integrity SHA-256分别为
+  `92fb683ae96a984e91d36f68be76fd92780f9910f59e826c4c4cc7d72be8c61b`、
+  `1b087c5adbc2096c56f0e0a3d8976ad772d4f8e5efbb305c5f51c706e369e7e0`与
+  `ded6f47e910fc760b023c90b6b1e4605c8ffb1321cf13817cd6838dcd2eef8be`。因此doc468 bounded CI correction和reader-visible
+  projection已经资格化，doc467仍未资格化、未冻结。
+- 当前exact main中的private source/test与PR #532候选逐字节相同，SHA-256分别为
+  `ed2cb31b5186aa71bb0da0fc6f02fc4d20e90888ae81376cc4e3a036ccccc9bf`与
+  `1a70d1fc6b1a4a0911390766871ddb19adc21ab09177d7e2c2c7f5a3d6686352`；后继提交没有改变这两份产品字节。
+- fresh CONTROL LOOP建立
+  [文档471](471-r1-global-composition-authority-private-implementation-qualification-recovery-publication.md)。当前仅为
+  `QUALIFICATION_RECOVERY_PUBLICATION_CANDIDATE_NOT_QUALIFIED`；完整资格链闭合后最多使doc467成为
+  `IMPLEMENTATION_CANDIDATE / EXACT_MAIN_VERIFIED / READBACK_QUALIFIED / NOT_FROZEN`。
+- 之后仍须返回CONTROL LOOP另建独立docs-only implementation freeze publication；不得直接启动public Review、外部开源系统集成、
+  R2–R6或R1后的human+AI全项目检查。
