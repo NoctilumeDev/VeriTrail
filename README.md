@@ -15,49 +15,27 @@ AI说任务完成了。**但是，凭什么相信？**
 
 源码审查辅助、运行与测试证据采集、验证调度仍处于不同研究或开发阶段，具体进度见[扩展构想与研究状态](#系统家族与未来边界)。
 
-当前R1边界：PR #537已经把
-[private implementation freeze publication](docs/472-r1-global-composition-authority-private-implementation-freeze-publication.md)
-从base `2afa791093c0f2e8cb7f4ef2645767abad421180`、head `2155c3a886bd4de4051d87a3d3a1ea800ba90901`精确合入
-`main@301bfc293685832c458a740448883d78914ac5a2`，tree `1c2b6a15fb0cbe4226666c15a5ab937c38495d1c`。original Public CI
-`46213169902`、exact-main Public CI `46217920464`与Browser Smoke `46217920419`均attempt 1 SUCCESS
-（15/15、15/15、1/1），没有rerun。
+当前R1边界：PR #542已经把
+[terminal-readiness current-state audit successor](docs/477-r1-terminal-readiness-current-state-audit-successor.md)从
+`base=3d03e580… / head=7cc89463… / tree=f2f72b0c…`精确合入
+`main@cd0d381a2807f305c5b50854deb491a9ee61ee2f`。original Public CI `46293846797`、exact-main Public CI
+`46299769447`与Browser Smoke `46299769375`均attempt 1 SUCCESS（15/15、15/15、1/1），没有rerun。
 
-fresh detached installed-product world只认该exact main。README/doc472等目标各有唯一qualifying observation；independent reconciliation、
-163-artifact finite closeout与post-closeout integrity SHA-256分别为
-`d9d3e1b0db59a8bd5c9f40ca50d120cae063f2052e1b5680c8e93d7c77389fd0`、
-`2262a909820aceb06f96cef942a1248e78470ceec0a7e371fe8f6e7b687d1b81`与
-`d5da42b29d890125021e561ea2cb8ae96c2f1eb2c8dddd132a00898d89c917fe`。因此
-`R1_GLOBAL_COMPOSITION_AUTHORITY_PRIVATE_IMPLEMENTATION_FROZEN`已经生效；PR #532的CANCELLED/FAILURE/SKIPPED链、后继
-HTTP 503/PARTIAL/ERROR/UNKNOWN、proof-facility与setup failures仍保持原identity。
-
-PR #538已经把
-[R1 terminal readiness current-state audit](docs/473-r1-terminal-readiness-current-state-audit.md)精确合入
-`main@7222f77751d2f650d7b1eb08549974f598056006`；original/exact-main Public CI与Browser Smoke均attempt 1 SUCCESS。
-fresh milestones Render却以`PARTIAL / CONTENT_TRUNCATED`正确fail closed，因此doc473保持
-`MERGED / EXACT_MAIN_DUAL_GATES_PASS / READBACK_NOT_QUALIFIED / NOT_QUALIFIED_HISTORY`。
-
-后继readback-target correction候选PR #539虽完成本地资格，但original Public CI `46245999048` attempt 1的
-`Review Attention optimized on Python 3.10` hosted runner失联，run结论为`FAILURE`；PR已关闭且未合并，没有rerun，底层原因仍为
-`UNKNOWN`。PR #540随后把独立
-[original-gate failure-boundary audit](docs/475-r1-terminal-readback-target-correction-original-gate-failure-boundary-audit.md)精确合入
-`main@cc3577ff0f40d8d5d7252d9d4a596af0d583ff4b`；original/exact-main Public CI与Browser Smoke均attempt 1 SUCCESS，fresh
-README/doc473/doc475 Render与AGENTS/milestones raw/API/Git observations各有唯一qualifying PASS。doc475因此是
-`ORIGINAL_GATE_FAILURE_BOUNDARY_AUDITED / QUALIFIED_HISTORY`；doc473与doc474仍不被回填。
-
-PR #541已经把独立versioned
-[readback-target correction successor](docs/476-r1-terminal-readiness-current-state-audit-readback-target-correction-successor.md)精确合入
-`main@3d03e580c842c2f3ffd1ec3b306d8cc517cb29c3`，tree `36c71f5c82954611ead86838177f88f8a0c6076f`；original Public CI
-`46262779325`、exact-main Public CI `46267165801`与Browser Smoke `46267165835`均attempt 1 SUCCESS
-（15/15、15/15、1/1），没有rerun。fresh README/doc473/doc475/doc476 Render与AGENTS/milestones raw/API/Git observations各有唯一
-qualifying PASS；independent reconciliation、155-artifact finite closeout与post-closeout integrity也全部成立。因此doc476现在是
-`READBACK_TARGET_CORRECTION_SUCCESSOR_AUDITED / QUALIFIED_HISTORY`；doc473/doc474仍不被回填。
+fresh README/doc473/doc475/doc476/doc477 Render与AGENTS/milestones raw/API/Git observations各有唯一qualifying PASS；independent
+reconciliation、152-artifact finite closeout与post-closeout integrity SHA-256分别为
+`b02dec7ac0265dcf73fc589c460e90f06762a0dca55df1c1955a3a22f9e1a85b`、
+`8d3a78f1a9bf9d09dbbdbee074c22722bee6a22e71a75a17073d6ecf3c1cdcba`与
+`5ba71c7d74d0d036a172c5a88537922aa507cb97199aba7cc5d78c98312c733e`。因此doc477现在是
+`R1_TERMINAL_READINESS_CURRENT_STATE_AUDITED / QUALIFIED_HISTORY`。doc473/doc474与PR #539失败world继续不被回填；PR #542
+README diagnostic #1的HTTP 503/PARTIAL及全部setup failure也保持原identity。
 
 fresh CONTROL LOOP从该新exact main建立
-[terminal-readiness current-state audit successor](docs/477-r1-terminal-readiness-current-state-audit-successor.md)。独立审计再次确认private R1
-0.1 proof已经冻结，但terminal contract仍不存在，`docs/project-state.md`仍是旧投影，post-R1入口仍未授权；public Review产品与R6发行能力
-不属于R1 0.1 terminal denominator。当前仅为
-`R1_TERMINAL_READINESS_CURRENT_STATE_AUDIT_SUCCESSOR_CANDIDATE_NOT_QUALIFIED`。本文自己的完整资格链闭合前，terminal contract、public
-state、post-R1入口、public Review、外部开源系统集成、R2–R6与R1后的全项目检查继续未启动、未授权。
+[R1 terminal closure与public-state contract 0.1](docs/478-r1-terminal-closure-and-public-state-contract.md)，并把
+[当前项目状态公开投影](docs/project-state.md)版本化为1.0 candidate。当前仅为
+`R1_TERMINAL_CLOSURE_PUBLIC_STATE_CONTRACT_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN /
+R1_PROJECT_STATE_PUBLIC_PROJECTION_1_0_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN / R1_0_1_TERMINAL_NOT_CLOSED`。
+只有本文自己的完整资格链闭合后，R1 terminal closure与current public state才生效；public Review、外部开源系统集成、post-R1
+benchmark、R2–R6及R1后的全项目human+AI复核继续未启动。
 
 PR #472已使[same-attempt DerivationEvidence continuity private implementation](docs/411-r1-same-attempt-derivation-evidence-continuity-private-implementation-freeze-publication.md)
 完成原始门、保护合并、exact-main双门、fresh installed-product读回与独立reconciliation，所以该有界private

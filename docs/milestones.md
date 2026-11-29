@@ -12337,3 +12337,34 @@ human+AI全项目检查。
 - 当前只能记录`R1_TERMINAL_READINESS_CURRENT_STATE_AUDIT_SUCCESSOR_CANDIDATE_NOT_QUALIFIED`。doc477完整资格链闭合后最多成为
   `R1_TERMINAL_READINESS_CURRENT_STATE_AUDITED / QUALIFIED_HISTORY`；随后必须返回CONTROL LOOP另建docs-only terminal
   closure/public-state contract，不得直接启动public Review、post-R1 benchmark、外部集成、R2–R6或全项目检查。
+
+## R1 terminal closure与public-state contract 0.1（2026-11-30）
+
+- PR #542已经把[文档477](477-r1-terminal-readiness-current-state-audit-successor.md)从
+  `base=3d03e580… / head=7cc89463… / tree=f2f72b0c…`精确合入
+  `main@cd0d381a2807f305c5b50854deb491a9ee61ee2f`。original/exact-main Public CI与Browser Smoke均attempt 1 SUCCESS
+  （15/15、15/15、1/1），没有rerun。
+- fresh README/doc473/doc475/doc476/doc477 Render与AGENTS/milestones raw/API/Git observations各有唯一qualifying PASS；independent
+  reconciliation、152-artifact finite closeout与post-closeout integrity SHA-256分别为
+  `b02dec7ac0265dcf73fc589c460e90f06762a0dca55df1c1955a3a22f9e1a85b`、
+  `8d3a78f1a9bf9d09dbbdbee074c22722bee6a22e71a75a17073d6ecf3c1cdcba`与
+  `5ba71c7d74d0d036a172c5a88537922aa507cb97199aba7cc5d78c98312c733e`。
+- README diagnostic #1的HTTP 503/PARTIAL、worktree registration/attach cap、source-shape、PowerShell、wildcard、runner-help及其他
+  setup failure全部按原identity保留。因此doc477现在是`R1_TERMINAL_READINESS_CURRENT_STATE_AUDITED / QUALIFIED_HISTORY`；doc473、
+  doc474、PR #539与lower `UNKNOWN`不被回填。
+- fresh CONTROL LOOP建立[文档478](478-r1-terminal-closure-and-public-state-contract.md)，并把
+  [current project state](project-state.md)版本化为1.0 candidate。当前只允许：
+
+  ```text
+  R1_TERMINAL_CLOSURE_PUBLIC_STATE_CONTRACT_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_1_0_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  R1_0_1_TERMINAL_NOT_CLOSED
+  POST_R1_ENTRY_NOT_STARTED_REQUIRES_FRESH_CONTROL_LOOP
+  R1_PUBLIC_REVIEW_PRODUCT_NOT_STARTED_NOT_REQUIRED_FOR_R1_0_1
+  EXTERNAL_OSS_INTEGRATION_NOT_STARTED
+  POST_R1_HUMAN_AI_GLOBAL_REVIEW_NOT_STARTED
+  R2_R6_NOT_STARTED
+  ```
+
+- doc478完整资格链闭合后才使`R1_0_1_TERMINAL_CLOSED`、terminal contract frozen与projection 1.0 frozen/current生效；随后R1停止，
+  不在同一资格链中启动post-R1 benchmark、外部开源集成、public Review、全项目复核或R2–R6。
