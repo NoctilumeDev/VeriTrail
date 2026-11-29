@@ -30,11 +30,19 @@ fresh detached installed-product world只认该exact main。README/doc472等目�
 `R1_GLOBAL_COMPOSITION_AUTHORITY_PRIVATE_IMPLEMENTATION_FROZEN`已经生效；PR #532的CANCELLED/FAILURE/SKIPPED链、后继
 HTTP 503/PARTIAL/ERROR/UNKNOWN、proof-facility与setup failures仍保持原identity。
 
-fresh CONTROL LOOP现建立独立docs-only
-[R1 terminal readiness current-state audit](docs/473-r1-terminal-readiness-current-state-audit.md)。它确认private R1 0.1 proof已经冻结，但
-terminal contract尚不存在，`docs/project-state.md`仍是global composition之前的0.8公开投影，post-R1入口因此仍未获授权；同时R1 0.1
-合同并未要求把public Review产品或R6发行能力塞进R1。当前仅为
-`R1_TERMINAL_READINESS_CURRENT_STATE_AUDIT_CANDIDATE_NOT_QUALIFIED`。public Review、外部开源系统集成、R2–R6与R1后的全项目检查继续未启动、未授权。
+PR #538已经把
+[R1 terminal readiness current-state audit](docs/473-r1-terminal-readiness-current-state-audit.md)精确合入
+`main@7222f77751d2f650d7b1eb08549974f598056006`；original/exact-main Public CI与Browser Smoke均attempt 1 SUCCESS。
+fresh milestones Render却以`PARTIAL / CONTENT_TRUNCATED`正确fail closed，因此doc473保持
+`MERGED / EXACT_MAIN_DUAL_GATES_PASS / READBACK_NOT_QUALIFIED / NOT_QUALIFIED_HISTORY`。
+
+后继readback-target correction候选PR #539虽完成本地资格，但original Public CI `46245999048` attempt 1的
+`Review Attention optimized on Python 3.10` hosted runner失联，run结论为`FAILURE`；PR已关闭且未合并，没有rerun，底层原因仍为
+`UNKNOWN`。fresh CONTROL LOOP只建立独立docs-only
+[original-gate failure-boundary audit](docs/475-r1-terminal-readback-target-correction-original-gate-failure-boundary-audit.md)。当前仅为
+`R1_TERMINAL_READINESS_READBACK_TARGET_CORRECTION_ORIGINAL_GATE_FAILURE_BOUNDARY_AUDIT_CANDIDATE_NOT_QUALIFIED`；doc474仍是
+`CLOSED_UNMERGED / ORIGINAL_GATE_FAILED / NOT_QUALIFIED`。terminal contract、public state、post-R1入口、public Review、外部开源系统集成、
+R2–R6与R1后的全项目检查继续未启动、未授权。
 
 PR #472已使[same-attempt DerivationEvidence continuity private implementation](docs/411-r1-same-attempt-derivation-evidence-continuity-private-implementation-freeze-publication.md)
 完成原始门、保护合并、exact-main双门、fresh installed-product读回与独立reconciliation，所以该有界private
