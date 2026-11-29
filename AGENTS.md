@@ -11285,3 +11285,36 @@ R2_R6_NOT_STARTED
 doc471只允许README、AGENTS、doc471与milestones。它自己的完整资格链闭合后最多使doc467成为
 `IMPLEMENTATION_CANDIDATE / EXACT_MAIN_VERIFIED / READBACK_QUALIFIED / NOT_FROZEN`；随后必须返回CONTROL LOOP另建独立docs-only
 freeze publication。不得从本文直接启动public Review、外部开源系统集成、R2–R6或R1后的human+AI全项目检查。
+
+### R1 global composition authority private implementation冻结发布候选
+
+PR #536已经把doc471从base `8bb738eb00ef7184ed08947f2437424423f11097`、head
+`91856b3669eb5f6bf3f0e1a42f1cfa658e327c4e`精确合入`main@2afa791093c0f2e8cb7f4ef2645767abad421180`，tree
+`bb64a164dcf34bf51c6c5bfd90925a50f07cb2cd`。original Public CI `46201965669`、exact-main Public CI
+`46206108792`与Browser Smoke `46206108703`均attempt 1 SUCCESS（15/15、15/15、1/1），没有rerun。
+
+fresh README/doc467/doc468/doc469/doc470/doc471 Render与AGENTS/milestones/private source/focused test raw-byte observation各有唯一
+qualifying PASS。independent reconciliation、191-artifact finite closeout与post-closeout integrity SHA-256分别为
+`62ce3fb3c23c9bc0a7d9c55193cb0e6abe66621454b1be45be80ef88b5a5464e`、
+`826efd9a779e6ad5ab3a223a921c10c3a4936ac6edadcad5d289e7cbcb207403`与
+`859e710192e270d9bfdf7fca16285105c0c0e77333553782a6b38b8a655c014f`。因此doc467现在最多是
+`IMPLEMENTATION_CANDIDATE / EXACT_MAIN_VERIFIED / READBACK_QUALIFIED / NOT_FROZEN`。README diagnostic #1的plan ID超长、
+proof-facility correction记录转录错误、attachment cap、PowerShell与Windows wildcard等setup failures，以及所有更早首败继续保留。
+
+fresh CONTROL LOOP建立
+[文档472](docs/472-r1-global-composition-authority-private-implementation-freeze-publication.md)。当前只能记录：
+
+```text
+R1_GLOBAL_COMPOSITION_AUTHORITY_CONTRACT_FROZEN
+R1_GLOBAL_COMPOSITION_AUTHORITY_PRIVATE_IMPLEMENTATION_ALLOWED
+R1_GLOBAL_COMPOSITION_AUTHORITY_PRIVATE_IMPLEMENTATION_CANDIDATE_EXACT_MAIN_VERIFIED_READBACK_QUALIFIED_NOT_FROZEN
+R1_GLOBAL_COMPOSITION_AUTHORITY_PRIVATE_IMPLEMENTATION_QUALIFICATION_RECOVERY_PUBLICATION_QUALIFIED_HISTORY
+R1_GLOBAL_COMPOSITION_AUTHORITY_PRIVATE_IMPLEMENTATION_FREEZE_PUBLICATION_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+R1_PUBLIC_REVIEW_PRODUCT_NOT_STARTED
+R2_R6_NOT_STARTED
+```
+
+doc472只允许README、AGENTS、doc472与milestones。它自己的local/original PR/protected merge/new exact-main双门、fresh anonymous
+installed-product readback、independent reconciliation与finite closeout全部成立后，才使
+`R1_GLOBAL_COMPOSITION_AUTHORITY_PRIVATE_IMPLEMENTATION_FROZEN`生效。随后必须返回CONTROL LOOP重新审计剩余R1；不得按文档编号自动
+启动public Review、外部开源系统集成、R2–R6或R1后的human+AI全项目检查。

@@ -12216,3 +12216,21 @@ human+AI全项目检查。
   `IMPLEMENTATION_CANDIDATE / EXACT_MAIN_VERIFIED / READBACK_QUALIFIED / NOT_FROZEN`。
 - 之后仍须返回CONTROL LOOP另建独立docs-only implementation freeze publication；不得直接启动public Review、外部开源系统集成、
   R2–R6或R1后的human+AI全项目检查。
+
+## R1 global composition authority private implementation冻结发布（2026-11-29）
+
+- PR #536已经把[文档471](471-r1-global-composition-authority-private-implementation-qualification-recovery-publication.md)精确合入
+  `main@2afa791093c0f2e8cb7f4ef2645767abad421180`，tree `bb64a164dcf34bf51c6c5bfd90925a50f07cb2cd`；original/exact-main
+  Public CI与Browser Smoke均attempt 1 SUCCESS（15/15、15/15、1/1），没有rerun。
+- fresh README/doc467/doc468/doc469/doc470/doc471 Render与AGENTS/milestones/private source/focused test raw-byte observation各有唯一PASS；
+  independent reconciliation、191-artifact finite closeout与post-closeout integrity SHA-256分别为
+  `62ce3fb3c23c9bc0a7d9c55193cb0e6abe66621454b1be45be80ef88b5a5464e`、
+  `826efd9a779e6ad5ab3a223a921c10c3a4936ac6edadcad5d289e7cbcb207403`与
+  `859e710192e270d9bfdf7fca16285105c0c0e77333553782a6b38b8a655c014f`。
+- 因此doc467现在最多是`IMPLEMENTATION_CANDIDATE / EXACT_MAIN_VERIFIED / READBACK_QUALIFIED / NOT_FROZEN`；PR #532的
+  CANCELLED/FAILURE/SKIPPED链与所有后继non-success保持原identity。
+- fresh CONTROL LOOP建立
+  [文档472](472-r1-global-composition-authority-private-implementation-freeze-publication.md)，只条件化发布两个固定private source/test字节为
+  `R1_GLOBAL_COMPOSITION_AUTHORITY_PRIVATE_IMPLEMENTATION_FROZEN`。
+- doc472自己的完整资格链闭合以前仍为`FREEZE_PUBLICATION_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。闭合后必须返回CONTROL LOOP重新审计
+  剩余R1；不得自动启动public Review、外部开源系统集成、R2–R6或R1后的human+AI全项目检查。
