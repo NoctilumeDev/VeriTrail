@@ -11465,3 +11465,41 @@ doc477只允许README、AGENTS、doc477与milestones。自己的完整资格链�
 `R1_TERMINAL_READINESS_CURRENT_STATE_AUDITED / QUALIFIED_HISTORY`；随后必须返回CONTROL LOOP，另建docs-only versioned R1 terminal
 closure/public-state contract。不得在本审计内修改`docs/project-state.md`、创建public Review产品、启动post-R1 benchmark、外部开源
 系统集成、R2–R6或R1后的human+AI全项目检查。
+
+### R1 terminal closure与public-state contract 0.1候选
+
+PR #542已经把doc477从base `3d03e580c842c2f3ffd1ec3b306d8cc517cb29c3`、head
+`7cc894632488b0695bc8eb544f4c38fa798e6db5`精确合入
+`main@cd0d381a2807f305c5b50854deb491a9ee61ee2f`，tree
+`f2f72b0cd7c53d926ce959a81f69cf565bee2bc2`。original Public CI `46293846797`、exact-main Public CI
+`46299769447`与Browser Smoke `46299769375`均attempt 1 SUCCESS（15/15、15/15、1/1），没有rerun。
+
+fresh README/doc473/doc475/doc476/doc477 Render与AGENTS/milestones raw/API/Git observations各有唯一qualifying PASS。independent
+reconciliation、152-artifact finite closeout与post-closeout integrity SHA-256分别为：
+
+```text
+b02dec7ac0265dcf73fc589c460e90f06762a0dca55df1c1955a3a22f9e1a85b
+8d3a78f1a9bf9d09dbbdbee074c22722bee6a22e71a75a17073d6ecf3c1cdcba
+5ba71c7d74d0d036a172c5a88537922aa507cb97199aba7cc5d78c98312c733e
+```
+
+因此doc477现在是`R1_TERMINAL_READINESS_CURRENT_STATE_AUDITED / QUALIFIED_HISTORY`。fresh CONTROL LOOP建立
+[文档478](docs/478-r1-terminal-closure-and-public-state-contract.md)，并把`docs/project-state.md`版本化为projection 1.0 candidate。当前只能记录：
+
+```text
+R1_GLOBAL_COMPOSITION_AUTHORITY_PRIVATE_IMPLEMENTATION_FROZEN
+R1_TERMINAL_READINESS_CURRENT_STATE_AUDITED_QUALIFIED_HISTORY
+R1_TERMINAL_CLOSURE_PUBLIC_STATE_CONTRACT_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+R1_PROJECT_STATE_PUBLIC_PROJECTION_1_0_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+R1_0_1_TERMINAL_NOT_CLOSED
+POST_R1_ENTRY_NOT_STARTED_REQUIRES_FRESH_CONTROL_LOOP
+R1_PUBLIC_REVIEW_PRODUCT_NOT_STARTED_NOT_REQUIRED_FOR_R1_0_1
+EXTERNAL_OSS_INTEGRATION_NOT_STARTED
+POST_R1_HUMAN_AI_GLOBAL_REVIEW_NOT_STARTED
+R2_R6_NOT_STARTED
+```
+
+doc478只允许README、AGENTS、doc478、project-state与milestones。它自己的local/original PR/protected merge/new exact-main双门、fresh
+anonymous installed-product readback、independent reconciliation与finite closeout全部成立后，才使
+`R1_0_1_TERMINAL_CLOSED / R1_TERMINAL_CLOSURE_PUBLIC_STATE_CONTRACT_0_1_FROZEN /
+R1_PROJECT_STATE_PUBLIC_PROJECTION_1_0_FROZEN_CURRENT`生效。R1随后停止；不得在同一资格链中启动任何post-R1工作。
