@@ -11424,3 +11424,44 @@ doc476只允许README、AGENTS、doc476与milestones。自己的完整资格链�
 `READBACK_TARGET_CORRECTION_SUCCESSOR_AUDITED / QUALIFIED_HISTORY`；它不资格化doc473/doc474，也不发布terminal contract或public
 state。随后必须返回CONTROL LOOP，从新的exact main独立重建terminal-readiness current-state audit successor；不得直接启动public Review、
 post-R1 benchmark、外部集成、R2–R6及R1后的human+AI全项目检查。
+
+### R1 terminal readiness current-state audit successor候选
+
+PR #541已经把doc476从base `cc3577ff0f40d8d5d7252d9d4a596af0d583ff4b`、head
+`ac51deee80a672c0f6a48055fa6bf9da3fb84422`精确合入
+`main@3d03e580c842c2f3ffd1ec3b306d8cc517cb29c3`，tree
+`36c71f5c82954611ead86838177f88f8a0c6076f`。original Public CI `46262779325`、exact-main Public CI
+`46267165801`与Browser Smoke `46267165835`均attempt 1 SUCCESS（15/15、15/15、1/1），没有rerun。
+
+fresh README/doc473/doc475/doc476 Render与AGENTS/milestones raw/API/Git observations各有唯一qualifying PASS。independent
+reconciliation、155-artifact finite closeout与post-closeout integrity SHA-256分别为：
+
+```text
+e786a98c3a58150fcae98c7a56661307888475cf9e1d34c2f6bd9aa08ef915ef
+983a9169614f857cca98c71bcf5e09fa93789a62c17121a58bb06cb224c21911
+a43842b3f69ae67b0d9dfff95647fc096798a656fc8401525f8b657dce804154
+```
+
+因此doc476现在是`READBACK_TARGET_CORRECTION_SUCCESSOR_AUDITED / QUALIFIED_HISTORY`。doc473仍
+`MERGED / EXACT_MAIN_DUAL_GATES_PASS / READBACK_NOT_QUALIFIED / NOT_QUALIFIED_HISTORY`；doc474与PR #539仍
+`CLOSED_UNMERGED / ORIGINAL_GATE_FAILED / NOT_QUALIFIED`，lower cause仍`UNKNOWN`。
+
+fresh CONTROL LOOP建立
+[文档477](docs/477-r1-terminal-readiness-current-state-audit-successor.md)，从新exact main重新审计同一当前状态。当前只能记录：
+
+```text
+R1_GLOBAL_COMPOSITION_AUTHORITY_PRIVATE_IMPLEMENTATION_FROZEN
+R1_TERMINAL_READINESS_CURRENT_STATE_AUDIT_MERGED_READBACK_NOT_QUALIFIED_NOT_QUALIFIED_HISTORY
+R1_TERMINAL_READINESS_CURRENT_STATE_AUDIT_READBACK_TARGET_CORRECTION_SUCCESSOR_AUDITED_QUALIFIED_HISTORY
+R1_TERMINAL_CONTRACT_NOT_PRESENT
+R1_PUBLIC_STATE_NOT_CURRENT
+R1_TERMINAL_READINESS_CURRENT_STATE_AUDIT_SUCCESSOR_CANDIDATE_NOT_QUALIFIED
+POST_R1_ENTRY_NOT_AUTHORIZED
+R1_PUBLIC_REVIEW_PRODUCT_NOT_STARTED
+R2_R6_NOT_STARTED
+```
+
+doc477只允许README、AGENTS、doc477与milestones。自己的完整资格链闭合后最多成为
+`R1_TERMINAL_READINESS_CURRENT_STATE_AUDITED / QUALIFIED_HISTORY`；随后必须返回CONTROL LOOP，另建docs-only versioned R1 terminal
+closure/public-state contract。不得在本审计内修改`docs/project-state.md`、创建public Review产品、启动post-R1 benchmark、外部开源
+系统集成、R2–R6或R1后的human+AI全项目检查。
