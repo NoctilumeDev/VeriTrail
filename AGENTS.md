@@ -11250,3 +11250,38 @@ R2_R6_NOT_STARTED
 doc470只允许README、AGENTS、doc470与milestones。自己的完整资格链闭合后才可使reader-visible projection correction与doc468 bounded
 CI correction取得资格；仍不得自动资格化或冻结doc467。随后必须返回CONTROL LOOP，从新exact main独立重建implementation qualification
 recovery。不得重跑PR #533 failed diagnostic、改变marker、拼接不同world或启动public Review、外部开源系统集成、R2–R6及R1后全局检查。
+
+### R1 global composition authority private implementation资格恢复候选
+
+PR #535已经把doc470精确合入`main@8bb738eb00ef7184ed08947f2437424423f11097`，tree
+`79a1317411537b855e5455537897e4e8d99c5c12`。original Public CI `46188841766`、exact-main Public CI
+`46193333642`与Browser Smoke `46193333662`均attempt 1 SUCCESS（15/15、15/15、1/1）。fresh
+README/doc467/doc468/doc469/doc470 Render与AGENTS/milestones raw-byte observation各有唯一qualifying PASS；doc467 formal #1–#3的
+HTTP 503 / PARTIAL / ERROR / UNKNOWN及旧root stale identity等全部non-success继续保留。independent reconciliation、179-artifact
+closeout与post-closeout integrity SHA-256分别为
+`92fb683ae96a984e91d36f68be76fd92780f9910f59e826c4c4cc7d72be8c61b`、
+`1b087c5adbc2096c56f0e0a3d8976ad772d4f8e5efbb305c5f51c706e369e7e0`与
+`ded6f47e910fc760b023c90b6b1e4605c8ffb1321cf13817cd6838dcd2eef8be`。因此reader-visible projection与doc468 bounded CI
+correction已经资格化；PR #532失败world不回填，doc467仍`NOT_QUALIFIED / NOT_FROZEN`。
+
+fresh CONTROL LOOP建立
+[文档471](docs/471-r1-global-composition-authority-private-implementation-qualification-recovery-publication.md)。当前exact main中的private
+source/test与PR #532候选逐字节相同，SHA-256分别为
+`ed2cb31b5186aa71bb0da0fc6f02fc4d20e90888ae81376cc4e3a036ccccc9bf`与
+`1a70d1fc6b1a4a0911390766871ddb19adc21ab09177d7e2c2c7f5a3d6686352`；后继提交只修改workflow、docs与readback投影，没有改写产品字节。
+当前只能记录：
+
+```text
+R1_GLOBAL_COMPOSITION_AUTHORITY_CONTRACT_FROZEN
+R1_GLOBAL_COMPOSITION_AUTHORITY_PRIVATE_IMPLEMENTATION_ALLOWED
+R1_GLOBAL_COMPOSITION_AUTHORITY_CI_BUDGET_CORRECTION_READER_VISIBLE_PUBLIC_PROJECTION_CORRECTED_QUALIFIED
+R1_GLOBAL_COMPOSITION_AUTHORITY_EXACT_MAIN_CI_BUDGET_CORRECTION_QUALIFIED
+R1_GLOBAL_COMPOSITION_AUTHORITY_PRIVATE_IMPLEMENTATION_CANDIDATE_MERGED_NOT_QUALIFIED_NOT_FROZEN
+R1_GLOBAL_COMPOSITION_AUTHORITY_PRIVATE_IMPLEMENTATION_QUALIFICATION_RECOVERY_PUBLICATION_CANDIDATE_NOT_QUALIFIED
+R1_PUBLIC_REVIEW_PRODUCT_NOT_STARTED
+R2_R6_NOT_STARTED
+```
+
+doc471只允许README、AGENTS、doc471与milestones。它自己的完整资格链闭合后最多使doc467成为
+`IMPLEMENTATION_CANDIDATE / EXACT_MAIN_VERIFIED / READBACK_QUALIFIED / NOT_FROZEN`；随后必须返回CONTROL LOOP另建独立docs-only
+freeze publication。不得从本文直接启动public Review、外部开源系统集成、R2–R6或R1后的human+AI全项目检查。

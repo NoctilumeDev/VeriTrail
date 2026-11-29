@@ -15,31 +15,28 @@ AI说任务完成了。**但是，凭什么相信？**
 
 源码审查辅助、运行与测试证据采集、验证调度仍处于不同研究或开发阶段，具体进度见[扩展构想与研究状态](#系统家族与未来边界)。
 
-当前R1边界：PR #531已经使bounded A–J private implementation authority生效；PR #532随后把
+当前R1边界：PR #532已经把
 [global composition authority private implementation候选](docs/467-r1-global-composition-authority-private-implementation-candidate.md)
-合入主线，但exact-main Public CI `46158724296` attempt 1在45分钟外层job预算处被取消。该CANCELLED/FAILURE/SKIPPED链没有
-rerun，也没有被后继PASS覆盖，所以doc467仍为`MERGED / NOT_QUALIFIED / NOT_FROZEN`。
+合入主线，但exact-main Public CI `46158724296` attempt 1在45分钟外层job预算处被取消。该
+CANCELLED/FAILURE/SKIPPED链没有rerun，也没有被后继PASS覆盖，所以doc467继续为
+`MERGED / NOT_QUALIFIED / NOT_FROZEN`。
 
-PR #533只把Review Attention job外层预算从45分钟修正为60分钟；original与exact-main双门均成功，但fresh installed-product
-diagnostic证明预注册的
-[R1 global composition authority exact-main CI budget correction](docs/468-r1-global-composition-authority-exact-main-ci-budget-correction.md)
-reader-visible marker在当时README默认Public Render窗口中出现0次。因此doc468仍为
-`MERGED / EXACT_MAIN_DUAL_GATES_PASS / READBACK_NOT_QUALIFIED`，不能用其源码链接或doc467/doc468局部marker=1替代README反例。
-
-PR #534已经把
-[reader-visible failure-boundary audit](docs/469-r1-global-composition-ci-budget-correction-reader-visible-failure-boundary-audit.md)
-精确合入`main@1809f291b23b7ae4a6a1c4db711548e43873bc8a`；original Public CI `46176382601`、exact-main Public CI
-`46181535692`与Browser Smoke `46181535691`均attempt 1 SUCCESS（15/15、15/15、1/1）。fresh README/doc467/doc468/doc469
-Render与AGENTS/milestones raw observations全部唯一PASS，独立reconciliation和finite closeout也成立，所以doc469现在只作为
-`READER_VISIBLE_FAILURE_BOUNDARY_AUDITED / QUALIFIED_HISTORY`生效；它没有资格化doc468或doc467。
+PR #535随后把
+[reader-visible public-projection correction](docs/470-r1-global-composition-ci-budget-correction-reader-visible-public-projection-correction.md)
+精确合入`main@8bb738eb00ef7184ed08947f2437424423f11097`。original Public CI `46188841766`、exact-main Public CI
+`46193333642`与Browser Smoke `46193333662`均attempt 1 SUCCESS（15/15、15/15、1/1）。fresh
+README/doc467/doc468/doc469/doc470 Render与AGENTS/milestones raw observations各有唯一qualifying PASS；doc467 formal #1–#3的
+HTTP 503 / PARTIAL / ERROR / UNKNOWN仍按原identity保留。独立reconciliation与179-artifact finite closeout成立，所以
+[CI budget correction](docs/468-r1-global-composition-authority-exact-main-ci-budget-correction.md)和reader-visible projection现已资格化，
+[failure-boundary audit](docs/469-r1-global-composition-ci-budget-correction-reader-visible-failure-boundary-audit.md)继续是qualified history；这些事实仍不
+自动资格化或冻结doc467。
 
 fresh CONTROL LOOP现建立独立docs-only
-[reader-visible public-projection correction](docs/470-r1-global-composition-ci-budget-correction-reader-visible-public-projection-correction.md)。
-它只把上述原始doc468 marker及其未资格状态、doc467未冻结状态和doc469边界放进README默认读者可见区，并重新取得自己的完整资格；
-不修改workflow、runtime、test、oracle或doc467实现，也不授权public Review、外部开源系统集成、R2–R6或R1后的全项目检查。
-
-当前精确状态为
-`R1_GLOBAL_COMPOSITION_AUTHORITY_CI_BUDGET_CORRECTION_READER_VISIBLE_PUBLIC_PROJECTION_CORRECTION_CANDIDATE_NOT_QUALIFIED`。
+[private implementation qualification recovery publication](docs/471-r1-global-composition-authority-private-implementation-qualification-recovery-publication.md)。
+它绑定当前exact main中与PR #532候选逐字节相同的private source/test及全部首败边界，只重新取得implementation自己的资格；自己的完整链
+闭合以前仍是`CANDIDATE_NOT_QUALIFIED`。即使闭合也最多使doc467成为
+`IMPLEMENTATION_CANDIDATE / EXACT_MAIN_VERIFIED / READBACK_QUALIFIED / NOT_FROZEN`，随后仍须另建docs-only freeze publication；public
+Review、外部开源系统集成、R2–R6与R1后的全项目检查继续未启动、未授权。
 
 PR #472已使[same-attempt DerivationEvidence continuity private implementation](docs/411-r1-same-attempt-derivation-evidence-continuity-private-implementation-freeze-publication.md)
 完成原始门、保护合并、exact-main双门、fresh installed-product读回与独立reconciliation，所以该有界private
@@ -1190,6 +1187,9 @@ Not responsible for Truth != Not responsible for Uncertainty
 - [R1 global composition authority private implementation授权发布](docs/466-r1-global-composition-authority-private-implementation-authorization-publication.md)：条件化发布doc463/464与doc465允许的bounded A–J施工权；自身最后门闭合前仍为candidate且implementation保持未开始、未授权；
 - [R1 global composition authority private implementation候选](docs/467-r1-global-composition-authority-private-implementation-candidate.md)：PR #531完整资格链闭合后bounded A–J施工权已经生效；候选新增唯一private global owner与focused witness，保持public/Core/persistence停止线，当前仍`NOT_QUALIFIED / NOT_FROZEN`；
 - [CI budget correction history](docs/468-r1-global-composition-authority-exact-main-ci-budget-correction.md)：保留PR #532 original 15/15 SUCCESS、protected merge与exact-main Public CI attempt 1在45分钟外层预算被取消的独立身份；只把Review Attention job外层预算对齐到当前725-test suite，不删测试、不改inner deadline或required barrier，也不回填doc467资格；
+- [CI budget correction reader-visible failure-boundary audit](docs/469-r1-global-composition-ci-budget-correction-reader-visible-failure-boundary-audit.md)：保存PR #533 README marker=0反例并已成为qualified history；不回填doc468/doc467；
+- [CI budget correction reader-visible public-projection correction](docs/470-r1-global-composition-ci-budget-correction-reader-visible-public-projection-correction.md)：PR #535完整资格链闭合后已使reader-visible projection与bounded CI correction取得资格；doc467仍未资格化、未冻结；
+- [global composition authority private implementation qualification recovery publication](docs/471-r1-global-composition-authority-private-implementation-qualification-recovery-publication.md)：从`main@8bb738e...`绑定与PR #532逐字节相同的private source/test，独立重取implementation资格；自己的完整门闭合以前仍为candidate，闭合后也最多是exact-main verified/readback qualified/not frozen；
 - [Parse authorization exact-main CI 夹具观察修正](docs/242-r1-parse-authorization-ci-fixture-observation-correction.md)：保留独立失败观察与维护入口，不用后继成功覆盖历史。
 
 ## 发布坐标
