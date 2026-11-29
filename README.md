@@ -38,11 +38,17 @@ fresh milestones Render却以`PARTIAL / CONTENT_TRUNCATED`正确fail closed，�
 
 后继readback-target correction候选PR #539虽完成本地资格，但original Public CI `46245999048` attempt 1的
 `Review Attention optimized on Python 3.10` hosted runner失联，run结论为`FAILURE`；PR已关闭且未合并，没有rerun，底层原因仍为
-`UNKNOWN`。fresh CONTROL LOOP只建立独立docs-only
-[original-gate failure-boundary audit](docs/475-r1-terminal-readback-target-correction-original-gate-failure-boundary-audit.md)。当前仅为
-`R1_TERMINAL_READINESS_READBACK_TARGET_CORRECTION_ORIGINAL_GATE_FAILURE_BOUNDARY_AUDIT_CANDIDATE_NOT_QUALIFIED`；doc474仍是
-`CLOSED_UNMERGED / ORIGINAL_GATE_FAILED / NOT_QUALIFIED`。terminal contract、public state、post-R1入口、public Review、外部开源系统集成、
-R2–R6与R1后的全项目检查继续未启动、未授权。
+`UNKNOWN`。PR #540随后把独立
+[original-gate failure-boundary audit](docs/475-r1-terminal-readback-target-correction-original-gate-failure-boundary-audit.md)精确合入
+`main@cc3577ff0f40d8d5d7252d9d4a596af0d583ff4b`；original/exact-main Public CI与Browser Smoke均attempt 1 SUCCESS，fresh
+README/doc473/doc475 Render与AGENTS/milestones raw/API/Git observations各有唯一qualifying PASS。doc475因此是
+`ORIGINAL_GATE_FAILURE_BOUNDARY_AUDITED / QUALIFIED_HISTORY`；doc473与doc474仍不被回填。
+
+fresh CONTROL LOOP从该新exact main建立独立versioned
+[readback-target correction successor](docs/476-r1-terminal-readiness-current-state-audit-readback-target-correction-successor.md)。它只让bounded
+README/doc473/doc475/doc476走Public Render，完整AGENTS/milestones走anonymous exact-commit raw/API/Git逐字节对账；当前仅为
+`R1_TERMINAL_READINESS_CURRENT_STATE_AUDIT_READBACK_TARGET_CORRECTION_SUCCESSOR_CANDIDATE_NOT_QUALIFIED`。terminal contract、public state、
+post-R1入口、public Review、外部开源系统集成、R2–R6与R1后的全项目检查继续未启动、未授权。
 
 PR #472已使[same-attempt DerivationEvidence continuity private implementation](docs/411-r1-same-attempt-derivation-evidence-continuity-private-implementation-freeze-publication.md)
 完成原始门、保护合并、exact-main双门、fresh installed-product读回与独立reconciliation，所以该有界private

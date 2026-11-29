@@ -11381,3 +11381,46 @@ doc475只允许README、AGENTS、doc475与milestones。它自己的完整资格�
 `ORIGINAL_GATE_FAILURE_BOUNDARY_AUDITED / QUALIFIED_HISTORY`；它不资格化doc473或doc474，不解释`UNKNOWN`，不发布terminal contract或
 public state。随后必须返回CONTROL LOOP，从新的exact main独立判断是否重建versioned readback-target correction successor；不得rerun
 PR #539、复用其head/tree/attempt，或直接启动public Review、post-R1 benchmark、外部集成、R2–R6及全项目检查。
+
+### R1 terminal readiness current-state audit读回目标修正successor候选
+
+PR #540已经把doc475从base `7222f77751d2f650d7b1eb08549974f598056006`、head
+`5f07d1229fa4e69d0b593286e67c500638f1b259`精确合入
+`main@cc3577ff0f40d8d5d7252d9d4a596af0d583ff4b`，tree
+`a4e415a68181839a9ee10de2c136b677f6869796`。original Public CI `46251890231`、exact-main Public CI
+`46256057987`与Browser Smoke `46256057899`均attempt 1 SUCCESS（15/15、15/15、1/1），没有rerun。
+
+fresh README/doc473/doc475 Render与AGENTS/milestones raw/API/Git observations各有唯一qualifying PASS。independent
+reconciliation、108-artifact finite closeout与post-closeout integrity SHA-256分别为：
+
+```text
+21f74ea18a1533ae48516abd314f9d7aaad83124310cd1b4342e04e0d30b1930
+94d03ef644733532b60cdabc01bb26876d3e393050806abe74662a1f65408a74
+6d7a17e3cf9300079f7af175bc247e03738b7a9f61ca178eb2f2a19d7714b9b4
+```
+
+因此doc475现在是`ORIGINAL_GATE_FAILURE_BOUNDARY_AUDITED / QUALIFIED_HISTORY`；PR #539、doc474与lower `UNKNOWN`不被
+回填，doc473仍`MERGED / EXACT_MAIN_DUAL_GATES_PASS / READBACK_NOT_QUALIFIED / NOT_QUALIFIED_HISTORY`。
+
+fresh CONTROL LOOP建立
+[文档476](docs/476-r1-terminal-readiness-current-state-audit-readback-target-correction-successor.md)，从新exact main独立版本化正确
+readback responsibility：README/doc473/doc475/doc476走bounded Public Render；完整AGENTS/milestones走anonymous exact-commit
+raw/API/Git三向逐字节对账。当前只允许：
+
+```text
+R1_GLOBAL_COMPOSITION_AUTHORITY_PRIVATE_IMPLEMENTATION_FROZEN
+R1_TERMINAL_READINESS_CURRENT_STATE_AUDIT_MERGED_READBACK_NOT_QUALIFIED_NOT_QUALIFIED_HISTORY
+R1_TERMINAL_READINESS_CURRENT_STATE_AUDIT_READBACK_TARGET_CORRECTION_PR539_CLOSED_UNMERGED_ORIGINAL_GATE_FAILED_NOT_QUALIFIED
+R1_TERMINAL_READINESS_READBACK_TARGET_CORRECTION_ORIGINAL_GATE_FAILURE_BOUNDARY_AUDITED_QUALIFIED_HISTORY
+R1_TERMINAL_READINESS_CURRENT_STATE_AUDIT_READBACK_TARGET_CORRECTION_SUCCESSOR_CANDIDATE_NOT_QUALIFIED
+R1_TERMINAL_CONTRACT_NOT_PRESENT
+R1_PUBLIC_STATE_NOT_CURRENT
+POST_R1_ENTRY_NOT_AUTHORIZED
+R1_PUBLIC_REVIEW_PRODUCT_NOT_STARTED
+R2_R6_NOT_STARTED
+```
+
+doc476只允许README、AGENTS、doc476与milestones。自己的完整资格链闭合后最多成为
+`READBACK_TARGET_CORRECTION_SUCCESSOR_AUDITED / QUALIFIED_HISTORY`；它不资格化doc473/doc474，也不发布terminal contract或public
+state。随后必须返回CONTROL LOOP，从新的exact main独立重建terminal-readiness current-state audit successor；不得直接启动public Review、
+post-R1 benchmark、外部集成、R2–R6及R1后的human+AI全项目检查。
