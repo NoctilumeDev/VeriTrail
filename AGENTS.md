@@ -11348,3 +11348,36 @@ doc473只允许README、AGENTS、doc473与milestones。自己的完整资格链�
 `R1_TERMINAL_READINESS_CURRENT_STATE_AUDITED / QUALIFIED_HISTORY`；随后必须从新的exact main返回CONTROL LOOP，另建docs-only R1
 terminal closure/public-state contract。不得在本审计内修改`docs/project-state.md`、创建public Review产品、启动外部开源系统集成、
 post-R1 benchmark、R2–R6或R1后的human+AI全项目检查。
+
+### R1 terminal readiness readback-target correction original-gate失败边界审计候选
+
+PR #538已经把doc473精确合入`main@7222f77751d2f650d7b1eb08549974f598056006`；original/exact-main Public CI与Browser
+Smoke均attempt 1 SUCCESS。fresh milestones Render以`PARTIAL / CONTENT_TRUNCATED`正确fail closed，故doc473保持
+`MERGED / EXACT_MAIN_DUAL_GATES_PASS / READBACK_NOT_QUALIFIED / NOT_QUALIFIED_HISTORY`。
+
+独立readback-target correction候选PR #539绑定
+`base=7222f77751d2f650d7b1eb08549974f598056006 / head=23619f8e21182a5640ee180041e832e7b33c8722 /
+tree=b68f638f104b3c20178e51e13a133164ca0aa471`，1 commit / 4 files。其local gates全部PASS；但original Public CI
+`46245999048` attempt 1的job `141293168859`（`Review Attention optimized on Python 3.10`）因GitHub hosted runner失去通信而
+`FAILURE`，两个Windows barrier失败，四个下游job skipped。PR已关闭且未合并，没有rerun；job log不可取得，check-run annotation已保留，
+底层原因继续是`UNKNOWN`。后继PASS不得回填该original gate。
+
+fresh CONTROL LOOP建立
+[文档475](docs/475-r1-terminal-readback-target-correction-original-gate-failure-boundary-audit.md)。当前只允许：
+
+```text
+R1_GLOBAL_COMPOSITION_AUTHORITY_PRIVATE_IMPLEMENTATION_FROZEN
+R1_TERMINAL_READINESS_CURRENT_STATE_AUDIT_MERGED_READBACK_NOT_QUALIFIED_NOT_QUALIFIED_HISTORY
+R1_TERMINAL_READINESS_CURRENT_STATE_AUDIT_READBACK_TARGET_CORRECTION_PR539_CLOSED_UNMERGED_ORIGINAL_GATE_FAILED_NOT_QUALIFIED
+R1_TERMINAL_READINESS_READBACK_TARGET_CORRECTION_ORIGINAL_GATE_FAILURE_BOUNDARY_AUDIT_CANDIDATE_NOT_QUALIFIED
+R1_TERMINAL_CONTRACT_NOT_PRESENT
+R1_PUBLIC_STATE_NOT_CURRENT
+POST_R1_ENTRY_NOT_AUTHORIZED
+R1_PUBLIC_REVIEW_PRODUCT_NOT_STARTED
+R2_R6_NOT_STARTED
+```
+
+doc475只允许README、AGENTS、doc475与milestones。它自己的完整资格链闭合后最多成为
+`ORIGINAL_GATE_FAILURE_BOUNDARY_AUDITED / QUALIFIED_HISTORY`；它不资格化doc473或doc474，不解释`UNKNOWN`，不发布terminal contract或
+public state。随后必须返回CONTROL LOOP，从新的exact main独立判断是否重建versioned readback-target correction successor；不得rerun
+PR #539、复用其head/tree/attempt，或直接启动public Review、post-R1 benchmark、外部集成、R2–R6及全项目检查。

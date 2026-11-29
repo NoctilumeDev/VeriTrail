@@ -12256,3 +12256,31 @@ human+AI全项目检查。
   `R1_TERMINAL_READINESS_CURRENT_STATE_AUDIT_CANDIDATE_NOT_QUALIFIED`。
 - doc473完整资格链闭合后最多成为`CURRENT_STATE_AUDITED / QUALIFIED_HISTORY`。随后必须返回CONTROL LOOP另建docs-only R1
   terminal closure/public-state contract；不得直接修改公开投影、启动public Review、post-R1 benchmark、外部集成、R2–R6或全项目检查。
+
+## R1 terminal readiness readback-target correction original-gate失败边界（2026-11-29）
+
+- PR #538已经把doc473合入`main@7222f77751d2f650d7b1eb08549974f598056006`，但fresh milestones Render以
+  `PARTIAL / CONTENT_TRUNCATED`正确fail closed；doc473保持`MERGED / EXACT_MAIN_DUAL_GATES_PASS / READBACK_NOT_QUALIFIED /
+  NOT_QUALIFIED_HISTORY`。
+- readback-target correction候选PR #539绑定`base=7222f77… / head=23619f8… / tree=b68f638…`，1 commit / 4 files；local
+  semantic/focused/hygiene/validation/qualification均PASS。
+- original Public CI `46245999048` attempt 1的Review Attention optimized Python 3.10 job `141293168859`因hosted runner失去通信而
+  FAILURE；两个Windows barrier失败，四个下游job skipped。没有rerun，job log不可取得，lower cause继续是`UNKNOWN`。
+- original failure boundary SHA-256为`b3638d14256704dfa1b2ffdb56d5ae9ef8048cff46295022754b738f71c48781`；PR #539已
+  `CLOSED_UNMERGED / NOT_QUALIFIED`。corrected closed-state record SHA-256为
+  `81442fb6e053393d84c31cde985c5d5dafcc0deebc705e32b0d3607a5893a000`。
+- fresh CONTROL LOOP建立
+  [文档475](475-r1-terminal-readback-target-correction-original-gate-failure-boundary-audit.md)，只保存failure identity、资格影响、
+  `UNKNOWN`与authority ceiling；当前机械状态包含：
+
+  ```text
+  R1_TERMINAL_READINESS_CURRENT_STATE_AUDIT_READBACK_TARGET_CORRECTION_PR539_CLOSED_UNMERGED_ORIGINAL_GATE_FAILED_NOT_QUALIFIED
+  R1_TERMINAL_READINESS_READBACK_TARGET_CORRECTION_ORIGINAL_GATE_FAILURE_BOUNDARY_AUDIT_CANDIDATE_NOT_QUALIFIED
+  R1_TERMINAL_CONTRACT_NOT_PRESENT
+  POST_R1_ENTRY_NOT_AUTHORIZED
+  R2_R6_NOT_STARTED
+  ```
+
+- doc475完整资格链闭合后最多成为`ORIGINAL_GATE_FAILURE_BOUNDARY_AUDITED / QUALIFIED_HISTORY`。随后必须返回CONTROL LOOP，从新exact
+  main独立判断readback-target correction successor；不得rerun #539、复用doc474资格、回填doc473，或启动public Review、post-R1
+  benchmark、外部集成、R2–R6及全项目检查。
