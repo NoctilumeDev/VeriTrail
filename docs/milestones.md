@@ -12234,3 +12234,25 @@ human+AI全项目检查。
   `R1_GLOBAL_COMPOSITION_AUTHORITY_PRIVATE_IMPLEMENTATION_FROZEN`。
 - doc472自己的完整资格链闭合以前仍为`FREEZE_PUBLICATION_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。闭合后必须返回CONTROL LOOP重新审计
   剩余R1；不得自动启动public Review、外部开源系统集成、R2–R6或R1后的human+AI全项目检查。
+
+## R1 terminal readiness current-state audit（2026-11-29）
+
+- PR #537已经把[文档472](472-r1-global-composition-authority-private-implementation-freeze-publication.md)精确合入
+  `main@301bfc293685832c458a740448883d78914ac5a2`，tree `1c2b6a15fb0cbe4226666c15a5ab937c38495d1c`；original/exact-main
+  Public CI与Browser Smoke均attempt 1 SUCCESS（15/15、15/15、1/1），没有rerun。
+- fresh installed-product readback、independent reconciliation、163-artifact finite closeout与post-closeout integrity SHA-256分别为
+  `d9d3e1b0db59a8bd5c9f40ca50d120cae063f2052e1b5680c8e93d7c77389fd0`、
+  `2262a909820aceb06f96cef942a1248e78470ceec0a7e371fe8f6e7b687d1b81`与
+  `d5da42b29d890125021e561ea2cb8ae96c2f1eb2c8dddd132a00898d89c917fe`；因此
+  `R1_GLOBAL_COMPOSITION_AUTHORITY_PRIVATE_IMPLEMENTATION_FROZEN`已经生效。
+- fresh CONTROL LOOP建立[文档473](473-r1-terminal-readiness-current-state-audit.md)。四格semantic audit共同SHA-256为
+  `c405114529158afe14d66a1ca1f8a69b032180737312efd858ad979cf045033c`；Python 3.10/3.13 × normal/`-O`完整Review
+  Attention各725 tests PASS，global/local hygiene 8/8 PASS，formal matrix SHA-256为
+  `0914c97aee310319b2f25493512887f73acbc110992c4ae8fdc73eb06ff4c0ae`。
+- audit证明private R1 0.1 proof已经冻结，但terminal contract不存在，`docs/project-state.md`仍是global composition之前的0.8投影；
+  post-R1入口未授权。R1 0.1合同也不要求public Review产品或R6发行能力作为R1 terminal blocker。
+- pre-formal target/projection proof errors、process detection setup error、duplicate attempt 2 cancellation与更早全部
+  FAIL/ERROR/CANCELLED/setup failure/UNKNOWN继续保留。当前为
+  `R1_TERMINAL_READINESS_CURRENT_STATE_AUDIT_CANDIDATE_NOT_QUALIFIED`。
+- doc473完整资格链闭合后最多成为`CURRENT_STATE_AUDITED / QUALIFIED_HISTORY`。随后必须返回CONTROL LOOP另建docs-only R1
+  terminal closure/public-state contract；不得直接修改公开投影、启动public Review、post-R1 benchmark、外部集成、R2–R6或全项目检查。

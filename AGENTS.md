@@ -11318,3 +11318,33 @@ doc472只允许README、AGENTS、doc472与milestones。它自己的local/origina
 installed-product readback、independent reconciliation与finite closeout全部成立后，才使
 `R1_GLOBAL_COMPOSITION_AUTHORITY_PRIVATE_IMPLEMENTATION_FROZEN`生效。随后必须返回CONTROL LOOP重新审计剩余R1；不得按文档编号自动
 启动public Review、外部开源系统集成、R2–R6或R1后的human+AI全项目检查。
+
+### R1 terminal readiness current-state audit候选
+
+PR #537已经把doc472从base `2afa791093c0f2e8cb7f4ef2645767abad421180`、head
+`2155c3a886bd4de4051d87a3d3a1ea800ba90901`精确合入`main@301bfc293685832c458a740448883d78914ac5a2`，tree
+`1c2b6a15fb0cbe4226666c15a5ab937c38495d1c`。original Public CI `46213169902`、exact-main Public CI
+`46217920464`与Browser Smoke `46217920419`均attempt 1 SUCCESS（15/15、15/15、1/1），没有rerun。fresh readback、independent
+reconciliation、163-artifact finite closeout与integrity全部成立，因此
+`R1_GLOBAL_COMPOSITION_AUTHORITY_PRIVATE_IMPLEMENTATION_FROZEN`已经生效。
+
+fresh CONTROL LOOP建立
+[文档473](docs/473-r1-terminal-readiness-current-state-audit.md)。四格semantic audit共同SHA-256为
+`c405114529158afe14d66a1ca1f8a69b032180737312efd858ad979cf045033c`；完整Review Attention四格各725 tests PASS，global/local
+hygiene 8/8 PASS。pre-formal proof-target/projection-shape errors、错误的process detection、被取消的duplicate attempt 2与全部既有
+non-success继续按原identity保留。当前只能记录：
+
+```text
+R1_GLOBAL_COMPOSITION_AUTHORITY_PRIVATE_IMPLEMENTATION_FROZEN
+R1_TERMINAL_CONTRACT_NOT_PRESENT
+R1_PUBLIC_STATE_NOT_CURRENT
+R1_TERMINAL_READINESS_CURRENT_STATE_AUDIT_CANDIDATE_NOT_QUALIFIED
+POST_R1_ENTRY_NOT_AUTHORIZED
+R1_PUBLIC_REVIEW_PRODUCT_NOT_STARTED
+R2_R6_NOT_STARTED
+```
+
+doc473只允许README、AGENTS、doc473与milestones。自己的完整资格链闭合后最多成为
+`R1_TERMINAL_READINESS_CURRENT_STATE_AUDITED / QUALIFIED_HISTORY`；随后必须从新的exact main返回CONTROL LOOP，另建docs-only R1
+terminal closure/public-state contract。不得在本审计内修改`docs/project-state.md`、创建public Review产品、启动外部开源系统集成、
+post-R1 benchmark、R2–R6或R1后的human+AI全项目检查。

@@ -15,26 +15,26 @@ AI说任务完成了。**但是，凭什么相信？**
 
 源码审查辅助、运行与测试证据采集、验证调度仍处于不同研究或开发阶段，具体进度见[扩展构想与研究状态](#系统家族与未来边界)。
 
-当前R1边界：PR #536已经把
-[private implementation qualification recovery publication](docs/471-r1-global-composition-authority-private-implementation-qualification-recovery-publication.md)
-从base `8bb738eb00ef7184ed08947f2437424423f11097`、head `91856b3669eb5f6bf3f0e1a42f1cfa658e327c4e`精确合入
-`main@2afa791093c0f2e8cb7f4ef2645767abad421180`，tree `bb64a164dcf34bf51c6c5bfd90925a50f07cb2cd`。original Public CI
-`46201965669`、exact-main Public CI `46206108792`与Browser Smoke `46206108703`均attempt 1 SUCCESS
+当前R1边界：PR #537已经把
+[private implementation freeze publication](docs/472-r1-global-composition-authority-private-implementation-freeze-publication.md)
+从base `2afa791093c0f2e8cb7f4ef2645767abad421180`、head `2155c3a886bd4de4051d87a3d3a1ea800ba90901`精确合入
+`main@301bfc293685832c458a740448883d78914ac5a2`，tree `1c2b6a15fb0cbe4226666c15a5ab937c38495d1c`。original Public CI
+`46213169902`、exact-main Public CI `46217920464`与Browser Smoke `46217920419`均attempt 1 SUCCESS
 （15/15、15/15、1/1），没有rerun。
 
-fresh detached installed-product world只认该exact main。README/doc467/doc468/doc469/doc470/doc471各有唯一formal Render PASS；
-AGENTS、milestones、private source与focused test各有唯一raw/API/exact-Git byte PASS。independent reconciliation、191-artifact finite
-closeout与post-closeout integrity SHA-256分别为
-`62ce3fb3c23c9bc0a7d9c55193cb0e6abe66621454b1be45be80ef88b5a5464e`、
-`826efd9a779e6ad5ab3a223a921c10c3a4936ac6edadcad5d289e7cbcb207403`与
-`859e710192e270d9bfdf7fca16285105c0c0e77333553782a6b38b8a655c014f`。因此doc467现在最多是
-`IMPLEMENTATION_CANDIDATE / EXACT_MAIN_VERIFIED / READBACK_QUALIFIED / NOT_FROZEN`；PR #532的
-CANCELLED/FAILURE/SKIPPED链、后继HTTP 503/PARTIAL/ERROR/UNKNOWN、proof-facility与setup failures全部保持原identity。
+fresh detached installed-product world只认该exact main。README/doc472等目标各有唯一qualifying observation；independent reconciliation、
+163-artifact finite closeout与post-closeout integrity SHA-256分别为
+`d9d3e1b0db59a8bd5c9f40ca50d120cae063f2052e1b5680c8e93d7c77389fd0`、
+`2262a909820aceb06f96cef942a1248e78470ceec0a7e371fe8f6e7b687d1b81`与
+`d5da42b29d890125021e561ea2cb8ae96c2f1eb2c8dddd132a00898d89c917fe`。因此
+`R1_GLOBAL_COMPOSITION_AUTHORITY_PRIVATE_IMPLEMENTATION_FROZEN`已经生效；PR #532的CANCELLED/FAILURE/SKIPPED链、后继
+HTTP 503/PARTIAL/ERROR/UNKNOWN、proof-facility与setup failures仍保持原identity。
 
 fresh CONTROL LOOP现建立独立docs-only
-[private implementation freeze publication](docs/472-r1-global-composition-authority-private-implementation-freeze-publication.md)。它只条件化发布与
-PR #532逐字节相同、且经#536资格化的private source/test为`FROZEN`；自己的完整资格链闭合以前仍是
-`FREEZE_PUBLICATION_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。public Review、外部开源系统集成、R2–R6与R1后的全项目检查继续未启动、未授权。
+[R1 terminal readiness current-state audit](docs/473-r1-terminal-readiness-current-state-audit.md)。它确认private R1 0.1 proof已经冻结，但
+terminal contract尚不存在，`docs/project-state.md`仍是global composition之前的0.8公开投影，post-R1入口因此仍未获授权；同时R1 0.1
+合同并未要求把public Review产品或R6发行能力塞进R1。当前仅为
+`R1_TERMINAL_READINESS_CURRENT_STATE_AUDIT_CANDIDATE_NOT_QUALIFIED`。public Review、外部开源系统集成、R2–R6与R1后的全项目检查继续未启动、未授权。
 
 PR #472已使[same-attempt DerivationEvidence continuity private implementation](docs/411-r1-same-attempt-derivation-evidence-continuity-private-implementation-freeze-publication.md)
 完成原始门、保护合并、exact-main双门、fresh installed-product读回与独立reconciliation，所以该有界private
