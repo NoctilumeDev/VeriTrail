@@ -44,11 +44,20 @@ fresh milestones Render却以`PARTIAL / CONTENT_TRUNCATED`正确fail closed，�
 README/doc473/doc475 Render与AGENTS/milestones raw/API/Git observations各有唯一qualifying PASS。doc475因此是
 `ORIGINAL_GATE_FAILURE_BOUNDARY_AUDITED / QUALIFIED_HISTORY`；doc473与doc474仍不被回填。
 
-fresh CONTROL LOOP从该新exact main建立独立versioned
-[readback-target correction successor](docs/476-r1-terminal-readiness-current-state-audit-readback-target-correction-successor.md)。它只让bounded
-README/doc473/doc475/doc476走Public Render，完整AGENTS/milestones走anonymous exact-commit raw/API/Git逐字节对账；当前仅为
-`R1_TERMINAL_READINESS_CURRENT_STATE_AUDIT_READBACK_TARGET_CORRECTION_SUCCESSOR_CANDIDATE_NOT_QUALIFIED`。terminal contract、public state、
-post-R1入口、public Review、外部开源系统集成、R2–R6与R1后的全项目检查继续未启动、未授权。
+PR #541已经把独立versioned
+[readback-target correction successor](docs/476-r1-terminal-readiness-current-state-audit-readback-target-correction-successor.md)精确合入
+`main@3d03e580c842c2f3ffd1ec3b306d8cc517cb29c3`，tree `36c71f5c82954611ead86838177f88f8a0c6076f`；original Public CI
+`46262779325`、exact-main Public CI `46267165801`与Browser Smoke `46267165835`均attempt 1 SUCCESS
+（15/15、15/15、1/1），没有rerun。fresh README/doc473/doc475/doc476 Render与AGENTS/milestones raw/API/Git observations各有唯一
+qualifying PASS；independent reconciliation、155-artifact finite closeout与post-closeout integrity也全部成立。因此doc476现在是
+`READBACK_TARGET_CORRECTION_SUCCESSOR_AUDITED / QUALIFIED_HISTORY`；doc473/doc474仍不被回填。
+
+fresh CONTROL LOOP从该新exact main建立
+[terminal-readiness current-state audit successor](docs/477-r1-terminal-readiness-current-state-audit-successor.md)。独立审计再次确认private R1
+0.1 proof已经冻结，但terminal contract仍不存在，`docs/project-state.md`仍是旧投影，post-R1入口仍未授权；public Review产品与R6发行能力
+不属于R1 0.1 terminal denominator。当前仅为
+`R1_TERMINAL_READINESS_CURRENT_STATE_AUDIT_SUCCESSOR_CANDIDATE_NOT_QUALIFIED`。本文自己的完整资格链闭合前，terminal contract、public
+state、post-R1入口、public Review、外部开源系统集成、R2–R6与R1后的全项目检查继续未启动、未授权。
 
 PR #472已使[same-attempt DerivationEvidence continuity private implementation](docs/411-r1-same-attempt-derivation-evidence-continuity-private-implementation-freeze-publication.md)
 完成原始门、保护合并、exact-main双门、fresh installed-product读回与独立reconciliation，所以该有界private
