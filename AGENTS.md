@@ -11348,3 +11348,38 @@ doc473只允许README、AGENTS、doc473与milestones。自己的完整资格链�
 `R1_TERMINAL_READINESS_CURRENT_STATE_AUDITED / QUALIFIED_HISTORY`；随后必须从新的exact main返回CONTROL LOOP，另建docs-only R1
 terminal closure/public-state contract。不得在本审计内修改`docs/project-state.md`、创建public Review产品、启动外部开源系统集成、
 post-R1 benchmark、R2–R6或R1后的human+AI全项目检查。
+
+### R1 terminal readiness current-state audit读回目标修正候选
+
+PR #538已经把doc473从base `301bfc293685832c458a740448883d78914ac5a2`、head
+`41911bdf4bf27b13ae1c9dae14544c9c19e9aad4`精确合入`main@7222f77751d2f650d7b1eb08549974f598056006`，tree
+`4c36495fdc6287caf8388ce4753318d1091b6a78`。original Public CI `46234456540`、exact-main Public CI
+`46239179495`与Browser Smoke `46239179518`均attempt 1 SUCCESS（15/15、15/15、1/1），没有rerun。
+
+fresh README/doc472/doc473 diagnostic均为`COMPLETE / HTTP 200`；milestones唯一diagnostic
+`r1-p538-terminal-audit-d-milestones-1-7222f77`为`PARTIAL / CONTENT_TRUNCATED`：frozen rendered-text limit为524288
+UTF-8 bytes，observed为817167，overage为292879。formal与raw observation均未启动。failure boundary、61-artifact failed closeout与
+finite integrity SHA-256分别为`c030f3d452b0ae0fd4155ffdab4357dcb1bdecb2b13414233d7348295263c96e`、
+`4fdd562e7cca0fcfda702c0d53ae962b56e74221983654d6a18ac6c9a67139e0`与
+`79da2de81ee949dfcd17920ab8b48e1bcf7c742a4b045781a0a7cec27093a7bb`。因此doc473保持
+`MERGED / EXACT_MAIN_DUAL_GATES_PASS / READBACK_NOT_QUALIFIED / NOT_QUALIFIED_HISTORY`。
+
+fresh CONTROL LOOP建立
+[文档474](docs/474-r1-terminal-readiness-current-state-audit-readback-target-correction.md)。当前只允许：
+
+```text
+R1_GLOBAL_COMPOSITION_AUTHORITY_PRIVATE_IMPLEMENTATION_FROZEN
+R1_TERMINAL_READINESS_CURRENT_STATE_AUDIT_MERGED_READBACK_NOT_QUALIFIED_NOT_QUALIFIED_HISTORY
+R1_TERMINAL_READINESS_CURRENT_STATE_AUDIT_READBACK_TARGET_CORRECTION_CANDIDATE_NOT_QUALIFIED
+R1_TERMINAL_CONTRACT_NOT_PRESENT
+R1_PUBLIC_STATE_NOT_CURRENT
+POST_R1_ENTRY_NOT_AUTHORIZED
+R1_PUBLIC_REVIEW_PRODUCT_NOT_STARTED
+R2_R6_NOT_STARTED
+```
+
+doc474只允许README、AGENTS、doc474与milestones。自己的local/original PR/protected merge/new exact-main双门、fresh
+README/doc473/doc474 Render、AGENTS/milestones anonymous exact-commit raw/API/Git byte observations、independent reconciliation与finite
+closeout全部成立后，最多成为`READBACK_TARGET_CORRECTION_AUDITED / QUALIFIED_HISTORY`。它不资格化或回填doc473，也不发布terminal
+contract或public state；随后必须返回CONTROL LOOP重新判断下一最小合法seam。不得直接启动public Review、post-R1 benchmark、外部开源
+系统集成、R2–R6或R1后的human+AI全项目检查。

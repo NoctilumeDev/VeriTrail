@@ -30,11 +30,18 @@ fresh detached installed-product world只认该exact main。README/doc472等目�
 `R1_GLOBAL_COMPOSITION_AUTHORITY_PRIVATE_IMPLEMENTATION_FROZEN`已经生效；PR #532的CANCELLED/FAILURE/SKIPPED链、后继
 HTTP 503/PARTIAL/ERROR/UNKNOWN、proof-facility与setup failures仍保持原identity。
 
-fresh CONTROL LOOP现建立独立docs-only
-[R1 terminal readiness current-state audit](docs/473-r1-terminal-readiness-current-state-audit.md)。它确认private R1 0.1 proof已经冻结，但
-terminal contract尚不存在，`docs/project-state.md`仍是global composition之前的0.8公开投影，post-R1入口因此仍未获授权；同时R1 0.1
-合同并未要求把public Review产品或R6发行能力塞进R1。当前仅为
-`R1_TERMINAL_READINESS_CURRENT_STATE_AUDIT_CANDIDATE_NOT_QUALIFIED`。public Review、外部开源系统集成、R2–R6与R1后的全项目检查继续未启动、未授权。
+PR #538已经把
+[R1 terminal readiness current-state audit](docs/473-r1-terminal-readiness-current-state-audit.md)精确合入
+`main@7222f77751d2f650d7b1eb08549974f598056006`；original/exact-main Public CI与Browser Smoke均attempt 1 SUCCESS
+（15/15、15/15、1/1）。fresh README/doc472/doc473 diagnostic均为`COMPLETE / HTTP 200`，但milestones唯一diagnostic按frozen P2
+正确终结为`PARTIAL / CONTENT_TRUNCATED`：817167 bytes超过524288-byte rendered-text上限。formal与raw observation均未启动；因此
+doc473保持`MERGED / EXACT_MAIN_DUAL_GATES_PASS / READBACK_NOT_QUALIFIED / NOT_QUALIFIED_HISTORY`，不能用marker=1或raw bytes回填。
+
+fresh CONTROL LOOP只建立独立docs-only
+[readback-target correction audit](docs/474-r1-terminal-readiness-current-state-audit-readback-target-correction.md)：bounded README/doc473/doc474继续走
+Public Render，完整AGENTS/milestones改由anonymous exact-commit raw/API/Git三向逐字节对账。当前仅为
+`R1_TERMINAL_READINESS_CURRENT_STATE_AUDIT_READBACK_TARGET_CORRECTION_CANDIDATE_NOT_QUALIFIED`；terminal contract、public state、post-R1入口、
+public Review、外部开源系统集成、R2–R6与R1后的全项目检查继续未启动、未授权。
 
 PR #472已使[same-attempt DerivationEvidence continuity private implementation](docs/411-r1-same-attempt-derivation-evidence-continuity-private-implementation-freeze-publication.md)
 完成原始门、保护合并、exact-main双门、fresh installed-product读回与独立reconciliation，所以该有界private

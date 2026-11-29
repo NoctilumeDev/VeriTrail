@@ -12256,3 +12256,25 @@ human+AI全项目检查。
   `R1_TERMINAL_READINESS_CURRENT_STATE_AUDIT_CANDIDATE_NOT_QUALIFIED`。
 - doc473完整资格链闭合后最多成为`CURRENT_STATE_AUDITED / QUALIFIED_HISTORY`。随后必须返回CONTROL LOOP另建docs-only R1
   terminal closure/public-state contract；不得直接修改公开投影、启动public Review、post-R1 benchmark、外部集成、R2–R6或全项目检查。
+
+## R1 terminal readiness current-state audit读回目标修正（2026-11-29）
+
+- PR #538已经把[文档473](473-r1-terminal-readiness-current-state-audit.md)精确合入
+  `main@7222f77751d2f650d7b1eb08549974f598056006`；original/exact-main Public CI与Browser Smoke均attempt 1 SUCCESS
+  （15/15、15/15、1/1），没有rerun。
+- fresh README/doc472/doc473 diagnostic均`COMPLETE / HTTP 200`；milestones唯一diagnostic为
+  `PARTIAL / CONTENT_TRUNCATED`，817167-byte rendered text超过frozen 524288-byte limit。formal与raw observation均未启动。
+- failure boundary、61-artifact failed closeout与finite integrity SHA-256分别为
+  `c030f3d452b0ae0fd4155ffdab4357dcb1bdecb2b13414233d7348295263c96e`、
+  `4fdd562e7cca0fcfda702c0d53ae962b56e74221983654d6a18ac6c9a67139e0`与
+  `79da2de81ee949dfcd17920ab8b48e1bcf7c742a4b045781a0a7cec27093a7bb`。doc473因此保持
+  `MERGED / EXACT_MAIN_DUAL_GATES_PASS / READBACK_NOT_QUALIFIED / NOT_QUALIFIED_HISTORY`。
+- fresh CONTROL LOOP建立
+  [文档474](474-r1-terminal-readiness-current-state-audit-readback-target-correction.md)，只版本化读回责任：README/doc473/doc474走
+  bounded Public Render；AGENTS/milestones走anonymous exact-commit raw/API/Git三向逐字节对账。当前为
+  `R1_TERMINAL_READINESS_CURRENT_STATE_AUDIT_READBACK_TARGET_CORRECTION_CANDIDATE_NOT_QUALIFIED`。
+- 当前机械状态投影继续是
+  `R1_TERMINAL_READINESS_CURRENT_STATE_AUDIT_MERGED_READBACK_NOT_QUALIFIED_NOT_QUALIFIED_HISTORY / R1_TERMINAL_CONTRACT_NOT_PRESENT /
+  POST_R1_ENTRY_NOT_AUTHORIZED / R2_R6_NOT_STARTED`；后继资格不得删去其中任何停止线。
+- doc474完整资格链闭合后最多成为`READBACK_TARGET_CORRECTION_AUDITED / QUALIFIED_HISTORY`；不资格化doc473，不发布terminal contract或
+  public state。随后必须返回CONTROL LOOP；不得直接启动public Review、post-R1 benchmark、外部集成、R2–R6或全项目检查。
