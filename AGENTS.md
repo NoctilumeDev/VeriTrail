@@ -11503,3 +11503,59 @@ doc478只允许README、AGENTS、doc478、project-state与milestones。它自己
 anonymous installed-product readback、independent reconciliation与finite closeout全部成立后，才使
 `R1_0_1_TERMINAL_CLOSED / R1_TERMINAL_CLOSURE_PUBLIC_STATE_CONTRACT_0_1_FROZEN /
 R1_PROJECT_STATE_PUBLIC_PROJECTION_1_0_FROZEN_CURRENT`生效。R1随后停止；不得在同一资格链中启动任何post-R1工作。
+
+### Post-R1 counterexample qualification contract 0.1候选
+
+PR #543已经把doc478从base `cd0d381a2807f305c5b50854deb491a9ee61ee2f`、head
+`d0a5725ef7871825c4802f3b67a74b25ab8d0b24`精确合入
+`main@acaddb2497c9b9e2007ef3a25f5a11812bb54338`，tree
+`a62fa8327a3b99a41cc4a10c1c9ba41d393f968a`。original Public CI `46314059683`、exact-main Public CI
+`46319708566`与Browser Smoke `46319708565`均attempt 1 SUCCESS（15/15、15/15、1/1），没有rerun。
+
+fresh README/project-state/doc477/doc478 Render与AGENTS/milestones raw observations各有唯一qualifying PASS；independent
+reconciliation、140-artifact finite closeout与post-closeout integrity SHA-256分别为：
+
+```text
+512e6ddaccc61a98bbac05eb9e3795a5df0c8b3fb23c08ee04ecefe1b0689a06
+a5d53c207f3daab2c72b7c0bbc69988b049da531be8212915ee490cb67e8d3b3
+baae494b3c5f7dbb0384d598f867096bc0a1650297d2d2888feb1091913309d9
+```
+
+因此`R1_0_1_TERMINAL_CLOSED / R1_TERMINAL_CLOSURE_PUBLIC_STATE_CONTRACT_0_1_FROZEN /
+R1_PROJECT_STATE_PUBLIC_PROJECTION_1_0_FROZEN_CURRENT`已经生效，R1停止。fresh CONTROL LOOP没有发现尚未归层的R1反例或并行
+semantic施工；下一最小合法seam是[文档479](docs/479-post-r1-counterexample-qualification-contract.md)。它只冻结怎样资格化纵向、
+横向seam与全链反例，不创建case、corpus、Fault Model、harness、Provider或public Review，不运行攻击，不修改Core，也不接入外部
+开源系统。
+
+[文档480](docs/480-veritrail-goal-and-method-route.md)独立保存产品北极星与方法路线：M证明Invariant点，R1证明Composition边，
+post-R1执行Adversarial Qualification，后继Capability Assembly才允许把开源Agent与源码审查系统作为受控零件选择、安装、裁剪、
+包装、修改和组合。外部组件必须能换、能关、能隔离，不能取得truth或Verdict authority。doc480只是versioned navigation reference，
+不授予任何当前施工权。
+
+doc479固定Definition / Execution / Observation / Qualification / Baseline五层；把CaseDefinition、Execution、
+FaultRealizationReceipt、execution-time SubjectWorld与Observation identity机械分开；禁止把sealed expectation混入world事实，
+也禁止把adversarial subject world偷渡成R1 product world。只有到达`PropertyExercised`的injection才进入目标CoverageDenominator；
+`execution_qualification / composition_disposition / core_verdict / case_reconciliation`必须分栏，不得用裸`PASS`压扁authority。
+
+当前只能记录：
+
+```text
+R1_0_1_TERMINAL_CLOSED
+R1_TERMINAL_CLOSURE_PUBLIC_STATE_CONTRACT_0_1_FROZEN
+R1_PROJECT_STATE_PUBLIC_PROJECTION_1_0_FROZEN_CURRENT
+POST_R1_COUNTEREXAMPLE_QUALIFICATION_CONTRACT_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+R1_PROJECT_STATE_PUBLIC_PROJECTION_1_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+VERITRAIL_GOAL_AND_METHOD_ROUTE_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+POST_R1_COUNTEREXAMPLE_BASELINE_NOT_STARTED_NOT_FROZEN
+R1_PUBLIC_REVIEW_PRODUCT_NOT_STARTED
+EXTERNAL_OSS_INTEGRATION_NOT_STARTED
+POST_R1_HUMAN_AI_GLOBAL_REVIEW_NOT_STARTED
+R2_R6_NOT_STARTED
+```
+
+本candidate只允许README、AGENTS、doc479、doc480、project-state与milestones。它自己的local/original PR/protected merge/new
+exact-main双门、fresh anonymous installed-product readback、independent reconciliation与finite closeout全部成立后，才使
+`POST_R1_COUNTEREXAMPLE_QUALIFICATION_CONTRACT_0_1_FROZEN /
+R1_PROJECT_STATE_PUBLIC_PROJECTION_1_1_FROZEN_CURRENT /
+VERITRAIL_GOAL_AND_METHOD_ROUTE_0_1_FROZEN_REFERENCE`生效。随后必须返回fresh CONTROL LOOP；不得在同一资格链中创建corpus、
+执行攻击、接入外部系统、启动public Review、R2–R6或全项目human+AI复核。

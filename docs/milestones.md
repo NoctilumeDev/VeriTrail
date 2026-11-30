@@ -12368,3 +12368,40 @@ human+AI全项目检查。
 
 - doc478完整资格链闭合后才使`R1_0_1_TERMINAL_CLOSED`、terminal contract frozen与projection 1.0 frozen/current生效；随后R1停止，
   不在同一资格链中启动post-R1 benchmark、外部开源集成、public Review、全项目复核或R2–R6。
+
+## Post-R1 counterexample qualification contract 0.1（2026-11-30）
+
+- PR #543已经把[文档478](478-r1-terminal-closure-and-public-state-contract.md)从
+  `base=cd0d381… / head=d0a5725…`精确合入`main@acaddb2497c9b9e2007ef3a25f5a11812bb54338`，tree
+  `a62fa8327a3b99a41cc4a10c1c9ba41d393f968a`。original/exact-main Public CI与Browser Smoke均attempt 1 SUCCESS
+  （15/15、15/15、1/1），没有rerun。
+- fresh README/project-state/doc477/doc478 Render与AGENTS/milestones raw observations各有唯一qualifying PASS；independent
+  reconciliation、140-artifact finite closeout与post-closeout integrity SHA-256分别为
+  `512e6ddaccc61a98bbac05eb9e3795a5df0c8b3fb23c08ee04ecefe1b0689a06`、
+  `a5d53c207f3daab2c72b7c0bbc69988b049da531be8212915ee490cb67e8d3b3`与
+  `baae494b3c5f7dbb0384d598f867096bc0a1650297d2d2888feb1091913309d9`。
+- 因此`R1_0_1_TERMINAL_CLOSED / R1_TERMINAL_CLOSURE_PUBLIC_STATE_CONTRACT_0_1_FROZEN /
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_1_0_FROZEN_CURRENT`已经生效，R1停止。PR #538/#539与更早全部FAIL、ERROR、CANCELLED、setup
+  failure和UNKNOWN继续保持原identity；primary audit SHA-256仍为
+  `4eb732f4af9719993b94af95227f1d91d36fde7165ec8551199f985122b7598c`。
+- fresh CONTROL LOOP建立[文档479](479-post-r1-counterexample-qualification-contract.md)，并把
+  [current project state](project-state.md)版本化为1.1 candidate；独立[文档480](480-veritrail-goal-and-method-route.md)保存长期产品目标、
+  方法路线与Capability Assembly边界。合同只冻结Definition / Execution / Observation /
+  Qualification / Baseline五层、执行后SubjectWorld identity、injection-hit-reachability denominator、adversarial/product world
+  分层、四结果字段、Oracle/mutation/metamorphic/holdout资格与finite baseline退出条件。
+- 当前只允许：
+
+  ```text
+  POST_R1_COUNTEREXAMPLE_QUALIFICATION_CONTRACT_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_1_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  VERITRAIL_GOAL_AND_METHOD_ROUTE_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  POST_R1_COUNTEREXAMPLE_BASELINE_NOT_STARTED_NOT_FROZEN
+  R1_PUBLIC_REVIEW_PRODUCT_NOT_STARTED
+  EXTERNAL_OSS_INTEGRATION_NOT_STARTED
+  POST_R1_HUMAN_AI_GLOBAL_REVIEW_NOT_STARTED
+  R2_R6_NOT_STARTED
+  ```
+
+- doc479/doc480不创建case、corpus、Fault Model、harness、Provider或public Review，不执行攻击，不修改Core，不接入外部系统。
+  自己的完整资格链闭合后只能冻结qualification contract、projection 1.1与目标/方法路线0.1 reference；随后必须返回fresh
+  CONTROL LOOP，不能自动开始后继施工。
