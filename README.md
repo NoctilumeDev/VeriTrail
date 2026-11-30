@@ -40,12 +40,23 @@ PR #545已经把doc481精确合入`main@698cfb9d1ff6345a4b9e6670e6fbde591d6815de
 （15/15、15/15、1/1），fresh readback、independent reconciliation、192-artifact finite closeout与post-closeout integrity全部闭合。
 因此doc481与`R1_PROJECT_STATE_PUBLIC_PROJECTION_1_2_FROZEN_CURRENT`已经生效。
 
-fresh CONTROL LOOP没有发现新的R1产品反例或重叠语义施工；按doc292 §10顺序，当前最小合法seam是只建立exact public source的
-[外部材料清单0.1 candidate](docs/482-post-r1-external-source-material-inventory-candidate.md)与
-[机器可读inventory](docs/post-r1-external-source-material-inventory-0.1.json)。当前只能记录
-`POST_R1_EXTERNAL_SOURCE_MATERIAL_INVENTORY_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN /
-R1_PROJECT_STATE_PUBLIC_PROJECTION_1_3_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。本候选不写expected，不创建Claim Inventory、case、
-Oracle、D/E、Fault Model、corpus或harness，不执行攻击，不接入外部工具；public Review、R2–R6及全项目human+AI复核仍未开始。
+PR #546已经把[外部材料清单0.1 candidate](docs/482-post-r1-external-source-material-inventory-candidate.md)与
+[机器可读inventory](docs/post-r1-external-source-material-inventory-0.1.json)精确合入
+`main@7e6cb22f70e9098b8f156fd71534dc4e040b4119`，tree `dd087e9606884a801e1b8c906e3a23342ef724fc`。
+original/exact-main Public CI与Browser Smoke均attempt 1 SUCCESS（15/15、15/15、1/1）；fresh raw/API/exact-git与installed-product
+readback、independent reconciliation、97-artifact finite closeout及post-closeout integrity全部闭合。因此source inventory 0.1与
+projection 1.3已冻结；HTTP 503/PARTIAL/UNKNOWN与setup failure继续保留原identity。
+
+fresh CONTROL LOOP现把最小seam收敛到
+[Post-R1 Claim Inventory 0.1 candidate](docs/483-post-r1-claim-inventory-candidate.md)与
+[机器可读Claim Inventory](docs/post-r1-claim-inventory-0.1.json)。当前只能记录
+`POST_R1_CLAIM_INVENTORY_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN /
+R1_PROJECT_STATE_PUBLIC_PROJECTION_1_4_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。10项claim均保留exact source与project binding；其中9项是
+当前资格候选，1项`BENEFIT`只登记并明确排除。CodeQL/Pyright仅作为只读工业能力侦察线索，不因工具存在而新增R1义务；若外部
+材料揭示既有承诺的真实矛盾，仍必须反馈CONTROL LOOP。本候选不创建case、Oracle、D/E、Fault Model、corpus、harness或
+adapter，不执行攻击或组件接入；public Review、正式human+AI全项目复核与R2–R6仍未开始。
+独立只读工业能力侦察已经完成，但其输入遗漏、增量捕获、静态/运行时import与遥测缺失线索尚未取得exact-source与case资格，
+当前保持`UNQUALIFIED / NOT_ADMITTED / NO_R1_BREACH_ESTABLISHED`。
 
 PR #472已使[same-attempt DerivationEvidence continuity private implementation](docs/411-r1-same-attempt-derivation-evidence-continuity-private-implementation-freeze-publication.md)
 完成原始门、保护合并、exact-main双门、fresh installed-product读回与独立reconciliation，所以该有界private
