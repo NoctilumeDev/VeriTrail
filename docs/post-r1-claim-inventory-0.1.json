@@ -1,0 +1,619 @@
+{
+  "schema": "veritrail/post-r1-claim-inventory/0.1",
+  "inventory_id": "POST_R1_CLAIM_INVENTORY_0_1",
+  "scope": "BOUNDED_CANDIDATE_CLAIMS_ADJACENT_TO_R1_PRIVATE_COMPOSITION",
+  "completeness_claim": "NONE",
+  "construction": {
+    "repository": "https://github.com/NoctilumeDev/VeriTrail.git",
+    "base_commit": "7e6cb22f70e9098b8f156fd71534dc4e040b4119",
+    "base_tree": "dd087e9606884a801e1b8c906e3a23342ef724fc",
+    "source_inventory_id": "POST_R1_EXTERNAL_SOURCE_MATERIAL_INVENTORY_0_1",
+    "source_inventory_sha256": "8aa220d9bb60d16c693ba2817b65d682b84fdb55ae1193bc95183c367e790c9e",
+    "capture_date": "2026-11-30"
+  },
+  "authority_ceiling": [
+    "TRACEABLE_CANDIDATE_INDEX_ONLY",
+    "NOT_A_CLAIM_TRUTH_QUALIFICATION",
+    "NOT_A_CASE_DEFINITION",
+    "NOT_AN_ORACLE_QUALIFICATION",
+    "NOT_A_COVERAGE_OBLIGATION_OR_DENOMINATOR",
+    "NOT_A_FULFILLMENT_RULE",
+    "NOT_A_CORPUS_OR_HARNESS",
+    "NOT_AN_ADVERSARIAL_EXECUTION",
+    "NOT_AN_EXTERNAL_COMPONENT_INTEGRATION",
+    "NOT_A_GLOBAL_PROJECT_REVIEW",
+    "NO_VERDICT_OR_NEXT_STAGE_AUTHORITY"
+  ],
+  "inventory_rules": {
+    "atomicity": "Each entry has one primary claim domain. A compound statement must be split before qualification.",
+    "dual_binding": "Each admitted entry binds an exact project commitment origin and exact material anchors that may explain, challenge, or help falsify that commitment.",
+    "commitment_origin": "Current R1 claims originate only from exact frozen project contracts and profiles; external tool capability does not create a new R1 obligation.",
+    "material_lead_role": "External specifications, implementations, tests, incidents, and issue records may provide semantic references, common-mode warnings, or falsification leads for an existing claim.",
+    "evidence_feedback": "A qualified contradiction or failed premise discovered from external material must return to the CONTROL LOOP and may explicitly reopen or version only the minimal affected frozen boundary; read-only reconnaissance does not suppress new facts.",
+    "reconnaissance_depth": "Bounded read-only reconnaissance may inspect implementation, tests, and issue records deeply enough to assess capability, provenance, coverage, failure semantics, and resource limits, but its output has no design, integration, Oracle, or Verdict authority.",
+    "oracle_independence": "Oracle independence is claim-specific and must examine shared obligation projections, normalization paths, assumptions, and common-mode failure; prior ignorance of a tool does not establish independence.",
+    "classification_is_not_admission": "FACT, RELATION, TRANSITION, and INTEGRITY labels do not by themselves admit an entry to the current post-R1 scope.",
+    "entry_is_not_obligation": "A Claim Inventory entry is not a CoverageObligation; entry count is not a coverage denominator.",
+    "freeze_meaning": "Inventory freeze would establish traceable bounded indexing only, not claim correctness, source-universe completeness, applicability, or attack authority.",
+    "benefit_boundary": "Source-backed BENEFIT entries are retained but excluded from the current post-R1 contract and denominator construction.",
+    "human_seal_authority": "Final task objective, acceptance applicability, required obligations, evidence classes, UNKNOWN boundary, resource budget, human-review requirements, and completion exit remain owned by the user or an explicitly delegated human authority."
+  },
+  "admission_dispositions": [
+    "CANDIDATE_IN_SCOPE",
+    "PENDING_SCOPE_DECISION",
+    "EXCLUDED_BY_CONTRACT"
+  ],
+  "claim_domains": [
+    "FACT",
+    "RELATION",
+    "TRANSITION",
+    "INTEGRITY",
+    "BENEFIT"
+  ],
+  "claims": [
+    {
+      "claim_id": "FACT-GIT-TREE-ENTRY-001",
+      "claim_definition_version": "0.1",
+      "claim_domain": "FACT",
+      "claim_text": "For an exact Git tree object, an enumerated entry exposes its object mode, object type, object name, and path.",
+      "lifecycle": "DISCOVERED_CANDIDATE",
+      "current_post_r1_scope": "CANDIDATE_IN_SCOPE",
+      "qualification_state": "NOT_STARTED",
+      "admission_disposition": "CANDIDATE_IN_SCOPE",
+      "admission_reason_codes": [
+        "EXACT_PUBLIC_SOURCE_BOUND",
+        "DIRECT_R1_SOURCE_SNAPSHOT_ADJACENCY",
+        "R1_PROFILE_COMPATIBLE"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "GIT_2_52_0_OBJECT_AND_TREE_MATERIAL",
+          "repository": "https://github.com/git/git.git",
+          "commit": "9a2fb147f2c61d0cab52c883e7e26f5b7948e3ed",
+          "path": "Documentation/git-ls-tree.adoc",
+          "git_blob_sha1": "6572095d8d69dca5ff044282b7e299060d83b7f4",
+          "sha256": "fb78c902d5496cab2e2891b4be8d5f88096ff7baa30957ceb70798b2129877d6",
+          "line_spans": [
+            "18-24",
+            "117-117"
+          ],
+          "anchor_summary": "The command lists a tree object's contents and documents the mode, type, object name, and path output fields."
+        }
+      ],
+      "project_bindings": [
+        {
+          "path": "docs/127-r1-source-snapshot-runtime-contract.md",
+          "git_blob_sha1": "3c8f855017609b71fe3dd837d958c10c212181e5",
+          "section": "2-4",
+          "profile": "R1_SOURCE_SNAPSHOT_EXACT_GIT_OBJECT_DATABASE",
+          "authority_owner": "SOURCE_SNAPSHOT_PROVIDER",
+          "binding_relation": "SUPPORTS_QUALIFICATION_OF_TERMINAL_TREE_ENTRY_FACT_SURFACE"
+        }
+      ],
+      "qualification_questions": [
+        "Does the future case bind one exact tree object rather than a moving ref or worktree path?",
+        "Does the observer preserve every terminal entry and unknown terminal mode without filtering by later parser success?",
+        "Can the entry bytes and object identity be independently recomputed from the same source world?"
+      ]
+    },
+    {
+      "claim_id": "FACT-GIT-OBJECT-READ-001",
+      "claim_definition_version": "0.1",
+      "claim_domain": "FACT",
+      "claim_text": "For an exact Git object name, Git exposes the object's type, size, or content through the documented object-read surface.",
+      "lifecycle": "DISCOVERED_CANDIDATE",
+      "current_post_r1_scope": "CANDIDATE_IN_SCOPE",
+      "qualification_state": "NOT_STARTED",
+      "admission_disposition": "CANDIDATE_IN_SCOPE",
+      "admission_reason_codes": [
+        "EXACT_PUBLIC_SOURCE_BOUND",
+        "DIRECT_R1_SOURCE_SNAPSHOT_ADJACENCY",
+        "R1_PROFILE_COMPATIBLE"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "GIT_2_52_0_OBJECT_AND_TREE_MATERIAL",
+          "repository": "https://github.com/git/git.git",
+          "commit": "9a2fb147f2c61d0cab52c883e7e26f5b7948e3ed",
+          "path": "Documentation/git-cat-file.adoc",
+          "git_blob_sha1": "c139f55a168d61fa0db8ef713c55d84468c9dc9d",
+          "sha256": "d0aa8df229295173f2a021518c924d6f41905122d9774b65f01c7535626d4c74",
+          "line_spans": [
+            "21-29"
+          ],
+          "anchor_summary": "The command documents object content and object property reads including type and size."
+        }
+      ],
+      "project_bindings": [
+        {
+          "path": "docs/127-r1-source-snapshot-runtime-contract.md",
+          "git_blob_sha1": "3c8f855017609b71fe3dd837d958c10c212181e5",
+          "section": "3-6",
+          "profile": "R1_SOURCE_SNAPSHOT_EXACT_GIT_OBJECT_DATABASE",
+          "authority_owner": "SOURCE_SNAPSHOT_PROVIDER",
+          "binding_relation": "SUPPORTS_QUALIFICATION_OF_CANONICAL_OBJECT_BYTE_ACQUISITION"
+        }
+      ],
+      "qualification_questions": [
+        "Are canonical bytes owned once and passed forward rather than verified by path and later reread from the path?",
+        "Are semantic source identity and operational read provenance recorded separately?",
+        "Does any object-read failure remain visible instead of becoming an empty source result?"
+      ]
+    },
+    {
+      "claim_id": "FACT-PY310-AST-ANCHOR-001",
+      "claim_definition_version": "0.1",
+      "claim_domain": "FACT",
+      "claim_text": "CPython 3.10 AST position fields use UTF-8 byte offsets, and an end position, when present, is after the last symbol of the source range.",
+      "lifecycle": "DISCOVERED_CANDIDATE",
+      "current_post_r1_scope": "CANDIDATE_IN_SCOPE",
+      "qualification_state": "NOT_STARTED",
+      "admission_disposition": "CANDIDATE_IN_SCOPE",
+      "admission_reason_codes": [
+        "EXACT_PUBLIC_SOURCE_BOUND",
+        "DIRECT_R1_CODE_FACT_ADJACENCY",
+        "R1_PYTHON_3_10_PROFILE"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "CPYTHON_3_10_21_LANGUAGE_AND_AST_MATERIAL",
+          "repository": "https://github.com/python/cpython.git",
+          "commit": "3a19c2f0b3e91ce8f23d0cc64d4c9ee557823f24",
+          "path": "Doc/library/ast.rst",
+          "git_blob_sha1": "17ab87f842d8fc0201ee51317b5c2b0d0bbbacff",
+          "sha256": "3a6cc56c482faf51365baad7f86f583c6f4b7c4dfdec3c2d6099df28f4a33cc4",
+          "line_spans": [
+            "84-94"
+          ],
+          "anchor_summary": "The AST reference defines line positions and UTF-8 byte-offset columns, including optional end positions."
+        }
+      ],
+      "project_bindings": [
+        {
+          "path": "docs/120-r1-schema-and-canonical-identity-contract.md",
+          "git_blob_sha1": "aa4f987c1e1725bb63facf3bbf5ff05980d57b10",
+          "section": "7.1",
+          "profile": "R1_PYTHON_3_10_STRUCTURE_PROFILE",
+          "authority_owner": "FACT_PROVIDER",
+          "binding_relation": "SUPPORTS_QUALIFICATION_OF_RAW_BLOB_ANCHOR_MAPPING"
+        }
+      ],
+      "qualification_questions": [
+        "Does the implementation map CPython UTF-8 offsets back to the exact raw blob bytes while preserving BOM and CRLF identity?",
+        "Are absent or ambiguous end offsets retained as unavailable rather than guessed?",
+        "Does the case distinguish parser coordinates from raw-byte source identity?"
+      ]
+    },
+    {
+      "claim_id": "FACT-PY310-IMPORT-ALIAS-001",
+      "claim_definition_version": "0.1",
+      "claim_domain": "FACT",
+      "claim_text": "CPython 3.10 represents import statements with Import or ImportFrom nodes and represents every imported name with an alias containing name and optional asname; ImportFrom also carries module and relative level.",
+      "lifecycle": "DISCOVERED_CANDIDATE",
+      "current_post_r1_scope": "CANDIDATE_IN_SCOPE",
+      "qualification_state": "NOT_STARTED",
+      "admission_disposition": "CANDIDATE_IN_SCOPE",
+      "admission_reason_codes": [
+        "EXACT_PUBLIC_SOURCE_BOUND",
+        "DIRECT_R1_CODE_FACT_ADJACENCY",
+        "R1_PYTHON_3_10_PROFILE"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "CPYTHON_3_10_21_LANGUAGE_AND_AST_MATERIAL",
+          "repository": "https://github.com/python/cpython.git",
+          "commit": "3a19c2f0b3e91ce8f23d0cc64d4c9ee557823f24",
+          "path": "Doc/library/ast.rst",
+          "git_blob_sha1": "17ab87f842d8fc0201ee51317b5c2b0d0bbbacff",
+          "sha256": "3a6cc56c482faf51365baad7f86f583c6f4b7c4dfdec3c2d6099df28f4a33cc4",
+          "line_spans": [
+            "923-968"
+          ],
+          "anchor_summary": "The AST reference documents Import, ImportFrom, alias, module, relative level, name, and asname."
+        }
+      ],
+      "project_bindings": [
+        {
+          "path": "docs/252-r1-fact-projection-universe-and-fulfillment-contract.md",
+          "git_blob_sha1": "3be9d9c9fb0b697efd086c4eac8bb4a6f339f3a4",
+          "section": "5-8",
+          "profile": "R1_PYTHON_3_10_STRUCTURE_PROFILE",
+          "authority_owner": "FACT_PROVIDER",
+          "binding_relation": "SUPPORTS_QUALIFICATION_OF_IMPORT_DECLARATION_FACT_COMPLETENESS"
+        }
+      ],
+      "qualification_questions": [
+        "Does every syntactic alias occurrence yield exactly one bound import-declaration fact?",
+        "Are absolute, relative, star, aliased, and multi-name forms represented without ambient import resolution?",
+        "Is the complete applicable AST occurrence universe independent of the facts actually emitted?"
+      ]
+    },
+    {
+      "claim_id": "RELATION-PY310-IMPORT-FORM-001",
+      "claim_definition_version": "0.1",
+      "claim_domain": "RELATION",
+      "claim_text": "A Python 3.10 import statement has a syntax-level relation between its Import or ImportFrom occurrence and each alias occurrence, including module and relative-level attributes where applicable.",
+      "lifecycle": "DISCOVERED_CANDIDATE",
+      "current_post_r1_scope": "CANDIDATE_IN_SCOPE",
+      "qualification_state": "NOT_STARTED",
+      "admission_disposition": "CANDIDATE_IN_SCOPE",
+      "admission_reason_codes": [
+        "EXACT_PUBLIC_SOURCE_BOUND",
+        "DIRECT_R1_TYPED_RELATION_ADJACENCY",
+        "NO_RUNTIME_IMPORT_RESOLUTION_CLAIM"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "CPYTHON_3_10_21_LANGUAGE_AND_AST_MATERIAL",
+          "repository": "https://github.com/python/cpython.git",
+          "commit": "3a19c2f0b3e91ce8f23d0cc64d4c9ee557823f24",
+          "path": "Doc/library/ast.rst",
+          "git_blob_sha1": "17ab87f842d8fc0201ee51317b5c2b0d0bbbacff",
+          "sha256": "3a6cc56c482faf51365baad7f86f583c6f4b7c4dfdec3c2d6099df28f4a33cc4",
+          "line_spans": [
+            "923-968"
+          ],
+          "anchor_summary": "The AST shape supplies the syntax-level parent, alias, module, and level material for a bounded structural relation."
+        },
+        {
+          "source_id": "CPYTHON_3_10_21_LANGUAGE_AND_AST_MATERIAL",
+          "repository": "https://github.com/python/cpython.git",
+          "commit": "3a19c2f0b3e91ce8f23d0cc64d4c9ee557823f24",
+          "path": "Doc/reference/simple_stmts.rst",
+          "git_blob_sha1": "122533035271050e6097a3b48b022bb4850bdaa4",
+          "sha256": "c7f546923adc819ef8514c9ea3e32681cd0d87aa5c03a8a1093c38a9c0083645",
+          "line_spans": [
+            "741-801"
+          ],
+          "anchor_summary": "The language reference distinguishes module finding/loading from local-name binding and illustrates import forms."
+        }
+      ],
+      "project_bindings": [
+        {
+          "path": "docs/299-r1-relation-provider-import-form-conformance-correction-contract.md",
+          "git_blob_sha1": "bb0fee25f57409b294ca49d374eb486ff0536588",
+          "section": "5-8",
+          "profile": "R1_PYTHON_3_10_TYPED_STRUCTURAL_RELATIONS",
+          "authority_owner": "RELATION_PROVIDER",
+          "binding_relation": "SUPPORTS_QUALIFICATION_OF_IMPORT_FORM_RELATION_CONFORMANCE"
+        }
+      ],
+      "qualification_questions": [
+        "Is the relation derived only from the exact authoritative facts and syntax occurrence universe?",
+        "Does the claim remain structural and avoid asserting the runtime module selected by an environment?",
+        "Are missing, duplicate, or extra occurrence-to-fact assignments exposed by an independent denominator?"
+      ]
+    },
+    {
+      "claim_id": "TRANSITION-SNAPSHOT-TO-FACT-001",
+      "claim_definition_version": "0.1",
+      "claim_domain": "TRANSITION",
+      "claim_text": "Code facts and their source anchors must be derived from the canonical bytes of the exact SourceSnapshot object consumed for the same qualified attempt.",
+      "lifecycle": "DISCOVERED_CANDIDATE",
+      "current_post_r1_scope": "CANDIDATE_IN_SCOPE",
+      "qualification_state": "NOT_STARTED",
+      "admission_disposition": "CANDIDATE_IN_SCOPE",
+      "admission_reason_codes": [
+        "R1_VERTICAL_SEAM",
+        "EXACT_SOURCE_AND_PROJECT_BINDING_AVAILABLE",
+        "SAME_WORLD_CONTINUITY_REQUIRED"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "GIT_2_52_0_OBJECT_AND_TREE_MATERIAL",
+          "repository": "https://github.com/git/git.git",
+          "commit": "9a2fb147f2c61d0cab52c883e7e26f5b7948e3ed",
+          "path": "Documentation/git-cat-file.adoc",
+          "git_blob_sha1": "c139f55a168d61fa0db8ef713c55d84468c9dc9d",
+          "sha256": "d0aa8df229295173f2a021518c924d6f41905122d9774b65f01c7535626d4c74",
+          "line_spans": [
+            "21-29"
+          ],
+          "anchor_summary": "The object-read surface supplies exact object content and properties for the upstream side of the seam."
+        },
+        {
+          "source_id": "CPYTHON_3_10_21_LANGUAGE_AND_AST_MATERIAL",
+          "repository": "https://github.com/python/cpython.git",
+          "commit": "3a19c2f0b3e91ce8f23d0cc64d4c9ee557823f24",
+          "path": "Doc/library/ast.rst",
+          "git_blob_sha1": "17ab87f842d8fc0201ee51317b5c2b0d0bbbacff",
+          "sha256": "3a6cc56c482faf51365baad7f86f583c6f4b7c4dfdec3c2d6099df28f4a33cc4",
+          "line_spans": [
+            "84-94"
+          ],
+          "anchor_summary": "The AST coordinate surface supplies the downstream source-range semantics."
+        }
+      ],
+      "project_bindings": [
+        {
+          "path": "docs/127-r1-source-snapshot-runtime-contract.md",
+          "git_blob_sha1": "3c8f855017609b71fe3dd837d958c10c212181e5",
+          "section": "6",
+          "profile": "R1_SOURCE_SNAPSHOT_TO_CODE_FACTS",
+          "authority_owner": "SOURCE_SNAPSHOT_PROVIDER_AND_FACT_PROVIDER",
+          "binding_relation": "REQUIRES_SINGLE_CANONICAL_BYTE_OWNERSHIP"
+        },
+        {
+          "path": "docs/120-r1-schema-and-canonical-identity-contract.md",
+          "git_blob_sha1": "aa4f987c1e1725bb63facf3bbf5ff05980d57b10",
+          "section": "7.1",
+          "profile": "R1_SOURCE_SNAPSHOT_TO_CODE_FACTS",
+          "authority_owner": "FACT_PROVIDER",
+          "binding_relation": "REQUIRES_RAW_BLOB_ANCHOR_CONTINUITY"
+        }
+      ],
+      "qualification_questions": [
+        "Can a mutation between path verification and parser consumption change the bytes without changing the recorded source identity?",
+        "Does every produced anchor point into the exact canonical byte object that the parser consumed?",
+        "Are decode, parse, or anchor failures retained as blockers rather than omitted files?"
+      ]
+    },
+    {
+      "claim_id": "TRANSITION-FACT-TO-RELATION-001",
+      "claim_definition_version": "0.1",
+      "claim_domain": "TRANSITION",
+      "claim_text": "Typed import relations must consume the exact authoritative FactSet and occurrence universe from the same live attempt, without digest-only stitching or replay.",
+      "lifecycle": "DISCOVERED_CANDIDATE",
+      "current_post_r1_scope": "CANDIDATE_IN_SCOPE",
+      "qualification_state": "NOT_STARTED",
+      "admission_disposition": "CANDIDATE_IN_SCOPE",
+      "admission_reason_codes": [
+        "R1_HORIZONTAL_SEAM",
+        "SAME_ATTEMPT_BINDING_REQUIRED",
+        "ONE_SHOT_LIFECYCLE_REQUIRED"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "CPYTHON_3_10_21_LANGUAGE_AND_AST_MATERIAL",
+          "repository": "https://github.com/python/cpython.git",
+          "commit": "3a19c2f0b3e91ce8f23d0cc64d4c9ee557823f24",
+          "path": "Doc/library/ast.rst",
+          "git_blob_sha1": "17ab87f842d8fc0201ee51317b5c2b0d0bbbacff",
+          "sha256": "3a6cc56c482faf51365baad7f86f583c6f4b7c4dfdec3c2d6099df28f4a33cc4",
+          "line_spans": [
+            "923-968"
+          ],
+          "anchor_summary": "The import and alias node structure supplies the bounded semantic material passed across the seam."
+        }
+      ],
+      "project_bindings": [
+        {
+          "path": "docs/165-r1-relation-derivation-authority-and-operand-continuity-contract.md",
+          "git_blob_sha1": "91c17f37ee2f1ed1ec842623e6bd67f80909b613",
+          "section": "Relation derivation authority and operand continuity",
+          "profile": "R1_FACTSET_TO_TYPED_RELATIONS",
+          "authority_owner": "RELATION_PROVIDER",
+          "binding_relation": "REQUIRES_EXACT_FACTSET_AND_LIVE_BUDGET_CONTEXT"
+        },
+        {
+          "path": "docs/299-r1-relation-provider-import-form-conformance-correction-contract.md",
+          "git_blob_sha1": "bb0fee25f57409b294ca49d374eb486ff0536588",
+          "section": "5-8",
+          "profile": "R1_FACTSET_TO_TYPED_RELATIONS",
+          "authority_owner": "RELATION_PROVIDER",
+          "binding_relation": "REQUIRES_BIDIRECTIONAL_OCCURRENCE_ASSIGNMENT"
+        }
+      ],
+      "qualification_questions": [
+        "Can same bytes from a different attempt or authority owner be incorrectly accepted?",
+        "Can upstream conflict, gap, or required-provider non-success be replaced by an empty relation set?",
+        "Can a consumed one-shot operand be replayed into another relation derivation?"
+      ]
+    },
+    {
+      "claim_id": "INTEGRITY-SNAPSHOT-INVENTORY-001",
+      "claim_definition_version": "0.1",
+      "claim_domain": "INTEGRITY",
+      "claim_text": "A qualified SourceSnapshot terminal inventory must preserve the complete terminal entry universe of the exact selected Git tree, including entries unsupported by later parsers.",
+      "lifecycle": "DISCOVERED_CANDIDATE",
+      "current_post_r1_scope": "CANDIDATE_IN_SCOPE",
+      "qualification_state": "NOT_STARTED",
+      "admission_disposition": "CANDIDATE_IN_SCOPE",
+      "admission_reason_codes": [
+        "R1_SOURCE_INTEGRITY_BOUNDARY",
+        "DENOMINATOR_INDEPENDENCE_REQUIRED",
+        "UNKNOWN_AND_UNSUPPORTED_ENTRY_PRESERVATION_REQUIRED"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "GIT_2_52_0_OBJECT_AND_TREE_MATERIAL",
+          "repository": "https://github.com/git/git.git",
+          "commit": "9a2fb147f2c61d0cab52c883e7e26f5b7948e3ed",
+          "path": "Documentation/git-ls-tree.adoc",
+          "git_blob_sha1": "6572095d8d69dca5ff044282b7e299060d83b7f4",
+          "sha256": "fb78c902d5496cab2e2891b4be8d5f88096ff7baa30957ceb70798b2129877d6",
+          "line_spans": [
+            "18-24",
+            "117-117"
+          ],
+          "anchor_summary": "The tree listing surface supplies an independently enumerable entry universe."
+        }
+      ],
+      "project_bindings": [
+        {
+          "path": "docs/127-r1-source-snapshot-runtime-contract.md",
+          "git_blob_sha1": "3c8f855017609b71fe3dd837d958c10c212181e5",
+          "section": "2-4",
+          "profile": "R1_SOURCE_SNAPSHOT_EXACT_GIT_OBJECT_DATABASE",
+          "authority_owner": "SOURCE_SNAPSHOT_PROVIDER",
+          "binding_relation": "REQUIRES_COMPLETE_TERMINAL_INVENTORY_INDEPENDENT_OF_DOWNSTREAM_OUTPUT"
+        }
+      ],
+      "qualification_questions": [
+        "Is the terminal entry universe derived from the exact tree rather than from successfully parsed files?",
+        "Are unknown modes, submodules, symlinks, and unsupported content retained with bounded status rather than omitted?",
+        "Can a source entry disappear from later coverage without leaving a blocker or unknown state?"
+      ]
+    },
+    {
+      "claim_id": "INTEGRITY-STAGE-KNOWLEDGE-001",
+      "claim_definition_version": "0.1",
+      "claim_domain": "INTEGRITY",
+      "claim_text": "Across R1 stage and seam composition, unavailable, blocked, conflicted, missing, and unobserved knowledge must remain visible and must not be promoted to known or covered by local success, retry, replay, or old evidence.",
+      "lifecycle": "DISCOVERED_CANDIDATE",
+      "current_post_r1_scope": "CANDIDATE_IN_SCOPE",
+      "qualification_state": "NOT_STARTED",
+      "admission_disposition": "CANDIDATE_IN_SCOPE",
+      "admission_reason_codes": [
+        "R1_GLOBAL_COMPOSITION_INTEGRITY",
+        "FAILURE_SEMANTICS_PRESERVATION_REQUIRED",
+        "NO_CROSS_WORLD_OR_CROSS_ATTEMPT_STITCHING"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "CPYTHON_3_10_21_LANGUAGE_AND_AST_MATERIAL",
+          "repository": "https://github.com/python/cpython.git",
+          "commit": "3a19c2f0b3e91ce8f23d0cc64d4c9ee557823f24",
+          "path": "Doc/reference/import.rst",
+          "git_blob_sha1": "3f55a0b790086042b39aaa0a1d3178aa1a20add1",
+          "sha256": "59a42bb958f56374a27a52511d4dca1b3a855805177071470bf6c361a1b93099",
+          "line_spans": [
+            "36-41"
+          ],
+          "anchor_summary": "The import reference explicitly includes a failure outcome when the named module cannot be found."
+        }
+      ],
+      "project_bindings": [
+        {
+          "path": "docs/267-r1-review-slice-set-coverage-composition-qualification-contract.md",
+          "git_blob_sha1": "c68a48eb40f5bddcafbf8d33303b99aef8f50b98",
+          "section": "Cross-stage reconciliation and CoverageLedger states",
+          "profile": "R1_PRIVATE_GLOBAL_COMPOSITION",
+          "authority_owner": "STAGE_AUTHORITIES_AND_GLOBAL_COMPOSITION_AUTHORITY",
+          "binding_relation": "REQUIRES_BLOCKER_UNKNOWN_AND_DENOMINATOR_CONTINUITY"
+        },
+        {
+          "path": "docs/332-r1-negative-world-coverage-authority-recovery-contract.md",
+          "git_blob_sha1": "e510877ae580070c85153d826099cecd3b63e039",
+          "section": "Negative-world authority separation",
+          "profile": "R1_PRIVATE_GLOBAL_COMPOSITION",
+          "authority_owner": "INDEPENDENT_NEGATIVE_WORLD_VALIDATOR",
+          "binding_relation": "FORBIDS_PLACEHOLDER_SUCCESS_AND_REPLAY"
+        },
+        {
+          "path": "docs/463-r1-versioned-global-composition-authority-contract.md",
+          "git_blob_sha1": "6a7f4642610b729b1395a4e0b933403cdc1fce88",
+          "section": "Authority split, eight worlds, and failure propagation",
+          "profile": "R1_PRIVATE_GLOBAL_COMPOSITION",
+          "authority_owner": "GLOBAL_COMPOSITION_AUTHORITY_AND_CORE",
+          "binding_relation": "REQUIRES_EXACT_CONTEXT_AND_NON_SUCCESS_PROPAGATION"
+        }
+      ],
+      "qualification_questions": [
+        "Can a partial upstream success erase a blocked or unknown item from a downstream denominator?",
+        "Can stale success, retry, replay, or equal bytes from a different world satisfy a current obligation?",
+        "Can cleanup or consumer observation failure be hidden behind a previously computed local success?"
+      ]
+    },
+    {
+      "claim_id": "BENEFIT-HUMAN-REVIEW-FOCUS-001",
+      "claim_definition_version": "0.1",
+      "claim_domain": "BENEFIT",
+      "claim_text": "Moving pre-agreed verification obligations into reusable rules may let people concentrate more of their effort on questions that still require human judgment.",
+      "lifecycle": "FUTURE_TASK_OR_PRODUCT_CLAIM",
+      "current_post_r1_scope": "EXCLUDED_BY_CONTRACT",
+      "qualification_state": "NOT_STARTED",
+      "admission_disposition": "EXCLUDED_BY_CONTRACT",
+      "admission_reason_codes": [
+        "SOURCE_BACKED_PROJECT_DIRECTION",
+        "UTILITY_IMPROVEMENT_REQUIRES_SEPARATE_PRODUCT_EVALUATION",
+        "CURRENT_POST_R1_CONTRACT_EXCLUDES_BENEFIT_DENOMINATOR"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "VERITRAIL_PUBLIC_README_DIRECTION",
+          "repository": "https://github.com/NoctilumeDev/VeriTrail.git",
+          "commit": "7e6cb22f70e9098b8f156fd71534dc4e040b4119",
+          "path": "README.md",
+          "git_blob_sha1": "78eb152f9161ba198fc6d8b0d41dafff2c2fcb81",
+          "line_spans": [
+            "10-11"
+          ],
+          "anchor_summary": "The README states this as a long-term direction and explicitly says it is not a verified scale benefit."
+        }
+      ],
+      "project_bindings": [
+        {
+          "path": "docs/480-veritrail-goal-and-method-route.md",
+          "git_blob_sha1": "8a52031091cd6a102280d2f5b59203ef8b248dc0",
+          "section": "Product objective and authority boundaries",
+          "profile": "FUTURE_PRODUCT_EVALUATION",
+          "authority_owner": "HUMAN_TASK_AUTHORITY_AND_FUTURE_PRODUCT_EVALUATION",
+          "binding_relation": "RETAINS_NORTH_STAR_WITHOUT_CURRENT_QUALIFICATION"
+        }
+      ],
+      "qualification_questions": [
+        "Which bounded user population, task class, baseline workflow, and observation period define the future benefit claim?",
+        "Which outcome measures distinguish reduced review labor from displaced labor, missed defects, or lower confidence?",
+        "What human authority seals acceptable tradeoffs and the future product-evaluation exit criteria?"
+      ]
+    }
+  ],
+  "capability_reconnaissance_leads": [
+    {
+      "lead_id": "CAPABILITY-LEAD-CODEQL-PYTHON-EXTRACTION",
+      "source_id": "CODEQL_PYTHON_EXTRACTOR_MATERIAL",
+      "source_coordinate": "github/codeql@46b68fce707c26f8d580148eed4c070ae622f971:python/extractor/README.md",
+      "observed_capability_surface": "Independent Python file or directory extraction with file, AST, scope, and control-flow material.",
+      "disposition": "READ_ONLY_RECONNAISSANCE_INPUT_ONLY",
+      "new_obligation_inference": "FORBIDDEN",
+      "existing_claim_falsification_feedback": "REQUIRED_WHEN_QUALIFIED_EVIDENCE_CONTRADICTS_AN_EXISTING_COMMITMENT",
+      "inspection_depth": "IMPLEMENTATION_TESTS_AND_ISSUES_ALLOWED_FOR_BOUNDED_CAPABILITY_AND_LIMIT_ASSESSMENT",
+      "current_post_r1_scope": "EXCLUDED_BY_CONTRACT",
+      "assembly_state": "NOT_STARTED"
+    },
+    {
+      "lead_id": "CAPABILITY-LEAD-PYRIGHT-IMPORT-RESOLUTION",
+      "source_id": "PYRIGHT_PARSER_AND_IMPORT_RESOLUTION_MATERIAL",
+      "source_coordinate": "microsoft/pyright@2981f9f1ce41be5c15667da1f7a3cfda4f245089:docs/import-resolution.md",
+      "observed_capability_surface": "Environment- and configuration-aware Python import resolution.",
+      "disposition": "READ_ONLY_RECONNAISSANCE_INPUT_ONLY",
+      "new_obligation_inference": "FORBIDDEN",
+      "existing_claim_falsification_feedback": "REQUIRED_WHEN_QUALIFIED_EVIDENCE_CONTRADICTS_AN_EXISTING_COMMITMENT",
+      "inspection_depth": "IMPLEMENTATION_TESTS_AND_ISSUES_ALLOWED_FOR_BOUNDED_CAPABILITY_AND_LIMIT_ASSESSMENT",
+      "current_post_r1_scope": "EXCLUDED_BY_CONTRACT",
+      "assembly_state": "NOT_STARTED"
+    }
+  ],
+  "explicit_non_derivations": [
+    "No claim entry creates a CoverageObligation.",
+    "No claim entry or classification establishes applicability.",
+    "No claim entry establishes a case outcome, Oracle, or Verdict.",
+    "No external capability lead creates a new VeriTrail obligation or authorizes installation, adapter implementation, or runtime execution merely because the tool has that capability.",
+    "External material may challenge an existing commitment; a qualified contradiction must return to the CONTROL LOOP rather than being quarantined as future assembly knowledge.",
+    "No BENEFIT entry enters the current post-R1 coverage denominator.",
+    "No inventory count can be used as D or E.",
+    "No inventory freeze can complete the future human-plus-AI global project review."
+  ],
+  "formal_global_review": {
+    "state": "POST_R1_HUMAN_AI_GLOBAL_REVIEW_NOT_STARTED",
+    "timing": "AFTER_POST_R1_BASELINE_AND_BEFORE_CAPABILITY_ASSEMBLY",
+    "relationship": "This inventory may provide an index and scoping input, but the formal review must qualify its own finite system scope and denominator and must not inherit inventory completeness."
+  },
+  "industrial_capability_reconnaissance": {
+    "state": "READ_ONLY_COMPLETED_SEPARATE_AUTHORITY_LINE",
+    "scope": "CAPABILITY_LIMIT_FAILURE_MODE_AND_IMPLEMENTATION_BOUNDARY_OBSERVATION",
+    "repository_write_authority": "NONE",
+    "claim_or_obligation_authority": "NONE",
+    "design_integration_oracle_or_verdict_authority": "NONE",
+    "output_admission": "NOT_ADMITTED_TO_CURRENT_CLAIM_INVENTORY",
+    "counterexample_lead_state": "UNQUALIFIED_EXTERNAL_LEADS_REPORTED_NO_R1_BREACH_ESTABLISHED",
+    "feedback_rule": "Qualified contradictions to an existing frozen claim return to the CONTROL LOOP; capability availability alone does not create an obligation."
+  },
+  "not_started": [
+    "CLAIM_QUALIFICATION",
+    "CASE_QUALIFICATION",
+    "ORACLE_INDEPENDENCE_AUDIT",
+    "ORACLE_FALSIFIER_SUITE",
+    "COVERAGE_OBLIGATION_CONSTRUCTION",
+    "COVERAGE_DENOMINATOR_CONSTRUCTION",
+    "FULFILLMENT_RULE_CONSTRUCTION",
+    "FAULT_MODEL",
+    "CORPUS",
+    "HARNESS",
+    "ADVERSARIAL_DUT_EXECUTION",
+    "EXTERNAL_COMPONENT_INTEGRATION",
+    "FORMAL_HUMAN_AI_GLOBAL_PROJECT_REVIEW",
+    "R2_R6"
+  ]
+}

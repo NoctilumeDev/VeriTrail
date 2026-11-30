@@ -11640,3 +11640,26 @@ commit、blob/tree、raw-byte SHA-256与许可边界。当前仅为
 R1_PROJECT_STATE_PUBLIC_PROJECTION_1_3_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。不得写expected、创建Claim Inventory、case、Oracle、
 D/E、Fault Model、corpus或harness，执行攻击，接入外部工具或启动public Review、全项目复核与R2–R6。完整资格链闭合后也必须
 返回fresh CONTROL LOOP，不得在同一资格链中自动进入下一步。
+
+- PR #546随后把external source material inventory从`base=698cfb9d1ff6345a4b9e6670e6fbde591d6815de`、
+  `head=a5f97c98efd5262f111ce1fa9101cbc7b4b4e04e`精确合入
+  `main@7e6cb22f70e9098b8f156fd71534dc4e040b4119`，tree
+  `dd087e9606884a801e1b8c906e3a23342ef724fc`。original/exact-main Public CI与Browser Smoke均attempt 1 SUCCESS
+  （15/15、15/15、1/1）；fresh raw/API/exact-git与installed-product readback、independent reconciliation、97-artifact finite
+  closeout及post-closeout integrity均已闭合。因此`POST_R1_EXTERNAL_SOURCE_MATERIAL_INVENTORY_0_1_FROZEN /
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_1_3_FROZEN_CURRENT`已经生效；HTTP 503/PARTIAL/UNKNOWN及setup failure保持原identity。
+  fresh CONTROL LOOP现建立
+  `docs/483-post-r1-claim-inventory-candidate.md`与`docs/post-r1-claim-inventory-0.1.json`。当前10项claim中9项为
+  `CANDIDATE_IN_SCOPE`，1项`BENEFIT`保持`FUTURE_TASK_OR_PRODUCT_CLAIM / EXCLUDED_BY_CONTRACT / NOT_STARTED`；Claim entry
+  不是CoverageObligation，entry count不是D/E。R1被测承诺只能来自冻结项目合同；外部spec、实现、测试、事故与issue可以提供
+  语义参照、common-mode warning或反例线索，但外部工具具备能力X不能给当前R1新增义务X。外部材料若形成qualified contradiction，
+  必须返回CONTROL LOOP，经claim-specific case/Oracle qualification处理，必要时显式reopen/version最小冻结边界；不得以
+  `READ_ONLY`为由隔离新事实。CodeQL/Pyright当前只作capability reconnaissance lead，不取得claim、design、integration、Oracle
+  或Verdict authority。独立工业能力侦察已处于`READ_ONLY_COMPLETED_SEPARATE_AUTHORITY_LINE`，可深入实现、测试与issue判断
+  真实能力、限制和failure modes，但产物未进入本candidate。它报告的输入遗漏、增量捕获、静态/运行时import与遥测缺失线索均
+  保持`UNQUALIFIED / NOT_ADMITTED / NO_R1_BREACH_ESTABLISHED`，以后须经exact-source capture与case-specific qualification。当前只能记录
+  `POST_R1_CLAIM_INVENTORY_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN /
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_1_4_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`；case、Oracle、D/E、Fault Model、corpus、harness、
+  adversarial execution、external component integration、public Review、正式human+AI全项目复核与R2–R6均未开始。本candidate只允许
+  README、AGENTS、doc483、Claim Inventory JSON、project-state与milestones；完整资格链闭合后必须返回fresh CONTROL LOOP，不得
+  在同一链中自动继续。

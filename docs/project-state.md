@@ -7,32 +7,33 @@
 ## 投影身份
 
 ```text
-projection_contract: R1_PROJECT_STATE_PUBLIC_PROJECTION_1_3
-projection_status_rule: IF_DOC482_ALL_FINAL_GATES_CLOSED_THEN_FROZEN_CURRENT_ELSE_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
-construction_exact_base: 698cfb9d1ff6345a4b9e6670e6fbde591d6815de
-construction_tree: 3ea9c5230c387dd9f366d4b0034db2961897661b
-last_qualified_projection: R1_PROJECT_STATE_PUBLIC_PROJECTION_1_2_FROZEN_CURRENT
+projection_contract: R1_PROJECT_STATE_PUBLIC_PROJECTION_1_4
+projection_status_rule: IF_DOC483_ALL_FINAL_GATES_CLOSED_THEN_FROZEN_CURRENT_ELSE_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+construction_exact_base: 7e6cb22f70e9098b8f156fd71534dc4e040b4119
+construction_tree: dd087e9606884a801e1b8c906e3a23342ef724fc
+last_qualified_projection: R1_PROJECT_STATE_PUBLIC_PROJECTION_1_3_FROZEN_CURRENT
 post_r1_qualification_contract_0_1: FROZEN_QUALIFIED_HISTORY
 coverage_denominator_binding_correction_0_1: DOC481_FROZEN_QUALIFIED_HISTORY
-external_source_material_inventory_candidate: DOC482_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+external_source_material_inventory_0_1: DOC482_FROZEN_QUALIFIED_HISTORY
+claim_inventory_candidate: DOC483_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
 goal_and_method_route: DOC480_FROZEN_REFERENCE_UNCHANGED
 upstream_r1_state: R1_0_1_TERMINAL_CLOSED
 ```
 
-在[external source material inventory 0.1 candidate](482-post-r1-external-source-material-inventory-candidate.md)全部最后门闭合以前，
-本页只能是`R1_PROJECT_STATE_PUBLIC_PROJECTION_1_3_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`；doc482与配套JSON仍是
-`POST_R1_EXTERNAL_SOURCE_MATERIAL_INVENTORY_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。
+在[Post-R1 Claim Inventory 0.1 candidate](483-post-r1-claim-inventory-candidate.md)全部最后门闭合以前，本页只能是
+`R1_PROJECT_STATE_PUBLIC_PROJECTION_1_4_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`；doc483与配套JSON仍是
+`POST_R1_CLAIM_INVENTORY_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。
 `projection_status_rule`不是自我认证。
 
 全部最后门闭合以后，外部资格证据才使：
 
 ```text
-R1_PROJECT_STATE_PUBLIC_PROJECTION_1_3_FROZEN_CURRENT
-POST_R1_EXTERNAL_SOURCE_MATERIAL_INVENTORY_0_1_FROZEN
+R1_PROJECT_STATE_PUBLIC_PROJECTION_1_4_FROZEN_CURRENT
+POST_R1_CLAIM_INVENTORY_0_1_FROZEN
 ```
 
-成为事实。Claim Inventory、case qualification、Oracle、Corpus、Fault Model、具体CoverageDenominator、FulfillmentRule、harness与
-counterexample baseline仍未创建、未执行、未冻结。
+成为事实。Claim qualification、case qualification、Oracle、Corpus、Fault Model、具体CoverageDenominator、FulfillmentRule、
+harness与counterexample baseline仍未创建、未执行、未冻结。
 
 ## 当前最小post-R1 seam
 
@@ -47,15 +48,23 @@ a31c6e1d69140e982f7e7ab48f77563a9d9f657735ab083d1f5b847839dfe191
 6b8564bf0dcddcb4bf4d1126bfb9a8a600f028c31905df8a9269b807af0a831b
 ```
 
-因此doc481 0.1与projection 1.2均已冻结。fresh CONTROL LOOP没有发现新的R1产品反例、未归层语义施工或重叠active PR；按
-doc292 §10第1步，当前最小合法seam是doc482与
-[机器可读inventory](post-r1-external-source-material-inventory-0.1.json)。它只保存CPython、Git、CodeQL与Pyright材料的exact
-commit、blob/tree、raw-byte SHA-256与许可边界，不写expected，也不授予外部来源truth、ground truth、Oracle或Verdict authority。
+因此doc481 0.1与projection 1.2均已冻结。PR #546随后把doc482与source inventory从`base=698cfb9… / head=a5f97c9…`
+精确合入当前`main@7e6cb22f70e9098b8f156fd71534dc4e040b4119`，tree
+`dd087e9606884a801e1b8c906e3a23342ef724fc`。original Public CI `46414940469`、exact-main Public CI `46424608148`与
+Browser Smoke `46424607973`均attempt 1 SUCCESS（15/15、15/15、1/1）；fresh readback、independent reconciliation、
+97-artifact finite closeout与integrity已经闭合，因此source inventory 0.1与projection 1.3均已冻结。
+
+fresh CONTROL LOOP按doc292 §10进入doc483与
+[机器可读Claim Inventory](post-r1-claim-inventory-0.1.json)。当前10项claim只建立exact source/project binding、domain、admission与
+qualification questions；9项为当前资格候选，`BENEFIT`只登记并排除。CodeQL/Pyright只进入只读capability reconnaissance leads，
+不因工具存在而新增R1义务；外部材料若揭示既有承诺的真实矛盾，仍必须反馈CONTROL LOOP。Inventory entry不是
+CoverageObligation，条目数不是D/E。
 
 当前继续保持：
 
 ```text
-POST_R1_CLAIM_INVENTORY_NOT_STARTED
+POST_R1_CLAIM_INVENTORY_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+POST_R1_CLAIM_QUALIFICATION_NOT_STARTED
 POST_R1_CASE_QUALIFICATION_NOT_STARTED
 POST_R1_ORACLE_INDEPENDENCE_AUDIT_NOT_STARTED
 POST_R1_ORACLE_FALSIFIER_SUITE_NOT_STARTED
@@ -65,6 +74,8 @@ POST_R1_HARNESS_NOT_STARTED
 POST_R1_ADVERSARIAL_EXECUTION_NOT_STARTED
 R1_PUBLIC_REVIEW_PRODUCT_NOT_STARTED
 EXTERNAL_OSS_INTEGRATION_NOT_STARTED
+INDUSTRIAL_CAPABILITY_RECONNAISSANCE_READ_ONLY_COMPLETED_SEPARATE_AUTHORITY_LINE
+INDUSTRIAL_COUNTEREXAMPLE_LEADS_UNQUALIFIED_NOT_ADMITTED_NO_R1_BREACH_ESTABLISHED
 POST_R1_HUMAN_AI_GLOBAL_REVIEW_NOT_STARTED
 R2_R6_NOT_STARTED
 ```

@@ -12505,3 +12505,52 @@ human+AI全项目检查。
   merge/new exact-main双门、fresh anonymous installed-product readback、independent reconciliation与finite closeout全部闭合后，
   才允许source inventory 0.1与projection 1.3冻结。随后必须返回fresh CONTROL LOOP；不得在同一资格链中创建Claim Inventory、
   case、Oracle、D/E、corpus或harness，执行攻击，接入外部组件，启动public Review、R2–R6或全项目human+AI复核。
+
+## Post-R1 Claim Inventory 0.1候选（2026-11-30）
+
+- PR #546已经把doc482与external source inventory从`base=698cfb9d1ff6345a4b9e6670e6fbde591d6815de`、
+  `head=a5f97c98efd5262f111ce1fa9101cbc7b4b4e04e`精确合入
+  `main@7e6cb22f70e9098b8f156fd71534dc4e040b4119`，tree
+  `dd087e9606884a801e1b8c906e3a23342ef724fc`。original/exact-main Public CI与Browser Smoke均attempt 1 SUCCESS
+  （15/15、15/15、1/1）；fresh readback、independent reconciliation、97-artifact finite closeout与integrity已经闭合。因此
+  `POST_R1_EXTERNAL_SOURCE_MATERIAL_INVENTORY_0_1_FROZEN / R1_PROJECT_STATE_PUBLIC_PROJECTION_1_3_FROZEN_CURRENT`
+  已经生效。前三次README formal的HTTP 503/PARTIAL/UNKNOWN与全部setup failure继续保留原identity。
+- fresh CONTROL LOOP从该exact main建立
+  [文档483](483-post-r1-claim-inventory-candidate.md)与
+  [机器可读Claim Inventory](post-r1-claim-inventory-0.1.json)。10项claim均绑定冻结项目承诺与exact material anchor：9项
+  `CANDIDATE_IN_SCOPE`，1项`BENEFIT`保持`FUTURE_TASK_OR_PRODUCT_CLAIM / EXCLUDED_BY_CONTRACT / NOT_STARTED`。
+  Claim entry不是CoverageObligation，entry count不是D/E；本轮不建立applicability、case、Oracle、FulfillmentRule或denominator。
+- CodeQL extraction与Pyright resolution最初被拟成`PENDING_SCOPE_DECISION` claim；重新检查后确认，外部工具具备某项能力不能给
+  当前R1新增义务，因此两项均移出claim set，只作为`READ_ONLY_RECONNAISSANCE_INPUT_ONLY` capability lead。该限制不隔离外部
+  事实：实现、测试、issue或事故若揭示既有frozen claim的真实矛盾、共同错误路径或失效前提，必须返回CONTROL LOOP，经
+  claim-specific case/Oracle qualification后处理，必要时显式reopen/version最小边界。
+- 正式human+AI全项目复核继续`NOT_STARTED`。当前系统阅读只作design/scoping input；正式复核安排在post-R1 baseline之后、
+  Capability Assembly之前，并须资格化自己的有限scope与denominator，不能继承Claim Inventory完整性。
+- 当前只能记录：
+
+  ```text
+  POST_R1_CLAIM_INVENTORY_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_1_4_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  POST_R1_CLAIM_QUALIFICATION_NOT_STARTED
+  POST_R1_CASE_QUALIFICATION_NOT_STARTED
+  POST_R1_ORACLE_INDEPENDENCE_AUDIT_NOT_STARTED
+  POST_R1_ORACLE_FALSIFIER_SUITE_NOT_STARTED
+  POST_R1_COVERAGE_OBLIGATION_CONSTRUCTION_NOT_STARTED
+  POST_R1_COVERAGE_DENOMINATOR_CONSTRUCTION_NOT_STARTED
+  POST_R1_FAULT_MODEL_NOT_STARTED
+  POST_R1_COUNTEREXAMPLE_BASELINE_NOT_STARTED_NOT_FROZEN
+  POST_R1_CORPUS_NOT_STARTED
+  POST_R1_HARNESS_NOT_STARTED
+  POST_R1_ADVERSARIAL_EXECUTION_NOT_STARTED
+  INDUSTRIAL_CAPABILITY_RECONNAISSANCE_READ_ONLY_COMPLETED_SEPARATE_AUTHORITY_LINE
+  INDUSTRIAL_COUNTEREXAMPLE_LEADS_UNQUALIFIED_NOT_ADMITTED_NO_R1_BREACH_ESTABLISHED
+  EXTERNAL_OSS_INTEGRATION_NOT_STARTED
+  POST_R1_HUMAN_AI_GLOBAL_REVIEW_NOT_STARTED
+  R2_R6_NOT_STARTED
+  ```
+
+- 本candidate只允许README、AGENTS、doc483、Claim Inventory JSON、project-state与milestones。完整local/original PR/protected
+  merge/new exact-main双门、fresh anonymous installed-product readback、independent reconciliation与finite closeout全部闭合后，
+  才允许Claim Inventory 0.1与projection 1.4冻结。随后必须返回fresh CONTROL LOOP；不得在同一资格链中创建case、Oracle、
+  D/E、Fault Model、corpus或harness，执行攻击，把独立工业侦察产物未经资格带入本链，或启动组件接入、public Review、R2–R6与
+  正式全项目复核。
