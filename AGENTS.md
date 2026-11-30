@@ -11626,3 +11626,17 @@ local/original PR/protected merge/new exact-main双门、fresh anonymous install
 finite closeout全部成立后，才使`POST_R1_COVERAGE_DENOMINATOR_BINDING_CORRECTION_0_1_FROZEN /
 R1_PROJECT_STATE_PUBLIC_PROJECTION_1_2_FROZEN_CURRENT`生效。随后必须返回fresh CONTROL LOOP；不得在同一资格链中创建corpus、
 harness、执行攻击、接入外部系统、启动public Review、R2–R6或全项目human+AI复核。
+
+fresh CONTROL LOOP现已从`main@698cfb9d1ff6345a4b9e6670e6fbde591d6815de`重构事实：PR #545的original/exact-main
+Public CI与Browser Smoke、fresh readback、independent reconciliation、finite closeout与integrity均成立，因此
+`POST_R1_COVERAGE_DENOMINATOR_BINDING_CORRECTION_0_1_FROZEN / R1_PROJECT_STATE_PUBLIC_PROJECTION_1_2_FROZEN_CURRENT`
+已生效。没有发现新的R1产品反例、未归层语义施工或重叠active PR；当前最小合法seam是doc292 §10第1步的external source
+material inventory。
+
+[文档482](docs/482-post-r1-external-source-material-inventory-candidate.md)与
+[机器可读inventory](docs/post-r1-external-source-material-inventory-0.1.json)只绑定CPython、Git、CodeQL与Pyright公开材料的exact
+commit、blob/tree、raw-byte SHA-256与许可边界。当前仅为
+`POST_R1_EXTERNAL_SOURCE_MATERIAL_INVENTORY_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN /
+R1_PROJECT_STATE_PUBLIC_PROJECTION_1_3_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。不得写expected、创建Claim Inventory、case、Oracle、
+D/E、Fault Model、corpus或harness，执行攻击，接入外部工具或启动public Review、全项目复核与R2–R6。完整资格链闭合后也必须
+返回fresh CONTROL LOOP，不得在同一资格链中自动进入下一步。
