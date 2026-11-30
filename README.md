@@ -15,27 +15,27 @@ AI说任务完成了。**但是，凭什么相信？**
 
 源码审查辅助、运行与测试证据采集、验证调度仍处于不同研究或开发阶段，具体进度见[扩展构想与研究状态](#系统家族与未来边界)。
 
-当前R1边界：PR #542已经把
-[terminal-readiness current-state audit successor](docs/477-r1-terminal-readiness-current-state-audit-successor.md)从
-`base=3d03e580… / head=7cc89463… / tree=f2f72b0c…`精确合入
-`main@cd0d381a2807f305c5b50854deb491a9ee61ee2f`。original Public CI `46293846797`、exact-main Public CI
-`46299769447`与Browser Smoke `46299769375`均attempt 1 SUCCESS（15/15、15/15、1/1），没有rerun。
+当前R1边界：PR #543已经把
+[R1 terminal closure与public-state contract 0.1](docs/478-r1-terminal-closure-and-public-state-contract.md)精确合入
+`main@acaddb2497c9b9e2007ef3a25f5a11812bb54338`，tree `a62fa8327a3b99a41cc4a10c1c9ba41d393f968a`。
+original Public CI `46314059683`、exact-main Public CI `46319708566`与Browser Smoke `46319708565`均attempt 1 SUCCESS
+（15/15、15/15、1/1），没有rerun。fresh README/project-state/doc477/doc478 Render与AGENTS/milestones raw observations
+各有唯一qualifying PASS；independent reconciliation、140-artifact finite closeout与post-closeout integrity SHA-256分别为
+`512e6ddaccc61a98bbac05eb9e3795a5df0c8b3fb23c08ee04ecefe1b0689a06`、
+`a5d53c207f3daab2c72b7c0bbc69988b049da531be8212915ee490cb67e8d3b3`与
+`baae494b3c5f7dbb0384d598f867096bc0a1650297d2d2888feb1091913309d9`。
 
-fresh README/doc473/doc475/doc476/doc477 Render与AGENTS/milestones raw/API/Git observations各有唯一qualifying PASS；independent
-reconciliation、152-artifact finite closeout与post-closeout integrity SHA-256分别为
-`b02dec7ac0265dcf73fc589c460e90f06762a0dca55df1c1955a3a22f9e1a85b`、
-`8d3a78f1a9bf9d09dbbdbee074c22722bee6a22e71a75a17073d6ecf3c1cdcba`与
-`5ba71c7d74d0d036a172c5a88537922aa507cb97199aba7cc5d78c98312c733e`。因此doc477现在是
-`R1_TERMINAL_READINESS_CURRENT_STATE_AUDITED / QUALIFIED_HISTORY`。doc473/doc474与PR #539失败world继续不被回填；PR #542
-README diagnostic #1的HTTP 503/PARTIAL及全部setup failure也保持原identity。
-
-fresh CONTROL LOOP从该新exact main建立
-[R1 terminal closure与public-state contract 0.1](docs/478-r1-terminal-closure-and-public-state-contract.md)，并把
-[当前项目状态公开投影](docs/project-state.md)版本化为1.0 candidate。当前仅为
-`R1_TERMINAL_CLOSURE_PUBLIC_STATE_CONTRACT_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN /
-R1_PROJECT_STATE_PUBLIC_PROJECTION_1_0_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN / R1_0_1_TERMINAL_NOT_CLOSED`。
-只有本文自己的完整资格链闭合后，R1 terminal closure与current public state才生效；public Review、外部开源系统集成、post-R1
-benchmark、R2–R6及R1后的全项目human+AI复核继续未启动。
+因此`R1_0_1_TERMINAL_CLOSED / R1_TERMINAL_CLOSURE_PUBLIC_STATE_CONTRACT_0_1_FROZEN /
+R1_PROJECT_STATE_PUBLIC_PROJECTION_1_0_FROZEN_CURRENT`已经生效，R1停止。fresh CONTROL LOOP从该exact main建立
+[Post-R1 counterexample qualification contract 0.1](docs/479-post-r1-counterexample-qualification-contract.md)，并把
+[当前项目状态公开投影](docs/project-state.md)版本化为1.1 candidate，同时用独立的
+[VeriTrail目标、方法路线与能力装配边界0.1](docs/480-veritrail-goal-and-method-route.md)保存长期地图。doc480明确把
+`M = Invariant / R1 = Composition / post-R1 = Adversarial Qualification / 最终阶段 = Capability Assembly`分层；它是导航参考，
+不是施工授权。本文只冻结怎样资格化纵向、横向seam与全链反例；当前仅为
+`POST_R1_COUNTEREXAMPLE_QUALIFICATION_CONTRACT_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN /
+R1_PROJECT_STATE_PUBLIC_PROJECTION_1_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN /
+VERITRAIL_GOAL_AND_METHOD_ROUTE_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。Corpus、Fault Model、harness、public Review、外部开源
+系统集成、R2–R6及全项目human+AI复核均未开始。
 
 PR #472已使[same-attempt DerivationEvidence continuity private implementation](docs/411-r1-same-attempt-derivation-evidence-continuity-private-implementation-freeze-publication.md)
 完成原始门、保护合并、exact-main双门、fresh installed-product读回与独立reconciliation，所以该有界private
