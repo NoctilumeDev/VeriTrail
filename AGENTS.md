@@ -11663,3 +11663,19 @@ D/E、Fault Model、corpus或harness，执行攻击，接入外部工具或启�
   adversarial execution、external component integration、public Review、正式human+AI全项目复核与R2–R6均未开始。本candidate只允许
   README、AGENTS、doc483、Claim Inventory JSON、project-state与milestones；完整资格链闭合后必须返回fresh CONTROL LOOP，不得
   在同一链中自动继续。
+
+- PR #547随后把Claim Inventory从`base=7e6cb22f70e9098b8f156fd71534dc4e040b4119`、
+  `head=f2887c966e3d38a8bb1a3918249d4224da9a7198`精确合入
+  `main@0cfe1107d62f3e538d8e2bd514d436a98bcf6c00`，tree
+  `5e964adc1c58e06633e9339fc294a5f31e37b628`。original/exact-main Public CI与Browser Smoke均attempt 1 SUCCESS
+  （15/15、15/15、1/1），fresh readback、independent reconciliation、81-artifact finite closeout与integrity全部闭合。因此
+  `POST_R1_CLAIM_INVENTORY_0_1_FROZEN / R1_PROJECT_STATE_PUBLIC_PROJECTION_1_4_FROZEN_CURRENT`已经生效。
+  fresh CONTROL LOOP没有把9项当前Claim机械展开成9个Case；它只选择Git v2.52.0 exact root tree
+  `94f1ac8de654644ceff7b83c48619d420e6d37b6`与`INTEGRITY-SNAPSHOT-INVENTORY-001`这一组`(X,K)`，建立
+  `docs/484-post-r1-first-claim-specific-case-qualification-candidate.md`与
+  `docs/post-r1-case-qualification-0.1.json`。当前只能记录
+  `POST_R1_FIRST_CLAIM_SPECIFIC_CASE_QUALIFICATION_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN /
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_1_5_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。本Case只争取exact source world中的有限检验能力；
+  不证明Claim普遍正确，不授予Oracle authority，不创建D/E、FulfillmentRule、Fault Model、corpus或harness，不执行DUT攻击，
+  不预设后继Case数量，也不启动外部组件接入、public Review、正式human+AI全项目复核或R2–R6。本candidate只允许README、
+  AGENTS、doc484、Case Qualification JSON、project-state与milestones；完整资格链闭合后必须返回fresh CONTROL LOOP。

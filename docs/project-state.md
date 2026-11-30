@@ -7,67 +7,68 @@
 ## 投影身份
 
 ```text
-projection_contract: R1_PROJECT_STATE_PUBLIC_PROJECTION_1_4
-projection_status_rule: IF_DOC483_ALL_FINAL_GATES_CLOSED_THEN_FROZEN_CURRENT_ELSE_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
-construction_exact_base: 7e6cb22f70e9098b8f156fd71534dc4e040b4119
-construction_tree: dd087e9606884a801e1b8c906e3a23342ef724fc
-last_qualified_projection: R1_PROJECT_STATE_PUBLIC_PROJECTION_1_3_FROZEN_CURRENT
+projection_contract: R1_PROJECT_STATE_PUBLIC_PROJECTION_1_5
+projection_status_rule: IF_DOC484_ALL_FINAL_GATES_CLOSED_THEN_FROZEN_CURRENT_ELSE_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+construction_exact_base: 0cfe1107d62f3e538d8e2bd514d436a98bcf6c00
+construction_tree: 5e964adc1c58e06633e9339fc294a5f31e37b628
+last_qualified_projection: R1_PROJECT_STATE_PUBLIC_PROJECTION_1_4_FROZEN_CURRENT
 post_r1_qualification_contract_0_1: FROZEN_QUALIFIED_HISTORY
 coverage_denominator_binding_correction_0_1: DOC481_FROZEN_QUALIFIED_HISTORY
 external_source_material_inventory_0_1: DOC482_FROZEN_QUALIFIED_HISTORY
-claim_inventory_candidate: DOC483_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+claim_inventory_0_1: DOC483_FROZEN_QUALIFIED_HISTORY
+first_claim_specific_case_qualification_candidate: DOC484_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
 goal_and_method_route: DOC480_FROZEN_REFERENCE_UNCHANGED
 upstream_r1_state: R1_0_1_TERMINAL_CLOSED
 ```
 
-在[Post-R1 Claim Inventory 0.1 candidate](483-post-r1-claim-inventory-candidate.md)全部最后门闭合以前，本页只能是
-`R1_PROJECT_STATE_PUBLIC_PROJECTION_1_4_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`；doc483与配套JSON仍是
-`POST_R1_CLAIM_INVENTORY_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。
+在[首个claim-specific Case Qualification 0.1 candidate](484-post-r1-first-claim-specific-case-qualification-candidate.md)全部最后门闭合
+以前，本页只能是`R1_PROJECT_STATE_PUBLIC_PROJECTION_1_5_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`；doc484与配套JSON仍是
+`POST_R1_FIRST_CLAIM_SPECIFIC_CASE_QUALIFICATION_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。
 `projection_status_rule`不是自我认证。
 
 全部最后门闭合以后，外部资格证据才使：
 
 ```text
-R1_PROJECT_STATE_PUBLIC_PROJECTION_1_4_FROZEN_CURRENT
-POST_R1_CLAIM_INVENTORY_0_1_FROZEN
+R1_PROJECT_STATE_PUBLIC_PROJECTION_1_5_FROZEN_CURRENT
+POST_R1_FIRST_CLAIM_SPECIFIC_CASE_QUALIFICATION_0_1_FROZEN
+CASE_GIT_2520_ROOT_TERMINAL_INVENTORY_001_QUALIFIED_FOR_BOUNDED_CLAIM_TEST
 ```
 
-成为事实。Claim qualification、case qualification、Oracle、Corpus、Fault Model、具体CoverageDenominator、FulfillmentRule、
-harness与counterexample baseline仍未创建、未执行、未冻结。
+成为事实。它仍不证明universal Claim truth；Oracle、Corpus、Fault Model、具体CoverageDenominator、FulfillmentRule、harness与
+counterexample baseline仍未创建、未执行、未冻结。
 
 ## 当前最小post-R1 seam
 
-PR #545已经把doc481从`base=cb76e10… / head=c49cbfd…`精确合入当前
-`main@698cfb9d1ff6345a4b9e6670e6fbde591d6815de`。original Public CI `46387992189`、exact-main Public CI
-`46396263597`与Browser Smoke `46396263617`均attempt 1 SUCCESS（15/15、15/15、1/1），没有rerun。fresh installed-product
-readback、independent reconciliation、192-artifact finite closeout与post-closeout integrity已经闭合；后三项SHA-256分别为：
+PR #547已经把doc483与Claim Inventory从`base=7e6cb22… / head=f2887c9…`精确合入当前
+`main@0cfe1107d62f3e538d8e2bd514d436a98bcf6c00`，tree `5e964adc1c58e06633e9339fc294a5f31e37b628`。
+original Public CI `46449553554`、exact-main Public CI `46461584759`与Browser Smoke `46461584958`均attempt 1 SUCCESS
+（15/15、15/15、1/1），没有rerun。fresh readback、independent reconciliation、81-artifact finite closeout与integrity全部闭合；
+后三项SHA-256分别为：
 
 ```text
-8336abe8ffadb0bc7da7096d526f0eeecc583f41a2c6135649247874ce85bb46
-a31c6e1d69140e982f7e7ab48f77563a9d9f657735ab083d1f5b847839dfe191
-6b8564bf0dcddcb4bf4d1126bfb9a8a600f028c31905df8a9269b807af0a831b
+9f1b2c928a7646e812c6ef63e3f8038e411cd4d87860a75ff986dab65bdb4ed2
+114aed659811723e3fc269fccb3945cfc4ecfa0548011eca6e27250b5e043dff
+c8bb579070cb9a7b4c9d67d675009325d3f105717411220e85f32a3f3ffe50f8
 ```
 
-因此doc481 0.1与projection 1.2均已冻结。PR #546随后把doc482与source inventory从`base=698cfb9… / head=a5f97c9…`
-精确合入当前`main@7e6cb22f70e9098b8f156fd71534dc4e040b4119`，tree
-`dd087e9606884a801e1b8c906e3a23342ef724fc`。original Public CI `46414940469`、exact-main Public CI `46424608148`与
-Browser Smoke `46424607973`均attempt 1 SUCCESS（15/15、15/15、1/1）；fresh readback、independent reconciliation、
-97-artifact finite closeout与integrity已经闭合，因此source inventory 0.1与projection 1.3均已冻结。
-
-fresh CONTROL LOOP按doc292 §10进入doc483与
-[机器可读Claim Inventory](post-r1-claim-inventory-0.1.json)。当前10项claim只建立exact source/project binding、domain、admission与
-qualification questions；9项为当前资格候选，`BENEFIT`只登记并排除。CodeQL/Pyright只进入只读capability reconnaissance leads，
-不因工具存在而新增R1义务；外部材料若揭示既有承诺的真实矛盾，仍必须反馈CONTROL LOOP。Inventory entry不是
-CoverageObligation，条目数不是D/E。
+因此Claim Inventory 0.1与projection 1.4已冻结。fresh CONTROL LOOP核对九项当前候选Claim和exact外部材料后，没有把9项Claim
+机械展开成9个Case；当前只选择Git v2.52.0 root tree与`INTEGRITY-SNAPSHOT-INVENTORY-001`这一组`(X,K)`，进入
+[文档484](484-post-r1-first-claim-specific-case-qualification-candidate.md)与
+[机器可读record](post-r1-case-qualification-0.1.json)。本Case只争取exact source world中的有限检验资格，不建立universal Claim truth。
 
 当前继续保持：
 
 ```text
-POST_R1_CLAIM_INVENTORY_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
-POST_R1_CLAIM_QUALIFICATION_NOT_STARTED
-POST_R1_CASE_QUALIFICATION_NOT_STARTED
+POST_R1_CLAIM_INVENTORY_0_1_FROZEN
+POST_R1_FIRST_CLAIM_SPECIFIC_CASE_QUALIFICATION_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+POST_R1_UNIVERSAL_CLAIM_TRUTH_QUALIFICATION_NOT_ESTABLISHED
+POST_R1_ADDITIONAL_CASE_QUALIFICATIONS_NOT_PRECOMMITTED
 POST_R1_ORACLE_INDEPENDENCE_AUDIT_NOT_STARTED
 POST_R1_ORACLE_FALSIFIER_SUITE_NOT_STARTED
+POST_R1_COVERAGE_OBLIGATION_CONSTRUCTION_NOT_STARTED
+POST_R1_COVERAGE_DENOMINATOR_CONSTRUCTION_NOT_STARTED
+POST_R1_FULFILLMENT_RULE_CONSTRUCTION_NOT_STARTED
+POST_R1_FAULT_MODEL_NOT_STARTED
 POST_R1_COUNTEREXAMPLE_BASELINE_NOT_STARTED_NOT_FROZEN
 POST_R1_CORPUS_NOT_STARTED
 POST_R1_HARNESS_NOT_STARTED

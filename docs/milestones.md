@@ -12554,3 +12554,45 @@ human+AI全项目检查。
   才允许Claim Inventory 0.1与projection 1.4冻结。随后必须返回fresh CONTROL LOOP；不得在同一资格链中创建case、Oracle、
   D/E、Fault Model、corpus或harness，执行攻击，把独立工业侦察产物未经资格带入本链，或启动组件接入、public Review、R2–R6与
   正式全项目复核。
+
+## Post-R1首个claim-specific Case Qualification 0.1候选（2026-12-01）
+
+- PR #547已经把doc483与Claim Inventory从`base=7e6cb22f70e9098b8f156fd71534dc4e040b4119`、
+  `head=f2887c966e3d38a8bb1a3918249d4224da9a7198`精确合入
+  `main@0cfe1107d62f3e538d8e2bd514d436a98bcf6c00`，tree
+  `5e964adc1c58e06633e9339fc294a5f31e37b628`。original/exact-main Public CI与Browser Smoke均attempt 1 SUCCESS
+  （15/15、15/15、1/1），没有rerun。fresh readback、independent reconciliation、81-artifact finite closeout与integrity全部闭合；
+  因此Claim Inventory 0.1与projection 1.4已经冻结。
+- fresh CONTROL LOOP重新核对九项`CANDIDATE_IN_SCOPE` Claim与外部材料。9项Claim不等于9个Case；本轮不预设Case总数，只选择
+  `CASE-GIT-2520-ROOT-TERMINAL-INVENTORY-001 × INTEGRITY-SNAPSHOT-INVENTORY-001`。exact source绑定Git v2.52.0 annotated
+  tag object `8273149…`、peeled commit `9a2fb14…`与root tree `94f1ac8…`。
+- fresh source materialization观察218个tree objects与4682个terminal entries：3422 regular、1258 executable、1 symlink、
+  1 gitlink；custom raw-tree parser与`git ls-tree -r -z --full-tree`一致。该agreement只作case selection/materialization witness，
+  不授予Oracle independence或Claim truth；本tree没有unknown terminal mode，因此不能资格化unknown-mode行为。
+- [文档484](484-post-r1-first-claim-specific-case-qualification-candidate.md)与
+  [机器可读record](post-r1-case-qualification-0.1.json)只建立一个X/K配对的有限support envelope与预注册falsifiers。Case到
+  obligation仍是候选映射，不创建CoverageObligation、D/E、FulfillmentRule、Fault Model、corpus或harness。
+- 当前只能记录：
+
+  ```text
+  POST_R1_CLAIM_INVENTORY_0_1_FROZEN
+  POST_R1_FIRST_CLAIM_SPECIFIC_CASE_QUALIFICATION_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_1_5_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  POST_R1_UNIVERSAL_CLAIM_TRUTH_QUALIFICATION_NOT_ESTABLISHED
+  POST_R1_ADDITIONAL_CASE_QUALIFICATIONS_NOT_PRECOMMITTED
+  POST_R1_ORACLE_INDEPENDENCE_AUDIT_NOT_STARTED
+  POST_R1_COVERAGE_OBLIGATION_CONSTRUCTION_NOT_STARTED
+  POST_R1_COVERAGE_DENOMINATOR_CONSTRUCTION_NOT_STARTED
+  POST_R1_FAULT_MODEL_NOT_STARTED
+  POST_R1_CORPUS_NOT_STARTED
+  POST_R1_HARNESS_NOT_STARTED
+  POST_R1_ADVERSARIAL_EXECUTION_NOT_STARTED
+  EXTERNAL_OSS_INTEGRATION_NOT_STARTED
+  POST_R1_HUMAN_AI_GLOBAL_REVIEW_NOT_STARTED
+  R2_R6_NOT_STARTED
+  ```
+
+- local shell quoting、recursive-tree URL interpolation、JavaScript template与无代理promisor tag fetch setup observations均保留，
+  effect为`NONE`。本candidate只允许README、AGENTS、doc484、Case Qualification JSON、project-state与milestones；完整资格链闭合
+  后最多使首个Case对指定Claim的有限检验资格与projection 1.5生效。随后必须返回fresh CONTROL LOOP，不得预设后继Case数量或
+  自动进入Oracle、D/E、Fault Model、corpus、harness、攻击、组件接入、public Review、正式全项目复核或R2–R6。

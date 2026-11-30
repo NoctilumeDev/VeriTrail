@@ -47,16 +47,21 @@ original/exact-main Public CI与Browser Smoke均attempt 1 SUCCESS（15/15、15/1
 readback、independent reconciliation、97-artifact finite closeout及post-closeout integrity全部闭合。因此source inventory 0.1与
 projection 1.3已冻结；HTTP 503/PARTIAL/UNKNOWN与setup failure继续保留原identity。
 
-fresh CONTROL LOOP现把最小seam收敛到
-[Post-R1 Claim Inventory 0.1 candidate](docs/483-post-r1-claim-inventory-candidate.md)与
-[机器可读Claim Inventory](docs/post-r1-claim-inventory-0.1.json)。当前只能记录
-`POST_R1_CLAIM_INVENTORY_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN /
-R1_PROJECT_STATE_PUBLIC_PROJECTION_1_4_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。10项claim均保留exact source与project binding；其中9项是
-当前资格候选，1项`BENEFIT`只登记并明确排除。CodeQL/Pyright仅作为只读工业能力侦察线索，不因工具存在而新增R1义务；若外部
-材料揭示既有承诺的真实矛盾，仍必须反馈CONTROL LOOP。本候选不创建case、Oracle、D/E、Fault Model、corpus、harness或
-adapter，不执行攻击或组件接入；public Review、正式human+AI全项目复核与R2–R6仍未开始。
-独立只读工业能力侦察已经完成，但其输入遗漏、增量捕获、静态/运行时import与遥测缺失线索尚未取得exact-source与case资格，
-当前保持`UNQUALIFIED / NOT_ADMITTED / NO_R1_BREACH_ESTABLISHED`。
+PR #547随后把[Post-R1 Claim Inventory 0.1 candidate](docs/483-post-r1-claim-inventory-candidate.md)与
+[机器可读Claim Inventory](docs/post-r1-claim-inventory-0.1.json)精确合入
+`main@0cfe1107d62f3e538d8e2bd514d436a98bcf6c00`，tree `5e964adc1c58e06633e9339fc294a5f31e37b628`。
+original/exact-main Public CI与Browser Smoke均attempt 1 SUCCESS（15/15、15/15、1/1）；fresh installed-product/raw-byte
+readback、independent reconciliation、81-artifact finite closeout与integrity均已闭合。因此Claim Inventory 0.1与projection 1.4已冻结：
+10项claim中9项是当前资格候选，1项`BENEFIT`只登记并排除；entry count不是D/E。
+
+fresh CONTROL LOOP现进入
+[首个claim-specific Case Qualification 0.1 candidate](docs/484-post-r1-first-claim-specific-case-qualification-candidate.md)与
+[机器可读Case Qualification record](docs/post-r1-case-qualification-0.1.json)。首个配对只绑定Git v2.52.0 exact root tree
+`94f1ac8de654644ceff7b83c48619d420e6d37b6`与`INTEGRITY-SNAPSHOT-INVENTORY-001`，当前只能记录
+`POST_R1_FIRST_CLAIM_SPECIFIC_CASE_QUALIFICATION_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN /
+R1_PROJECT_STATE_PUBLIC_PROJECTION_1_5_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。9项Claim不意味着9个Case；本轮不预设后继Case数量，
+也不证明Claim普遍正确。本候选不授予Oracle authority，不创建D/E、FulfillmentRule、Fault Model、corpus或harness，不执行DUT攻击
+或组件接入；public Review、正式human+AI全项目复核与R2–R6仍未开始。
 
 PR #472已使[same-attempt DerivationEvidence continuity private implementation](docs/411-r1-same-attempt-derivation-evidence-continuity-private-implementation-freeze-publication.md)
 完成原始门、保护合并、exact-main双门、fresh installed-product读回与独立reconciliation，所以该有界private
