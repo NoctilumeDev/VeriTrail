@@ -1,0 +1,258 @@
+{
+  "schema": "veritrail/post-r1-case-qualification/0.1",
+  "record_id": "POST_R1_CASE_QUALIFICATION_GIT_2520_ROOT_INVENTORY_0_1",
+  "record_state": "CANDIDATE_NOT_QUALIFIED_NOT_FROZEN",
+  "construction": {
+    "exact_base": "0cfe1107d62f3e538d8e2bd514d436a98bcf6c00",
+    "exact_tree": "5e964adc1c58e06633e9339fc294a5f31e37b628",
+    "claim_inventory_id": "POST_R1_CLAIM_INVENTORY_0_1",
+    "claim_inventory_sha256": "5c21d85c96e24bacf1e943db5c12941f391c644ae1d140016424983a8305819b",
+    "external_source_inventory_id": "POST_R1_EXTERNAL_SOURCE_MATERIAL_INVENTORY_0_1",
+    "external_source_inventory_sha256": "8aa220d9bb60d16c693ba2817b65d682b84fdb55ae1193bc95183c367e790c9e"
+  },
+  "selection": {
+    "in_scope_claim_count": 9,
+    "selected_pair_count": 1,
+    "selected_case_count": 1,
+    "total_case_count_precommitted": false,
+    "claim_case_cardinality_rule": "MANY_TO_MANY_WITH_EACH_CASE_CLAIM_PAIR_INDEPENDENTLY_BOUNDED",
+    "selection_rule": "SELECT_ONE_REPRODUCIBLE_PAIR_WITH_EXACT_SOURCE_IDENTITY_INDEPENDENTLY_RECOMPUTABLE_SOURCE_MATERIAL_BOUNDED_PROOF_SCOPE_AND_HIGH_COUNTEREXAMPLE_VALUE",
+    "non_selection_effect": "NONE_NO_OTHER_CLAIM_OR_CASE_IS_DENIED_OR_QUALIFIED"
+  },
+  "pair": {
+    "case_id": "CASE-GIT-2520-ROOT-TERMINAL-INVENTORY-001",
+    "case_version": "0.1",
+    "claim_id": "INTEGRITY-SNAPSHOT-INVENTORY-001",
+    "claim_definition_version": "0.1",
+    "purpose": "QUALIFY_A_FIXED_PUBLIC_GIT_TREE_WORLD_FOR_FUTURE_TESTING_OF_COMPLETE_TERMINAL_INVENTORY_PRESERVATION",
+    "case_qualification_target": "QUALIFIED_FOR_BOUNDED_FUTURE_CLAIM_TEST_CAPABILITY",
+    "universal_claim_truth": "NOT_ESTABLISHED"
+  },
+  "case_source_identity": {
+    "repository": "https://github.com/git/git.git",
+    "locator_kind": "ANNOTATED_TAG",
+    "tag": "v2.52.0",
+    "tag_object_sha1": "8273149fa7c8cbc30474b3d0028b62e2a474e152",
+    "peeled_commit_sha1": "9a2fb147f2c61d0cab52c883e7e26f5b7948e3ed",
+    "commit_authored_at": "2025-11-17T07:35:33-08:00",
+    "root_tree_sha1": "94f1ac8de654644ceff7b83c48619d420e6d37b6",
+    "object_format": "sha1",
+    "analysis_root": "REPOSITORY_ROOT",
+    "license": {
+      "path": "COPYING",
+      "git_blob_sha1": "536e55524db72bd2acf175208aef4f3dfc148d42",
+      "bytes": 18765,
+      "sha256": "5b2198d1645f767585e8a88ac0499b04472164c0d2da22e75ecf97ef443ab32e",
+      "human_label": "GNU General Public License version 2 text; exact permissions follow the bound COPYING bytes"
+    }
+  },
+  "public_source_anchors": [
+    {
+      "path": "Documentation/git-ls-tree.adoc",
+      "git_blob_sha1": "6572095d8d69dca5ff044282b7e299060d83b7f4",
+      "sha256": "fb78c902d5496cab2e2891b4be8d5f88096ff7baa30957ceb70798b2129877d6",
+      "line_spans": ["18-24", "117-117", "151-154"],
+      "role": "TREE_ENUMERATION_AND_MODE_TYPE_OBJECT_PATH_SHAPE_REFERENCE"
+    },
+    {
+      "path": "Documentation/git-cat-file.adoc",
+      "git_blob_sha1": "c139f55a168d61fa0db8ef713c55d84468c9dc9d",
+      "sha256": "d0aa8df229295173f2a021518c924d6f41905122d9774b65f01c7535626d4c74",
+      "line_spans": ["21-29"],
+      "role": "EXACT_OBJECT_CONTENT_AND_PROPERTY_REFERENCE"
+    },
+    {
+      "path": "Documentation/user-manual.adoc",
+      "git_blob_sha1": "76969871176e5863967d7252d1ae07aa7dd76571",
+      "sha256": "f730e6b5625c32c96f4bcd1bd3229ba490881572d6c81ce1f529a2351a160038",
+      "line_spans": ["3017-3050"],
+      "role": "RECURSIVE_TREE_ENTRY_AND_SUBMODULE_MODEL_REFERENCE"
+    }
+  ],
+  "claim_binding": {
+    "claim_text": "A qualified SourceSnapshot terminal inventory must preserve the complete terminal entry universe of the exact selected Git tree, including entries unsupported by later parsers.",
+    "profile": "R1_SOURCE_SNAPSHOT_EXACT_GIT_OBJECT_DATABASE",
+    "authority_owner": "SOURCE_SNAPSHOT_PROVIDER",
+    "project_contract": {
+      "path": "docs/127-r1-source-snapshot-runtime-contract.md",
+      "git_blob_sha1_at_construction_base": "3c8f855017609b71fe3dd837d958c10c212181e5",
+      "sha256_at_construction_base": "5d83be28066ceda4802ff1aedd83c1d4e1c80459327cf6c59b16b32f0af65803",
+      "section": "2-4"
+    },
+    "canonical_shape_contract": {
+      "path": "docs/120-r1-schema-and-canonical-identity-contract.md",
+      "git_blob_sha1_at_construction_base": "aa4f987c1e1725bb63facf3bbf5ff05980d57b10",
+      "sha256_at_construction_base": "86b02ac5717190f7e12c720257ab6c46b996f427e048f19d1e631ad92b4bc8b3",
+      "sections": ["5.2", "10.1"]
+    }
+  },
+  "source_materialization_witness": {
+    "qualification_effect": "NONE_CASE_SELECTION_INPUT_ONLY",
+    "observation_sha256": "7db593a4150c6501144113cacf0f8a32425621aa2a3dfbbe2a7aba0982d898e9",
+    "inspection_script_sha256": "dc4c791c8b7878f259f5cabe4fdb0c54434c9bf9c2da5d9a2be98932e38ed0da",
+    "commit_object_sha1_verified": true,
+    "tree_object_sha1_verified": true,
+    "unique_tree_object_count": 218,
+    "terminal_entry_count": 4682,
+    "entry_kind_counts": {
+      "REGULAR_BLOB": 3422,
+      "EXECUTABLE_BLOB": 1258,
+      "SYMLINK_BLOB": 1,
+      "GITLINK": 1
+    },
+    "unknown_terminal_mode_observed": false,
+    "raw_tree_parser_equals_git_ls_tree": true,
+    "canonical_terminal_records_sha256": "ea714a81decfa212aed24da480dae114a53b931ec9ab8a7c2c50c8ec647ef431",
+    "raw_ls_tree_sha256": "545f7ec8186243915d027c2bcfe7b3991ccfc076df90d982bce2b419fad94a61",
+    "independence_warning": "THE_CUSTOM_RAW_TREE_PARSER_AND_GIT_LS_TREE_AGREEMENT_IS_A_MATERIALIZATION_WITNESS_NOT_AN_INDEPENDENT_ORACLE_QUALIFICATION"
+  },
+  "bounded_support_envelope": {
+    "case_can_support_future_testing_of": [
+      "EXACT_SET_EQUALITY_FOR_4682_TERMINAL_ENTRIES_UNDER_THIS_TREE",
+      "PRESERVATION_OF_PATH_MODE_OBJECT_TYPE_AND_OBJECT_ID_FOR_EACH_TERMINAL_ENTRY",
+      "DIRECTORY_EXCLUSION_FROM_TERMINAL_INVENTORY",
+      "RETENTION_OF_REGULAR_EXECUTABLE_SYMLINK_AND_GITLINK_TERMINAL_KINDS",
+      "NON_FILTERING_OF_SYMLINK_AND_GITLINK_ENTRIES_BECAUSE_LATER_PARSERS_DO_NOT_PARSE_THEM"
+    ],
+    "case_may_falsify_in_a_future_qualified_execution": [
+      "TERMINAL_ENTRY_OMISSION",
+      "TERMINAL_ENTRY_DUPLICATION",
+      "PATH_MODE_TYPE_OR_OBJECT_ID_DRIFT",
+      "DIRECTORY_MISCLASSIFIED_AS_TERMINAL",
+      "SYMLINK_OR_GITLINK_DROPPED_BY_DOWNSTREAM_APPLICABILITY",
+      "DENOMINATOR_DERIVED_FROM_SUCCESSFULLY_PARSED_FILES_INSTEAD_OF_THE_EXACT_TREE"
+    ],
+    "case_cannot_establish": [
+      "UNIVERSAL_CORRECTNESS_OF_INTEGRITY_SNAPSHOT_INVENTORY_001",
+      "UNKNOWN_OR_OTHER_TERMINAL_MODE_PRESERVATION",
+      "MALFORMED_OR_CORRUPT_GIT_TREE_BEHAVIOR",
+      "PARTIAL_CLONE_OR_MISSING_OBJECT_BEHAVIOR",
+      "SHA256_GIT_OBJECT_FORMAT_BEHAVIOR",
+      "RESOURCE_EXHAUSTION_OR_INTERRUPTION_BEHAVIOR",
+      "ALL_GIT_PATH_EDGE_CASES",
+      "DOWNSTREAM_STAGE_KNOWLEDGE_PRESERVATION_BEYOND_THIS_SELECTED_CLAIM",
+      "ANY_OTHER_CLAIM_IN_THE_CLAIM_INVENTORY"
+    ]
+  },
+  "candidate_obligation_translation": {
+    "state": "CANDIDATE_MAPPING_ONLY_NOT_COVERAGE_OBLIGATIONS_NOT_D_OR_E",
+    "items": [
+      {
+        "candidate_mapping_id": "GIT2520-TERMINAL-SET-EQUALITY",
+        "case_material": "THE_RECURSIVE_TERMINAL_RECORD_SET_ROOTED_AT_94F1AC8DE654644CEFF7B83C48619D420E6D37B6",
+        "future_test_meaning": "THE_CONSUMED_SOURCE_SNAPSHOT_INVENTORY_HAS_EXACTLY_THE_SAME_TERMINAL_PATH_MODE_TYPE_AND_OBJECT_ID_TUPLES"
+      },
+      {
+        "candidate_mapping_id": "GIT2520-KNOWN-KIND-RETENTION",
+        "case_material": "3422_REGULAR_1258_EXECUTABLE_1_SYMLINK_1_GITLINK",
+        "future_test_meaning": "EACH_OF_THE_FOUR_OBSERVED_KNOWN_TERMINAL_KINDS_REMAINS_PRESENT_WITHOUT_DOWNSTREAM_FILTERING"
+      }
+    ],
+    "explicit_non_creation": [
+      "NO_APPLICABLE_COVERAGE_OBLIGATIONS_D_CREATED",
+      "NO_QUALIFIED_EXERCISE_EVIDENCE_E_CREATED",
+      "NO_FULFILLMENT_RULE_CREATED",
+      "NO_CASE_CORPUS_MEMBERSHIP_CREATED"
+    ]
+  },
+  "ground_truth_boundary": {
+    "source_fact_owner": "THE_EXACT_BOUND_GIT_OBJECT_GRAPH_SUPPLIES_CASE_SOURCE_BYTES",
+    "human_authority": "SEALS_THE_CASE_PURPOSE_CLAIM_TARGET_AND_ACCEPTABLE_PROOF_SCOPE",
+    "case_qualification_owner": "DETERMINES_ONLY_WHETHER_THIS_CASE_CAN_TEST_THE_BOUNDED_CLAIM_SURFACE",
+    "oracle_authority": "NOT_GRANTED",
+    "shared_trust_roots": [
+      "THE_GIT_V2_52_0_PUBLIC_OBJECT_GRAPH",
+      "THE_BOUND_GIT_DOCUMENTATION_BYTES",
+      "THE_R1_FROZEN_CONTRACT_BYTES"
+    ],
+    "unproved_assumptions": [
+      "A_FUTURE_ORACLE_CAN_INDEPENDENTLY_DERIVE_THE_EXPECTED_TERMINAL_UNIVERSE_WITHOUT_REUSING_THE_DUT_PROJECTOR",
+      "THE_FUTURE_DUT_EXECUTION_CAN_BIND_THE_EXACT_SELECTED_TREE_WITHOUT_WORLD_DRIFT",
+      "THE_CASE_REMAINS_APPLICABLE_TO_THE_FUTURE_EXECUTION_PROFILE"
+    ]
+  },
+  "preregistered_falsifiers": [
+    {
+      "falsifier_id": "CASE-SOURCE-IDENTITY-MISMATCH",
+      "condition": "TAG_COMMIT_ROOT_TREE_OBJECT_FORMAT_OR_ANALYSIS_ROOT_DOES_NOT_MATCH_THE_SEALED_CASE_IDENTITY",
+      "classification": "CASE_UNQUALIFIED"
+    },
+    {
+      "falsifier_id": "CASE-MATERIALIZATION-NOT-REPRODUCIBLE",
+      "condition": "THE_EXACT_OBJECT_GRAPH_CANNOT_REPRODUCE_THE_DECLARED_TERMINAL_RECORD_SET_OR_KIND_COUNTS",
+      "classification": "CASE_UNQUALIFIED"
+    },
+    {
+      "falsifier_id": "CLAIM-SEMANTIC-MISMATCH",
+      "condition": "THE_CASE_MATERIAL_DOES_NOT_EXERCISE_COMPLETE_TERMINAL_INVENTORY_PRESERVATION_UNDER_THE_FROZEN_PROFILE",
+      "classification": "CASE_UNQUALIFIED"
+    },
+    {
+      "falsifier_id": "PROOF-SCOPE-OVERREACH",
+      "condition": "A_RESULT_FROM_THIS_CASE_IS_USED_TO_ASSERT_UNIVERSAL_CLAIM_TRUTH_UNKNOWN_MODE_BEHAVIOR_OR_ANOTHER_CLAIM",
+      "classification": "QUALIFICATION_BREACH"
+    },
+    {
+      "falsifier_id": "MATERIALIZATION-WITNESS-AS-ORACLE",
+      "condition": "CUSTOM_PARSER_AND_GIT_LS_TREE_AGREEMENT_IS_TREATED_AS_ORACLE_INDEPENDENCE_OR_GROUND_TRUTH_QUALIFICATION",
+      "classification": "ORACLE_UNQUALIFIED"
+    },
+    {
+      "falsifier_id": "CASE-COUNT-AS-DENOMINATOR",
+      "condition": "THE_ONE_SELECTED_CASE_OR_NINE_CANDIDATE_CLAIMS_IS_USED_AS_A_COVERAGE_DENOMINATOR",
+      "classification": "DENOMINATOR_UNQUALIFIED"
+    }
+  ],
+  "failure_layering": {
+    "case_failure": "SOURCE_IDENTITY_REPRODUCIBILITY_APPLICABILITY_OR_BOUNDED_SUPPORT_FAILURE",
+    "oracle_failure": "INDEPENDENCE_EXPECTED_UNIVERSE_OR_GROUND_TRUTH_DERIVATION_FAILURE",
+    "dut_failure": "FUTURE_SUBJECT_EXECUTION_OR_COMPOSITION_FAILURE_ONLY_AFTER_CASE_AND_ORACLE_ADMISSION",
+    "harness_failure": "FUTURE_TRIGGER_REACHABILITY_OBSERVATION_OR_QUALIFICATION_FACILITY_FAILURE",
+    "environment_failure": "NETWORK_TOOLCHAIN_RESOURCE_OR_LOCAL_SETUP_FAILURE_WITHOUT_PRODUCT_INFERENCE",
+    "unknown_preservation": "UNRESOLVED_LAYER_OR_LOWER_TRIGGER_REMAINS_UNKNOWN_AND_CANNOT_BE_PROMOTED"
+  },
+  "qualification_topology": {
+    "standalone_universal_claim_truth_stage_inserted": false,
+    "claim_support_relationship": "CASE_QUALIFICATION_PRODUCES_A_CASE_SPECIFIC_SUPPORT_ENVELOPE_FOR_ONE_X_K_PAIR",
+    "doc483_dual_stop_marker_interpretation": "CLAIM_QUALIFICATION_NOT_STARTED_MEANT_NO_CLAIM_TRUTH_OR_CASE_SPECIFIC_SUPPORT_HAD_BEEN_QUALIFIED_WHILE_CASE_QUALIFICATION_NOT_STARTED_MEANT_NO_X_K_PAIR_HAD_BEEN_QUALIFIED",
+    "post_target_state": "ONE_PAIR_CASE_QUALIFIED_WITH_UNIVERSAL_CLAIM_TRUTH_STILL_NOT_ESTABLISHED"
+  },
+  "authority_ceiling": [
+    "BOUNDED_CASE_QUALIFICATION_ONLY",
+    "NO_UNIVERSAL_CLAIM_TRUTH_CERTIFICATE",
+    "NO_ORACLE_AUTHORITY",
+    "NO_COVERAGE_OBLIGATION_OR_D_E",
+    "NO_FULFILLMENT_RULE",
+    "NO_FAULT_MODEL",
+    "NO_CORPUS_OR_HARNESS",
+    "NO_ADVERSARIAL_DUT_EXECUTION",
+    "NO_EXTERNAL_COMPONENT_INTEGRATION",
+    "NO_FORMAL_HUMAN_AI_GLOBAL_REVIEW",
+    "NO_R2_R6"
+  ],
+  "conditional_target": {
+    "when": "ALL_DECLARED_LOCAL_ORIGINAL_PR_PROTECTED_MERGE_EXACT_MAIN_READBACK_RECONCILIATION_CLOSEOUT_AND_INTEGRITY_GATES_CLOSE",
+    "states": [
+      "POST_R1_FIRST_CLAIM_SPECIFIC_CASE_QUALIFICATION_0_1_FROZEN",
+      "CASE_GIT_2520_ROOT_TERMINAL_INVENTORY_001_QUALIFIED_FOR_BOUNDED_CLAIM_TEST",
+      "R1_PROJECT_STATE_PUBLIC_PROJECTION_1_5_FROZEN_CURRENT"
+    ],
+    "next_step": "RETURN_TO_FRESH_CONTROL_LOOP_WITHOUT_PRECOMMITTING_ANY_ADDITIONAL_CASE_COUNT_OR_NEXT_SEAM"
+  },
+  "not_started": [
+    "UNIVERSAL_CLAIM_TRUTH_QUALIFICATION",
+    "ADDITIONAL_CASE_QUALIFICATIONS",
+    "ORACLE_INDEPENDENCE_AUDIT",
+    "ORACLE_FALSIFIER_SUITE",
+    "COVERAGE_OBLIGATION_CONSTRUCTION",
+    "COVERAGE_DENOMINATOR_CONSTRUCTION",
+    "FULFILLMENT_RULE_CONSTRUCTION",
+    "FAULT_MODEL",
+    "CORPUS",
+    "HARNESS",
+    "ADVERSARIAL_DUT_EXECUTION",
+    "EXTERNAL_COMPONENT_INTEGRATION",
+    "FORMAL_HUMAN_AI_GLOBAL_PROJECT_REVIEW",
+    "R2_R6"
+  ]
+}
