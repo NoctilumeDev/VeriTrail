@@ -35,10 +35,17 @@ applicability预先决定义务集合D，qualified evidence按每项sealed `Fulf
 `coverage = |distinct(E)| / |distinct(D)|`。未覆盖不得缩小分母，重复命中不得扩大分子；coverage fulfillment与
 `case_reconciliation`保持正交。
 
-doc481与[当前项目状态公开投影1.2 candidate](docs/project-state.md)现在仅为
-`POST_R1_COVERAGE_DENOMINATOR_BINDING_CORRECTION_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN /
-R1_PROJECT_STATE_PUBLIC_PROJECTION_1_2_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。Corpus、Fault Model、harness、adversarial execution、
-public Review、外部开源系统集成、R2–R6及全项目human+AI复核均未开始。
+PR #545已经把doc481精确合入`main@698cfb9d1ff6345a4b9e6670e6fbde591d6815de`，tree
+`3ea9c5230c387dd9f366d4b0034db2961897661b`。original/exact-main Public CI与Browser Smoke均attempt 1 SUCCESS
+（15/15、15/15、1/1），fresh readback、independent reconciliation、192-artifact finite closeout与post-closeout integrity全部闭合。
+因此doc481与`R1_PROJECT_STATE_PUBLIC_PROJECTION_1_2_FROZEN_CURRENT`已经生效。
+
+fresh CONTROL LOOP没有发现新的R1产品反例或重叠语义施工；按doc292 §10顺序，当前最小合法seam是只建立exact public source的
+[外部材料清单0.1 candidate](docs/482-post-r1-external-source-material-inventory-candidate.md)与
+[机器可读inventory](docs/post-r1-external-source-material-inventory-0.1.json)。当前只能记录
+`POST_R1_EXTERNAL_SOURCE_MATERIAL_INVENTORY_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN /
+R1_PROJECT_STATE_PUBLIC_PROJECTION_1_3_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。本候选不写expected，不创建Claim Inventory、case、
+Oracle、D/E、Fault Model、corpus或harness，不执行攻击，不接入外部工具；public Review、R2–R6及全项目human+AI复核仍未开始。
 
 PR #472已使[same-attempt DerivationEvidence continuity private implementation](docs/411-r1-same-attempt-derivation-evidence-continuity-private-implementation-freeze-publication.md)
 完成原始门、保护合并、exact-main双门、fresh installed-product读回与独立reconciliation，所以该有界private

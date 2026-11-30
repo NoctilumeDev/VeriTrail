@@ -7,30 +7,67 @@
 ## 投影身份
 
 ```text
-projection_contract: R1_PROJECT_STATE_PUBLIC_PROJECTION_1_2
-projection_status_rule: IF_DOC481_ALL_FINAL_GATES_CLOSED_THEN_FROZEN_CURRENT_ELSE_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
-construction_exact_base: cb76e10b0e96d460c8513fe04228bc455966cc59
-construction_tree: 248d53b8f9617b9679eadc52f767e6a4336f7b66
-last_qualified_projection: R1_PROJECT_STATE_PUBLIC_PROJECTION_1_1_FROZEN_REQUIRES_DENOMINATOR_SUCCESSOR
-post_r1_qualification_contract_0_1: FROZEN_QUALIFIED_HISTORY_DENOMINATOR_BINDING_REOPENED_ONLY
-coverage_denominator_binding_correction_candidate: DOC481_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+projection_contract: R1_PROJECT_STATE_PUBLIC_PROJECTION_1_3
+projection_status_rule: IF_DOC482_ALL_FINAL_GATES_CLOSED_THEN_FROZEN_CURRENT_ELSE_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+construction_exact_base: 698cfb9d1ff6345a4b9e6670e6fbde591d6815de
+construction_tree: 3ea9c5230c387dd9f366d4b0034db2961897661b
+last_qualified_projection: R1_PROJECT_STATE_PUBLIC_PROJECTION_1_2_FROZEN_CURRENT
+post_r1_qualification_contract_0_1: FROZEN_QUALIFIED_HISTORY
+coverage_denominator_binding_correction_0_1: DOC481_FROZEN_QUALIFIED_HISTORY
+external_source_material_inventory_candidate: DOC482_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
 goal_and_method_route: DOC480_FROZEN_REFERENCE_UNCHANGED
 upstream_r1_state: R1_0_1_TERMINAL_CLOSED
 ```
 
-在[coverage denominator binding correction contract 0.1](481-post-r1-coverage-denominator-binding-correction-contract.md)全部最后门闭合以前，
-本页只能是`R1_PROJECT_STATE_PUBLIC_PROJECTION_1_2_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`；doc481仍是
-`POST_R1_COVERAGE_DENOMINATOR_BINDING_CORRECTION_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。
+在[external source material inventory 0.1 candidate](482-post-r1-external-source-material-inventory-candidate.md)全部最后门闭合以前，
+本页只能是`R1_PROJECT_STATE_PUBLIC_PROJECTION_1_3_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`；doc482与配套JSON仍是
+`POST_R1_EXTERNAL_SOURCE_MATERIAL_INVENTORY_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。
 `projection_status_rule`不是自我认证。
 
 全部最后门闭合以后，外部资格证据才使：
 
 ```text
-R1_PROJECT_STATE_PUBLIC_PROJECTION_1_2_FROZEN_CURRENT
-POST_R1_COVERAGE_DENOMINATOR_BINDING_CORRECTION_0_1_FROZEN
+R1_PROJECT_STATE_PUBLIC_PROJECTION_1_3_FROZEN_CURRENT
+POST_R1_EXTERNAL_SOURCE_MATERIAL_INVENTORY_0_1_FROZEN
 ```
 
-成为事实。Corpus、Fault Model、具体CoverageDenominator、FulfillmentRule、harness与counterexample baseline仍未创建、未执行、未冻结。
+成为事实。Claim Inventory、case qualification、Oracle、Corpus、Fault Model、具体CoverageDenominator、FulfillmentRule、harness与
+counterexample baseline仍未创建、未执行、未冻结。
+
+## 当前最小post-R1 seam
+
+PR #545已经把doc481从`base=cb76e10… / head=c49cbfd…`精确合入当前
+`main@698cfb9d1ff6345a4b9e6670e6fbde591d6815de`。original Public CI `46387992189`、exact-main Public CI
+`46396263597`与Browser Smoke `46396263617`均attempt 1 SUCCESS（15/15、15/15、1/1），没有rerun。fresh installed-product
+readback、independent reconciliation、192-artifact finite closeout与post-closeout integrity已经闭合；后三项SHA-256分别为：
+
+```text
+8336abe8ffadb0bc7da7096d526f0eeecc583f41a2c6135649247874ce85bb46
+a31c6e1d69140e982f7e7ab48f77563a9d9f657735ab083d1f5b847839dfe191
+6b8564bf0dcddcb4bf4d1126bfb9a8a600f028c31905df8a9269b807af0a831b
+```
+
+因此doc481 0.1与projection 1.2均已冻结。fresh CONTROL LOOP没有发现新的R1产品反例、未归层语义施工或重叠active PR；按
+doc292 §10第1步，当前最小合法seam是doc482与
+[机器可读inventory](post-r1-external-source-material-inventory-0.1.json)。它只保存CPython、Git、CodeQL与Pyright材料的exact
+commit、blob/tree、raw-byte SHA-256与许可边界，不写expected，也不授予外部来源truth、ground truth、Oracle或Verdict authority。
+
+当前继续保持：
+
+```text
+POST_R1_CLAIM_INVENTORY_NOT_STARTED
+POST_R1_CASE_QUALIFICATION_NOT_STARTED
+POST_R1_ORACLE_INDEPENDENCE_AUDIT_NOT_STARTED
+POST_R1_ORACLE_FALSIFIER_SUITE_NOT_STARTED
+POST_R1_COUNTEREXAMPLE_BASELINE_NOT_STARTED_NOT_FROZEN
+POST_R1_CORPUS_NOT_STARTED
+POST_R1_HARNESS_NOT_STARTED
+POST_R1_ADVERSARIAL_EXECUTION_NOT_STARTED
+R1_PUBLIC_REVIEW_PRODUCT_NOT_STARTED
+EXTERNAL_OSS_INTEGRATION_NOT_STARTED
+POST_R1_HUMAN_AI_GLOBAL_REVIEW_NOT_STARTED
+R2_R6_NOT_STARTED
+```
 
 ## R1 0.1终态
 

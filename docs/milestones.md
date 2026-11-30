@@ -12468,3 +12468,40 @@ human+AI全项目检查。
   Provider、Collector、Core、Oracle、case、corpus与harness保持base bytes不变。完整资格链闭合后最多使denominator correction与
   projection 1.2生效；随后必须返回CONTROL LOOP，不得在同一链中创建corpus、执行攻击、接入外部系统、启动public Review、
   R2–R6或全项目human+AI复核。
+
+## Post-R1 external source material inventory 0.1候选
+
+- PR #545已经把doc481从`base=cb76e10b0e96d460c8513fe04228bc455966cc59`、
+  `head=c49cbfd77a1a896793c3f608b81b12bbf0bc8969`精确合入
+  `main@698cfb9d1ff6345a4b9e6670e6fbde591d6815de`，tree
+  `3ea9c5230c387dd9f366d4b0034db2961897661b`。original/exact-main Public CI与Browser Smoke均attempt 1 SUCCESS
+  （15/15、15/15、1/1），fresh readback、independent reconciliation、192-artifact finite closeout与post-closeout integrity全部闭合。
+  因此denominator correction 0.1与projection 1.2已经冻结。
+- fresh CONTROL LOOP没有发现新的R1产品反例、未归层语义施工或重叠active PR。按doc292 §10第1步，新的
+  [文档482](482-post-r1-external-source-material-inventory-candidate.md)与
+  [机器可读inventory](post-r1-external-source-material-inventory-0.1.json)只枚举CPython 3.10.21、Git 2.52.0、CodeQL Python
+  extractor与Pyright的exact commit、blob/tree、public raw-byte SHA-256和license boundary。外部材料只作source material，不取得
+  expected、ground truth、Oracle、Coverage或Verdict authority。
+- 当前只能记录：
+
+  ```text
+  POST_R1_EXTERNAL_SOURCE_MATERIAL_INVENTORY_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_1_3_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  POST_R1_CLAIM_INVENTORY_NOT_STARTED
+  POST_R1_CASE_QUALIFICATION_NOT_STARTED
+  POST_R1_ORACLE_INDEPENDENCE_AUDIT_NOT_STARTED
+  POST_R1_ORACLE_FALSIFIER_SUITE_NOT_STARTED
+  POST_R1_COUNTEREXAMPLE_BASELINE_NOT_STARTED_NOT_FROZEN
+  POST_R1_CORPUS_NOT_STARTED
+  POST_R1_HARNESS_NOT_STARTED
+  POST_R1_ADVERSARIAL_EXECUTION_NOT_STARTED
+  R1_PUBLIC_REVIEW_PRODUCT_NOT_STARTED
+  EXTERNAL_OSS_INTEGRATION_NOT_STARTED
+  POST_R1_HUMAN_AI_GLOBAL_REVIEW_NOT_STARTED
+  R2_R6_NOT_STARTED
+  ```
+
+- 本candidate只允许README、AGENTS、doc482、inventory JSON、project-state与milestones。自己的local/original PR/protected
+  merge/new exact-main双门、fresh anonymous installed-product readback、independent reconciliation与finite closeout全部闭合后，
+  才允许source inventory 0.1与projection 1.3冻结。随后必须返回fresh CONTROL LOOP；不得在同一资格链中创建Claim Inventory、
+  case、Oracle、D/E、corpus或harness，执行攻击，接入外部组件，启动public Review、R2–R6或全项目human+AI复核。

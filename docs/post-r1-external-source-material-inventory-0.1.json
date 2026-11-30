@@ -1,0 +1,215 @@
+{
+  "schema": "veritrail/post-r1-external-source-material-inventory/0.1",
+  "inventory_id": "POST_R1_EXTERNAL_SOURCE_MATERIAL_INVENTORY_0_1",
+  "scope": "BOUNDED_INITIAL_SOURCE_MATERIAL_SET_FOR_R1_PRIVATE_CHAIN",
+  "completeness_claim": "NONE",
+  "selection_rule": "Select exact public materials adjacent to the current SourceSnapshot, Python 3.10 fact, and import-relation surfaces without deriving claims or expected outcomes.",
+  "construction": {
+    "repository": "https://github.com/NoctilumeDev/VeriTrail.git",
+    "base_commit": "698cfb9d1ff6345a4b9e6670e6fbde591d6815de",
+    "base_tree": "3ea9c5230c387dd9f366d4b0034db2961897661b",
+    "capture_date": "2026-11-30"
+  },
+  "identity_rule": "Repository identity is the exact commit plus selected path and immutable blob/raw-byte digest; a moving branch or tag label is only a locator.",
+  "authority_ceiling": [
+    "SOURCE_MATERIAL_ONLY",
+    "NOT_A_CASE_DEFINITION",
+    "NOT_AN_EXPECTED_KNOWLEDGE_CONTRACT",
+    "NOT_AN_ORACLE_QUALIFICATION",
+    "NOT_A_COVERAGE_OBLIGATION_OR_DENOMINATOR",
+    "NOT_A_CORPUS_OR_HARNESS",
+    "NOT_AN_EXTERNAL_TOOL_INTEGRATION",
+    "NO_TRUTH_OR_VERDICT_AUTHORITY"
+  ],
+  "sources": [
+    {
+      "source_id": "CPYTHON_3_10_21_LANGUAGE_AND_AST_MATERIAL",
+      "repository": "https://github.com/python/cpython.git",
+      "locator": {
+        "kind": "annotated_tag",
+        "label": "v3.10.21",
+        "tag_object": "1165e614fae82c876f741006b12ffbef99b0c84d",
+        "peeled_commit": "3a19c2f0b3e91ce8f23d0cc64d4c9ee557823f24"
+      },
+      "license_boundary": {
+        "human_label": "Python Software Foundation License Version 2 and exact-file notices",
+        "path": "LICENSE",
+        "git_blob_sha1": "f26bcf4d2de6eb136e31006ca3ab447d5e488adf",
+        "bytes": 13936,
+        "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+      },
+      "selected_materials": [
+        {
+          "path": "Doc/library/ast.rst",
+          "role": "language_ast_reference",
+          "git_blob_sha1": "17ab87f842d8fc0201ee51317b5c2b0d0bbbacff",
+          "bytes": 77768,
+          "sha256": "3a6cc56c482faf51365baad7f86f583c6f4b7c4dfdec3c2d6099df28f4a33cc4"
+        },
+        {
+          "path": "Doc/reference/simple_stmts.rst",
+          "role": "import_statement_reference",
+          "git_blob_sha1": "122533035271050e6097a3b48b022bb4850bdaa4",
+          "bytes": 38788,
+          "sha256": "c7f546923adc819ef8514c9ea3e32681cd0d87aa5c03a8a1093c38a9c0083645"
+        },
+        {
+          "path": "Doc/reference/import.rst",
+          "role": "import_system_reference",
+          "git_blob_sha1": "3f55a0b790086042b39aaa0a1d3178aa1a20add1",
+          "bytes": 47157,
+          "sha256": "59a42bb958f56374a27a52511d4dca1b3a855805177071470bf6c361a1b93099"
+        },
+        {
+          "path": "Lib/test/test_ast.py",
+          "role": "upstream_test_material",
+          "git_blob_sha1": "36fdb49bd1d7b1fba987bf5beafa67b546351d4d",
+          "bytes": 109843,
+          "sha256": "a15f2a06a860753cee9e47d7551cc4e35e4f04d2744b9169893c48dfaf652afe"
+        }
+      ]
+    },
+    {
+      "source_id": "GIT_2_52_0_OBJECT_AND_TREE_MATERIAL",
+      "repository": "https://github.com/git/git.git",
+      "locator": {
+        "kind": "annotated_tag",
+        "label": "v2.52.0",
+        "tag_object": "8273149fa7c8cbc30474b3d0028b62e2a474e152",
+        "peeled_commit": "9a2fb147f2c61d0cab52c883e7e26f5b7948e3ed"
+      },
+      "license_boundary": {
+        "human_label": "GNU General Public License version 2 text; exact permissions follow the bound COPYING bytes",
+        "path": "COPYING",
+        "git_blob_sha1": "536e55524db72bd2acf175208aef4f3dfc148d42",
+        "bytes": 18765,
+        "sha256": "5b2198d1645f767585e8a88ac0499b04472164c0d2da22e75ecf97ef443ab32e"
+      },
+      "selected_materials": [
+        {
+          "path": "Documentation/git-ls-tree.adoc",
+          "role": "tree_enumeration_reference",
+          "git_blob_sha1": "6572095d8d69dca5ff044282b7e299060d83b7f4",
+          "bytes": 5515,
+          "sha256": "fb78c902d5496cab2e2891b4be8d5f88096ff7baa30957ceb70798b2129877d6"
+        },
+        {
+          "path": "Documentation/git-cat-file.adoc",
+          "role": "object_read_reference",
+          "git_blob_sha1": "c139f55a168d61fa0db8ef713c55d84468c9dc9d",
+          "bytes": 15012,
+          "sha256": "d0aa8df229295173f2a021518c924d6f41905122d9774b65f01c7535626d4c74"
+        },
+        {
+          "path": "Documentation/user-manual.adoc",
+          "role": "object_and_tree_model_reference",
+          "git_blob_sha1": "76969871176e5863967d7252d1ae07aa7dd76571",
+          "bytes": 174681,
+          "sha256": "f730e6b5625c32c96f4bcd1bd3229ba490881572d6c81ce1f529a2351a160038"
+        }
+      ]
+    },
+    {
+      "source_id": "CODEQL_PYTHON_EXTRACTOR_MATERIAL",
+      "repository": "https://github.com/github/codeql.git",
+      "locator": {
+        "kind": "observed_branch_commit",
+        "branch_label": "main",
+        "commit": "46b68fce707c26f8d580148eed4c070ae622f971"
+      },
+      "license_boundary": {
+        "human_label": "MIT repository license plus Python extractor PSF notice",
+        "materials": [
+          {
+            "path": "LICENSE",
+            "git_blob_sha1": "d7e60ca2fa32f4463c43b49713cd3d2bc2ddf379",
+            "bytes": 1074,
+            "sha256": "66056d06b874e3eb6a22f5fff297e1676a23dc43e8c8b81279c1ef33a6a270df"
+          },
+          {
+            "path": "python/extractor/LICENSE-PSF.md",
+            "git_blob_sha1": "636654191e923914ccdd283eea513bde14f89aa9",
+            "bytes": 12884,
+            "sha256": "2d7dd7b59a74b26d9aba6ced9af3dacffe87de7c3330ef40b41afd2f3d2bd636"
+          }
+        ]
+      },
+      "selected_materials": [
+        {
+          "path": "python/extractor/README.md",
+          "role": "independent_extractor_pipeline_description",
+          "git_blob_sha1": "7bb4e78dad9376bb9a3cfade6de34333281ebaf5",
+          "bytes": 10240,
+          "sha256": "2fe7f6150b4e0b2ae32d670165beb282996f53da49ab94427f80e32bcd0bc224"
+        },
+        {
+          "path": "python/extractor/tests",
+          "role": "candidate_independent_test_tree",
+          "git_tree_sha1": "b55be1ee992c5c312f6ff5ba5039fb3ec8b4dfa9"
+        }
+      ]
+    },
+    {
+      "source_id": "PYRIGHT_PARSER_AND_IMPORT_RESOLUTION_MATERIAL",
+      "repository": "https://github.com/microsoft/pyright.git",
+      "locator": {
+        "kind": "observed_branch_commit",
+        "branch_label": "main",
+        "commit": "2981f9f1ce41be5c15667da1f7a3cfda4f245089"
+      },
+      "license_boundary": {
+        "human_label": "MIT License",
+        "path": "LICENSE.txt",
+        "git_blob_sha1": "0c537977906fbe6f3fb260109f579bc4d9cad402",
+        "bytes": 1150,
+        "sha256": "f7c936bc43f132b08497ac952e9376cbc102e5eedb4bf6ec902ea8442bd9c68d"
+      },
+      "selected_materials": [
+        {
+          "path": "docs/import-resolution.md",
+          "role": "independent_import_resolution_description",
+          "git_blob_sha1": "186db4e51757cf92a8608105027ecabc3a171521",
+          "bytes": 11923,
+          "sha256": "f7f8dee39d1869f4f8dea913b3b377adf60692bfe2f406e80ef33bc1ecc73856"
+        },
+        {
+          "path": "packages/pyright-internal/src/analyzer/importResolver.ts",
+          "role": "independent_import_resolver_implementation",
+          "git_blob_sha1": "62146c1d14c00ab0f60bd7f4cd5a356e20245afc",
+          "bytes": 104531,
+          "sha256": "a6dc86fd793b8816c849dcce2ce5a4dc7d09529993024b8090ca446e863a11a3"
+        },
+        {
+          "path": "packages/pyright-internal/src/parser/parser.ts",
+          "role": "independent_parser_implementation",
+          "git_blob_sha1": "90324347fce869d78e884b61684989e7cdfabd0a",
+          "bytes": 229573,
+          "sha256": "ed0ad3734a20fe8bb023ce27561b6dceaa5a1457302e814011099b815a8cf067"
+        }
+      ]
+    }
+  ],
+  "excluded_leads": [
+    {
+      "lead": "user_supplied_local_c_sqlite_engineering_packet",
+      "disposition": "NOT_ADMITTED_TO_INVENTORY",
+      "reasons": [
+        "NO_EXPLICIT_LICENSE_OBSERVED",
+        "OUTSIDE_R1_PYTHON_3_10_PROFILE",
+        "LOCAL_BYTES_NOT_PUBLIC_EXACT_SOURCE"
+      ]
+    }
+  ],
+  "not_started": [
+    "CLAIM_INVENTORY",
+    "CASE_QUALIFICATION",
+    "ORACLE_INDEPENDENCE_AUDIT",
+    "ORACLE_FALSIFIER_SUITE",
+    "COVERAGE_DENOMINATOR_CONSTRUCTION",
+    "CORPUS",
+    "HARNESS",
+    "ADVERSARIAL_DUT_EXECUTION",
+    "EXTERNAL_COMPONENT_INTEGRATION",
+    "R2_R6"
+  ]
+}
