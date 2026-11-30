@@ -7,47 +7,36 @@
 ## 投影身份
 
 ```text
-projection_contract: R1_PROJECT_STATE_PUBLIC_PROJECTION_1_1
-projection_status_rule: IF_DOC479_ALL_FINAL_GATES_CLOSED_THEN_FROZEN_CURRENT_ELSE_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
-post_r1_qualification_contract_candidate: DOC479_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
-goal_and_method_route_candidate: DOC480_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
-construction_exact_base: acaddb2497c9b9e2007ef3a25f5a11812bb54338
-construction_tree: a62fa8327a3b99a41cc4a10c1c9ba41d393f968a
-upstream_terminal_contract: DOC478_FROZEN
+projection_contract: R1_PROJECT_STATE_PUBLIC_PROJECTION_1_2
+projection_status_rule: IF_DOC481_ALL_FINAL_GATES_CLOSED_THEN_FROZEN_CURRENT_ELSE_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+construction_exact_base: cb76e10b0e96d460c8513fe04228bc455966cc59
+construction_tree: 248d53b8f9617b9679eadc52f767e6a4336f7b66
+last_qualified_projection: R1_PROJECT_STATE_PUBLIC_PROJECTION_1_1_FROZEN_REQUIRES_DENOMINATOR_SUCCESSOR
+post_r1_qualification_contract_0_1: FROZEN_QUALIFIED_HISTORY_DENOMINATOR_BINDING_REOPENED_ONLY
+coverage_denominator_binding_correction_candidate: DOC481_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+goal_and_method_route: DOC480_FROZEN_REFERENCE_UNCHANGED
 upstream_r1_state: R1_0_1_TERMINAL_CLOSED
-historical_projection: R1_PROJECT_STATE_PUBLIC_PROJECTION_1_0_FROZEN_HISTORICAL
 ```
 
-在[Post-R1 counterexample qualification contract 0.1](479-post-r1-counterexample-qualification-contract.md)全部最后门闭合以前，
-本页只能是`R1_PROJECT_STATE_PUBLIC_PROJECTION_1_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`；doc479仍是
-`POST_R1_COUNTEREXAMPLE_QUALIFICATION_CONTRACT_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。`projection_status_rule`不是自我认证。
+在[coverage denominator binding correction contract 0.1](481-post-r1-coverage-denominator-binding-correction-contract.md)全部最后门闭合以前，
+本页只能是`R1_PROJECT_STATE_PUBLIC_PROJECTION_1_2_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`；doc481仍是
+`POST_R1_COVERAGE_DENOMINATOR_BINDING_CORRECTION_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。
+`projection_status_rule`不是自我认证。
 
 全部最后门闭合以后，外部资格证据才使：
 
 ```text
-R1_PROJECT_STATE_PUBLIC_PROJECTION_1_1_FROZEN_CURRENT
-POST_R1_COUNTEREXAMPLE_QUALIFICATION_CONTRACT_0_1_FROZEN
-VERITRAIL_GOAL_AND_METHOD_ROUTE_0_1_FROZEN_REFERENCE
+R1_PROJECT_STATE_PUBLIC_PROJECTION_1_2_FROZEN_CURRENT
+POST_R1_COVERAGE_DENOMINATOR_BINDING_CORRECTION_0_1_FROZEN
 ```
 
-成为事实。Corpus、Fault Model、harness与counterexample baseline仍未创建、未执行、未冻结。
+成为事实。Corpus、Fault Model、具体CoverageDenominator、FulfillmentRule、harness与counterexample baseline仍未创建、未执行、未冻结。
 
 ## R1 0.1终态
 
 PR #543已经把[terminal closure与public-state contract](478-r1-terminal-closure-and-public-state-contract.md)精确合入
-`main@acaddb2497c9b9e2007ef3a25f5a11812bb54338`。original Public CI `46314059683`、exact-main Public CI
-`46319708566`与Browser Smoke `46319708565`均attempt 1 SUCCESS（15/15、15/15、1/1），没有rerun。
-
-fresh README/project-state/doc477/doc478 Render与AGENTS/milestones raw observations各有唯一qualifying PASS。independent
-reconciliation、140-artifact finite closeout与post-closeout integrity SHA-256分别为：
-
-```text
-512e6ddaccc61a98bbac05eb9e3795a5df0c8b3fb23c08ee04ecefe1b0689a06
-a5d53c207f3daab2c72b7c0bbc69988b049da531be8212915ee490cb67e8d3b3
-baae494b3c5f7dbb0384d598f867096bc0a1650297d2d2888feb1091913309d9
-```
-
-因此以下状态已经生效：
+`main@acaddb2497c9b9e2007ef3a25f5a11812bb54338`。其original/exact-main Public CI与Browser Smoke均attempt 1 SUCCESS，完整
+fresh readback、independent reconciliation与finite closeout已经成立。因此：
 
 ```text
 R1_0_1_TERMINAL_CLOSED
@@ -55,7 +44,7 @@ R1_TERMINAL_CLOSURE_PUBLIC_STATE_CONTRACT_0_1_FROZEN
 R1_PROJECT_STATE_PUBLIC_PROJECTION_1_0_FROZEN_HISTORICAL
 ```
 
-R1 0.1冻结的是private deterministic semantic slice链：
+保持事实。R1 0.1冻结的是private deterministic semantic slice链：
 
 ```text
 SourceSnapshot
@@ -68,28 +57,90 @@ SourceSnapshot
 
 它没有声称完整public Review产品、多语言全仓理解、自动修复、外部系统集成、R2–R6或整个工程问题已经全局解决。
 
-## 当前post-R1边界
+## PR #544与doc479/doc480资格历史
 
-fresh CONTROL LOOP确认下一最小合法seam是docs-only qualification contract，而不是直接运行攻击。doc479只冻结：
+PR #544 immutable坐标为：
 
-- Definition / Execution / Observation / Qualification / Baseline五层责任；
-- CaseDefinition、Execution、FaultRealization、SubjectWorld与Observation的分离identity；
-- injection-hit-reachability与CoverageDenominator规则；
-- adversarial subject world与冻结R1 composition world分层；
-- 正向、qualified-negative、unknown与information-preservation义务；
-- Oracle independence、critical mutation、metamorphic、holdout与双向reconciliation资格；
-- finite baseline对象职责、退出条件与authority ceiling。
+```text
+base                 = acaddb2497c9b9e2007ef3a25f5a11812bb54338
+head                 = a00291ae64f32a39d32fc4408180b4c0195d628e
+tree                 = 248d53b8f9617b9679eadc52f767e6a4336f7b66
+protected merge      = cb76e10b0e96d460c8513fe04228bc455966cc59
+```
 
-[目标与方法路线0.1](480-veritrail-goal-and-method-route.md)独立保存`Invariant -> Composition -> Adversarial Qualification ->
-Capability Assembly`长期地图。它允许未来按北极星选择、安装、裁剪、包装、修改和组合开源Agent及源码审查系统，但不授权当前
-开始这些工作；大厂来源不产生truth或Verdict authority。
+original Public CI `46351157246`、exact-main Public CI `46357509156`与Browser Smoke `46357509165`均attempt 1 SUCCESS
+（15/15、15/15、1/1），没有rerun。fresh README/project-state/doc292/doc478/doc479/doc480 Render与AGENTS/milestones
+raw observations各有唯一qualifying PASS。independent reconciliation、183-artifact finite closeout与post-closeout integrity
+SHA-256分别为：
 
-本candidate不创建或冻结：
+```text
+d1bf000e8e9cc535a76308e500e8bb806710ea2d3ab7feb7354706832d4abfc4
+5e7c5197fe9961e8e74ddfbac433cdf6021b0d8456e57568bd2d7ddaf2228c96
+8bbc5a585950904d0ae5ac23baaf6cc39ec7ffad0cf1e3d8bb8976aa51aa2d1e
+```
+
+因此`POST_R1_COUNTEREXAMPLE_QUALIFICATION_CONTRACT_0_1_FROZEN / R1_PROJECT_STATE_PUBLIC_PROJECTION_1_1_FROZEN_CURRENT /
+VERITRAIL_GOAL_AND_METHOD_ROUTE_0_1_FROZEN_REFERENCE`曾完整生效。该合并、门禁、readback、reconciliation与closeout历史保持只读；
+后继真实反例不把它改写成“从未资格化”。
+
+[目标与方法路线0.1](480-veritrail-goal-and-method-route.md)继续保存`Invariant -> Composition -> Adversarial Qualification ->
+Capability Assembly`长期地图。它不依赖本次denominator修正，不授予当前外部工具接入权；大厂来源不产生truth或Verdict authority。
+
+## 当前最小重开边界
+
+fresh CONTROL LOOP证明doc479 §5.2与§12第2项连用时，可能只把已经到达`PropertyExercised`的execution第一次构造成分母，形成：
+
+```text
+10 applicable obligations
+6 exercised
+4 not reached
+reported as 6 / 6
+```
+
+这会把“没测到”偷换成“不需要测”。因此当前只重开：
+
+```text
+POST_R1_COVERAGE_DENOMINATOR_BINDING
+```
+
+[文档481](481-post-r1-coverage-denominator-binding-correction-contract.md)只冻结以下关系：
+
+```text
+qualified pre-execution applicability
+  -> ApplicableCoverageObligations D
+
+qualified execution evidence bound to each obligation
+  -> Q_d
+
+sealed FulfillmentRule_d(Q_d)
+  -> unique fulfilled obligations E
+```
+
+并固定：
+
+\[
+E=\{d\in D\mid FulfillmentRule_d(Q_d)=SATISFIED\},\qquad E\subseteq D
+\]
+
+\[
+coverage=\frac{|distinct(E)|}{|distinct(D)|}
+\]
+
+分母成员始终是obligation，不是execution、attack、Evidence文件或callback。未触发、未物化、未到达、未消费、未exercise、
+证据未资格化、履行规则未满足或harness error只能让义务停在`D \ E`；不得把它从D删除。重复命中、重复Evidence与重复execution不得
+膨胀E。复合义务必须满足预先封存的role、cardinality、identity与relation要求。
+
+Coverage fulfillment与behavior reconciliation正交：一项义务可以完整履行，同时`case_reconciliation = BREACH`；这表示反例充分执行并
+发现缺陷，不表示“没有测到”。100% coverage也不替代全部case符合期望。
+
+doc479的identity/world/four-result/Oracle/metamorphic/holdout/R1八world/authority ceiling保持原边界；doc480不修改。本文不创建或冻结：
 
 ```text
 QualifiedCaseCorpus
 QualifiedFaultModel
-CoverageDenominator
+ApplicableCoverageObligations D
+QualifiedExerciseEvidence
+FulfilledCoverageObligations E
 CriticalMutationSet
 ExpectedKnowledgeContracts
 HoldoutQualification
@@ -103,33 +154,16 @@ POST_R1_COUNTEREXAMPLE_BASELINE
 1. 合法输入不得因防御机制而被错误拒绝。
 2. 非法绑定、越权组合与失真证据不得获得合法结果。
 3. 未知、冲突、缺证和未观察，不得因组合、重试、旧证据或局部成功而被提升为已知。
-
-每个反例必须把`execution_qualification / composition_disposition / core_verdict / case_reconciliation`分开，禁止用顶层裸
-`PASS`压扁不同authority。知识层的UNKNOWN/CONFLICT不是新的Core Verdict。
-
-## 两种world与身份生命周期
-
-```text
-CaseDefinitionIdentity
-  -> ExecutionIdentity
-  -> FaultRealizationReceipt
-  -> execution-time SubjectWorldIdentity
-  -> ObservationIdentity
-```
-
-ExpectedKnowledgeContract属于sealed case definition，不进入SubjectWorldIdentity。fault planned、triggered、materialized、target reached、
-consumer observed与property exercised必须分别记录；未命中的注入不得伪造目标fault world。
-
-Adversarial Subject World可以有界组合复杂故障，但R1 Composition World仍只承认冻结合同的八种产品语义。测试设施不得把复杂case
-偷渡成新product world、Core Verdict或public Schema。
+4. 适用性决定覆盖分母；实际执行与合格证据依据封存FulfillmentRule决定覆盖履行。
+5. 未覆盖不得缩小分母；重复覆盖不得扩大分子。
+6. Coverage fulfillment不得与case reconciliation相互替代。
 
 ## 必须继续可见的failure boundary
 
-- PR #538/doc473的milestones Public Render `PARTIAL / CONTENT_TRUNCATED`、PR #539 original gate失败、closed/unmerged world与lower
-  `UNKNOWN`继续保留；
-- PR #541、#542、#543的HTTP 503/PARTIAL、plan-ID、source-shape、PowerShell、wildcard、console、sidebar attachment cap及其他
-  proof-facility/setup identities继续保留；
-- 本轮managed worktree创建成功但侧栏注册因thread attachment identity超过100失败；该setup failure不影响checkout identity，
+- PR #544 doc479 diagnostic #1的HTTP 503 / `PARTIAL` / lower cause `UNKNOWN`继续保留；
+- #544的managed-worktree sidebar cap、PowerShell quoting、错误doc292路径、empty-pipe、Windows glob、旧facility模板与pre-formal
+  proof-target setup errors继续保留；
+- 本轮managed worktree创建成功但侧栏注册再次因thread attachment identity超过100失败；该setup failure不影响checkout identity，
   也不取得任何资格；
 - R1更早全部FAIL、ERROR、CANCELLED、setup failure与UNKNOWN继续由原owner保存；
 - primary audit identity继续固定为SHA-256
@@ -140,43 +174,43 @@ Adversarial Subject World可以有界组合复杂故障，但R1 Composition Worl
 | 主体 | 权威 | 明确不拥有 |
 | --- | --- | --- |
 | Reality | 现实事实 | 被文档、case、Oracle、测试或Verdict创造 |
-| 用户/人类授权者 | claim、验收前提、ExpectedKnowledgeContract与必要Seal决定 | 被Oracle drafter、Business Layer或Core替代 |
-| Provider | 自己实际观察到的事实及来源 | 全局事实或裁决权 |
-| R1 composition owner | 冻结八world内的private composition disposition | 新product world、Core Verdict或业务claim充分性 |
+| 用户/人类授权者 | claim、applicability、CoverageObligation与必要Seal决定 | 被Oracle drafter、Business Layer或Core替代 |
+| Definition owner | 执行前封存D成员定义与FulfillmentRule | actual execution事实或事后缩小D |
+| execution/observation | 实际fault realization、reachability、consumption与PropertyExercised | obligation membership或coverage fulfillment |
+| coverage accounting owner | 只按D、qualified evidence与FulfillmentRule机械构造E | 改写D、重复计数、case reconciliation或Verdict |
+| independent reconciliation | fulfilled execution与sealed expectation双向逐项核账 | 用CONFORMS/BREACH改变coverage计数 |
 | Core | 证据完整性、绑定、充分性及确定性裁决 | Reality事实或Provider观察权 |
-| post-R1 harness | 执行sealed case并保存实际观察 | 改写case、缩小denominator或产生产品authority |
-| independent reconciliation | qualified expected/actual双向逐项核账 | 修正Oracle或覆盖旧失败 |
 | 本页 | 当前有界公开阅读投影 | source of truth、scheduler、qualification或施工授权 |
-
-验迹最终优化目标是用户提出的工程问题。未来CodeQL、Infer、Metis、OpenCodeReview或Agent只能作为可替换、受约束的能力组件；
-大厂来源不产生truth authority。
 
 ## 当前停止线
 
-本文与doc479全部最后门闭合以前只能记录：
+doc481全部最后门闭合以前只能记录：
 
 ```text
-R1_0_1_TERMINAL_CLOSED
-R1_TERMINAL_CLOSURE_PUBLIC_STATE_CONTRACT_0_1_FROZEN
-R1_PROJECT_STATE_PUBLIC_PROJECTION_1_0_FROZEN_CURRENT
-POST_R1_COUNTEREXAMPLE_QUALIFICATION_CONTRACT_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
-R1_PROJECT_STATE_PUBLIC_PROJECTION_1_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
-VERITRAIL_GOAL_AND_METHOD_ROUTE_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+PR_544_QUALIFIED_HISTORY_RETAINED
+POST_R1_COUNTEREXAMPLE_QUALIFICATION_CONTRACT_0_1_FROZEN_HISTORY_RETAINED
+VERITRAIL_GOAL_AND_METHOD_ROUTE_0_1_FROZEN_REFERENCE
+POST_R1_COVERAGE_DENOMINATOR_BINDING_REOPENED
+POST_R1_COVERAGE_DENOMINATOR_BINDING_CORRECTION_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+R1_PROJECT_STATE_PUBLIC_PROJECTION_1_2_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
 POST_R1_COUNTEREXAMPLE_BASELINE_NOT_STARTED_NOT_FROZEN
+POST_R1_CORPUS_NOT_STARTED
+POST_R1_HARNESS_NOT_STARTED
+POST_R1_ADVERSARIAL_EXECUTION_NOT_STARTED
 R1_PUBLIC_REVIEW_PRODUCT_NOT_STARTED
 EXTERNAL_OSS_INTEGRATION_NOT_STARTED
 POST_R1_HUMAN_AI_GLOBAL_REVIEW_NOT_STARTED
 R2_R6_NOT_STARTED
 ```
 
-doc479完整资格链闭合后只能使qualification contract与projection 1.1生效；随后必须返回fresh CONTROL LOOP。不得在同一资格链中
+doc481完整资格链闭合后只使denominator binding correction与projection 1.2生效；随后必须返回fresh CONTROL LOOP。不得在同一资格链中
 创建corpus、执行攻击、接入外部系统、启动public Review、全项目复核或R2–R6。
 
 ## 本projection的冻结生效条件
 
-doc479 final docs-only bytes、local qualification、original PR attempt 1、protected exact-head merge、新exact-main Public CI与Browser Smoke、
-fresh anonymous installed-product README/本页/doc292/doc478/doc479/doc480 Render、AGENTS/milestones raw+API+exact-Git byte observations、independent
-identity/authority/stop-line/retained-history reconciliation、finite closeout与post-closeout integrity全部成立后，本页才成为
-`R1_PROJECT_STATE_PUBLIC_PROJECTION_1_1_FROZEN_CURRENT`。
+doc481 final docs-only bytes、local qualification、original PR attempt 1、protected exact-head merge、新exact-main Public CI与Browser Smoke、
+fresh anonymous installed-product README/本页/doc292/doc479/doc480/doc481 Render、AGENTS/milestones raw+API+exact-Git byte observations、
+independent identity/denominator/authority/stop-line/retained-history reconciliation、finite closeout与post-closeout integrity全部成立后，本页才成为
+`R1_PROJECT_STATE_PUBLIC_PROJECTION_1_2_FROZEN_CURRENT`。
 
 任何non-success必须保留；本页不得用后来PASS覆盖旧失败，也不得删除`docs/milestones.md`中的append-only历史。

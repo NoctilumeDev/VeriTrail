@@ -11559,3 +11559,70 @@ exact-main双门、fresh anonymous installed-product readback、independent reco
 R1_PROJECT_STATE_PUBLIC_PROJECTION_1_1_FROZEN_CURRENT /
 VERITRAIL_GOAL_AND_METHOD_ROUTE_0_1_FROZEN_REFERENCE`生效。随后必须返回fresh CONTROL LOOP；不得在同一资格链中创建corpus、
 执行攻击、接入外部系统、启动public Review、R2–R6或全项目human+AI复核。
+
+### Post-R1 coverage denominator binding correction 0.1候选
+
+PR #544已经把doc479/doc480从base `acaddb2497c9b9e2007ef3a25f5a11812bb54338`、head
+`a00291ae64f32a39d32fc4408180b4c0195d628e`精确合入
+`main@cb76e10b0e96d460c8513fe04228bc455966cc59`，tree
+`248d53b8f9617b9679eadc52f767e6a4336f7b66`。original Public CI `46351157246`、exact-main Public CI
+`46357509156`与Browser Smoke `46357509165`均attempt 1 SUCCESS（15/15、15/15、1/1），没有rerun。
+
+fresh README/project-state/doc292/doc478/doc479/doc480 Render与AGENTS/milestones raw observations各有唯一qualifying PASS；
+independent reconciliation、183-artifact finite closeout与post-closeout integrity SHA-256分别为：
+
+```text
+d1bf000e8e9cc535a76308e500e8bb806710ea2d3ab7feb7354706832d4abfc4
+5e7c5197fe9961e8e74ddfbac433cdf6021b0d8456e57568bd2d7ddaf2228c96
+8bbc5a585950904d0ae5ac23baaf6cc39ec7ffad0cf1e3d8bb8976aa51aa2d1e
+```
+
+因此`POST_R1_COUNTEREXAMPLE_QUALIFICATION_CONTRACT_0_1_FROZEN /
+R1_PROJECT_STATE_PUBLIC_PROJECTION_1_1_FROZEN_CURRENT /
+VERITRAIL_GOAL_AND_METHOD_ROUTE_0_1_FROZEN_REFERENCE`已经完整生效。doc479 diagnostic #1的HTTP 503/PARTIAL/UNKNOWN、
+worktree attachment cap、PowerShell quoting、错误doc292路径、empty pipe、Windows glob、旧facility模板与pre-formal proof-target
+setup failure继续保持原identity。
+
+fresh CONTROL LOOP随后确认doc479 §5.2与§12第2项连用会形成self-selected denominator：只有到达`PropertyExercised`的execution
+才进入分母，从而可能把10项适用义务中的6项命中错误报告为`6 / 6`。该反例只重开
+`POST_R1_COVERAGE_DENOMINATOR_BINDING`；#544与doc479 0.1保持qualified history，doc480保持`FROZEN_REFERENCE`，其他post-R1
+qualification边界不重开。
+
+新的[文档481](docs/481-post-r1-coverage-denominator-binding-correction-contract.md)固定：
+
+```text
+ApplicableCoverageObligations D
+Q_d = admissibly bound qualified evidence for obligation d
+E = { d in D | FulfillmentRule_d(Q_d) = SATISFIED }
+coverage = |distinct(E)| / |distinct(D)|
+```
+
+分母成员是obligation，不是case、attack、execution、Evidence文件或callback。D必须在adversarial execution前由qualified
+applicability封存；未命中、未物化、未到达、未消费、未exercise、证据未资格化、规则未满足或harness error只能使义务留在
+`D \ E`，不得缩小D。重复命中、重复Evidence或重复execution不得膨胀E。复合义务必须满足预先封存的roles、cardinality、
+identity与relations。Coverage fulfillment与case reconciliation正交：义务可完整履行，同时准确得到`BREACH`。
+
+当前只能记录：
+
+```text
+PR_544_QUALIFIED_HISTORY_RETAINED
+POST_R1_COUNTEREXAMPLE_QUALIFICATION_CONTRACT_0_1_FROZEN_HISTORY_RETAINED
+VERITRAIL_GOAL_AND_METHOD_ROUTE_0_1_FROZEN_REFERENCE
+POST_R1_COVERAGE_DENOMINATOR_BINDING_REOPENED
+POST_R1_COVERAGE_DENOMINATOR_BINDING_CORRECTION_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+R1_PROJECT_STATE_PUBLIC_PROJECTION_1_2_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+POST_R1_COUNTEREXAMPLE_BASELINE_NOT_STARTED_NOT_FROZEN
+POST_R1_CORPUS_NOT_STARTED
+POST_R1_HARNESS_NOT_STARTED
+POST_R1_ADVERSARIAL_EXECUTION_NOT_STARTED
+R1_PUBLIC_REVIEW_PRODUCT_NOT_STARTED
+EXTERNAL_OSS_INTEGRATION_NOT_STARTED
+POST_R1_HUMAN_AI_GLOBAL_REVIEW_NOT_STARTED
+R2_R6_NOT_STARTED
+```
+
+本candidate只允许README、AGENTS、doc481、project-state与milestones；doc479/doc480保持base bytes不变。它自己的
+local/original PR/protected merge/new exact-main双门、fresh anonymous installed-product readback、independent reconciliation与
+finite closeout全部成立后，才使`POST_R1_COVERAGE_DENOMINATOR_BINDING_CORRECTION_0_1_FROZEN /
+R1_PROJECT_STATE_PUBLIC_PROJECTION_1_2_FROZEN_CURRENT`生效。随后必须返回fresh CONTROL LOOP；不得在同一资格链中创建corpus、
+harness、执行攻击、接入外部系统、启动public Review、R2–R6或全项目human+AI复核。

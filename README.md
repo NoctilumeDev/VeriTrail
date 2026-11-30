@@ -15,27 +15,30 @@ AI说任务完成了。**但是，凭什么相信？**
 
 源码审查辅助、运行与测试证据采集、验证调度仍处于不同研究或开发阶段，具体进度见[扩展构想与研究状态](#系统家族与未来边界)。
 
-当前R1边界：PR #543已经把
-[R1 terminal closure与public-state contract 0.1](docs/478-r1-terminal-closure-and-public-state-contract.md)精确合入
-`main@acaddb2497c9b9e2007ef3a25f5a11812bb54338`，tree `a62fa8327a3b99a41cc4a10c1c9ba41d393f968a`。
-original Public CI `46314059683`、exact-main Public CI `46319708566`与Browser Smoke `46319708565`均attempt 1 SUCCESS
-（15/15、15/15、1/1），没有rerun。fresh README/project-state/doc477/doc478 Render与AGENTS/milestones raw observations
-各有唯一qualifying PASS；independent reconciliation、140-artifact finite closeout与post-closeout integrity SHA-256分别为
-`512e6ddaccc61a98bbac05eb9e3795a5df0c8b3fb23c08ee04ecefe1b0689a06`、
-`a5d53c207f3daab2c72b7c0bbc69988b049da531be8212915ee490cb67e8d3b3`与
-`baae494b3c5f7dbb0384d598f867096bc0a1650297d2d2888feb1091913309d9`。
+当前R1边界：PR #544已经把
+[Post-R1 counterexample qualification contract 0.1](docs/479-post-r1-counterexample-qualification-contract.md)与
+[VeriTrail目标、方法路线与能力装配边界0.1](docs/480-veritrail-goal-and-method-route.md)精确合入
+`main@cb76e10b0e96d460c8513fe04228bc455966cc59`，tree `248d53b8f9617b9679eadc52f767e6a4336f7b66`。
+original Public CI `46351157246`、exact-main Public CI `46357509156`与Browser Smoke `46357509165`均attempt 1 SUCCESS
+（15/15、15/15、1/1），没有rerun。fresh六项Render与AGENTS/milestones raw observations各有唯一qualifying PASS；
+independent reconciliation、183-artifact finite closeout与post-closeout integrity SHA-256分别为
+`d1bf000e8e9cc535a76308e500e8bb806710ea2d3ab7feb7354706832d4abfc4`、
+`5e7c5197fe9961e8e74ddfbac433cdf6021b0d8456e57568bd2d7ddaf2228c96`与
+`8bbc5a585950904d0ae5ac23baaf6cc39ec7ffad0cf1e3d8bb8976aa51aa2d1e`。因此doc479 0.1、projection 1.1与doc480路线
+reference均已冻结；#544的HTTP 503/PARTIAL/UNKNOWN及全部setup failure继续保持原identity。
 
-因此`R1_0_1_TERMINAL_CLOSED / R1_TERMINAL_CLOSURE_PUBLIC_STATE_CONTRACT_0_1_FROZEN /
-R1_PROJECT_STATE_PUBLIC_PROJECTION_1_0_FROZEN_CURRENT`已经生效，R1停止。fresh CONTROL LOOP从该exact main建立
-[Post-R1 counterexample qualification contract 0.1](docs/479-post-r1-counterexample-qualification-contract.md)，并把
-[当前项目状态公开投影](docs/project-state.md)版本化为1.1 candidate，同时用独立的
-[VeriTrail目标、方法路线与能力装配边界0.1](docs/480-veritrail-goal-and-method-route.md)保存长期地图。doc480明确把
-`M = Invariant / R1 = Composition / post-R1 = Adversarial Qualification / 最终阶段 = Capability Assembly`分层；它是导航参考，
-不是施工授权。本文只冻结怎样资格化纵向、横向seam与全链反例；当前仅为
-`POST_R1_COUNTEREXAMPLE_QUALIFICATION_CONTRACT_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN /
-R1_PROJECT_STATE_PUBLIC_PROJECTION_1_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN /
-VERITRAIL_GOAL_AND_METHOD_ROUTE_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。Corpus、Fault Model、harness、public Review、外部开源
-系统集成、R2–R6及全项目human+AI复核均未开始。
+fresh CONTROL LOOP随后发现doc479 §5.2与§12第2项会允许按实际到达`PropertyExercised`的execution第一次构造分母，把
+“10项适用义务、6项有效检验”错误报告成`6 / 6`。该反例不改写#544资格历史，也不重开post-R1总合同；当前只重开
+`POST_R1_COVERAGE_DENOMINATOR_BINDING`。新的
+[coverage denominator binding correction contract 0.1](docs/481-post-r1-coverage-denominator-binding-correction-contract.md)固定：
+applicability预先决定义务集合D，qualified evidence按每项sealed `FulfillmentRule`决定唯一已履行集合E，`E subset_of D`且
+`coverage = |distinct(E)| / |distinct(D)|`。未覆盖不得缩小分母，重复命中不得扩大分子；coverage fulfillment与
+`case_reconciliation`保持正交。
+
+doc481与[当前项目状态公开投影1.2 candidate](docs/project-state.md)现在仅为
+`POST_R1_COVERAGE_DENOMINATOR_BINDING_CORRECTION_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN /
+R1_PROJECT_STATE_PUBLIC_PROJECTION_1_2_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。Corpus、Fault Model、harness、adversarial execution、
+public Review、外部开源系统集成、R2–R6及全项目human+AI复核均未开始。
 
 PR #472已使[same-attempt DerivationEvidence continuity private implementation](docs/411-r1-same-attempt-derivation-evidence-continuity-private-implementation-freeze-publication.md)
 完成原始门、保护合并、exact-main双门、fresh installed-product读回与独立reconciliation，所以该有界private

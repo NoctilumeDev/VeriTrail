@@ -12405,3 +12405,66 @@ human+AI全项目检查。
 - doc479/doc480不创建case、corpus、Fault Model、harness、Provider或public Review，不执行攻击，不修改Core，不接入外部系统。
   自己的完整资格链闭合后只能冻结qualification contract、projection 1.1与目标/方法路线0.1 reference；随后必须返回fresh
   CONTROL LOOP，不能自动开始后继施工。
+
+## Post-R1 coverage denominator binding correction 0.1（2026-11-30）
+
+- PR #544已经把doc479/doc480从`base=acaddb2… / head=a00291a… / tree=248d53b…`精确合入
+  `main@cb76e10b0e96d460c8513fe04228bc455966cc59`。original Public CI `46351157246`、exact-main Public CI
+  `46357509156`与Browser Smoke `46357509165`均attempt 1 SUCCESS（15/15、15/15、1/1），没有rerun。
+- fresh README/project-state/doc292/doc478/doc479/doc480 Render与AGENTS/milestones raw observations各有唯一qualifying PASS。
+  independent reconciliation、183-artifact finite closeout与post-closeout integrity SHA-256分别为：
+
+  ```text
+  d1bf000e8e9cc535a76308e500e8bb806710ea2d3ab7feb7354706832d4abfc4
+  5e7c5197fe9961e8e74ddfbac433cdf6021b0d8456e57568bd2d7ddaf2228c96
+  8bbc5a585950904d0ae5ac23baaf6cc39ec7ffad0cf1e3d8bb8976aa51aa2d1e
+  ```
+
+- 因此doc479 0.1、projection 1.1与doc480 route reference已经完整冻结。doc479 diagnostic #1的HTTP 503/PARTIAL/UNKNOWN、
+  managed-worktree attachment cap、PowerShell quoting、错误doc292路径、empty pipe、Windows glob、旧facility模板、pre-formal
+  proof-target及更早全部FAIL/ERROR/CANCELLED/setup failure/UNKNOWN继续保留。
+- fresh CONTROL LOOP发现doc479 §5.2与§12第2项连用会按actual `PropertyExercised`第一次构造分母：10项适用义务只有6项
+  被exercise时，可以错误报告为`6 / 6`。该反例发生在initial denominator construction，不一定触发“先10后6”的可见
+  `DENOMINATOR_SHRINKAGE`。
+- 最小重开边界严格是`POST_R1_COVERAGE_DENOMINATOR_BINDING`。#544与doc479 0.1保持qualified history，doc480保持
+  `FROZEN_REFERENCE`；identity/world/four-result/Oracle/metamorphic/holdout/R1八world与其他authority边界不重开。
+- fresh CONTROL LOOP建立
+  [文档481](481-post-r1-coverage-denominator-binding-correction-contract.md)，并把[current project state](project-state.md)
+  版本化为1.2 candidate。它固定：
+
+  ```text
+  D = pre-execution qualified ApplicableCoverageObligations
+  Q_d = qualified evidence admissibly bound to obligation d
+  E = { d in D | FulfillmentRule_d(Q_d) = SATISFIED }
+  E subset_of D
+  coverage = |distinct(E)| / |distinct(D)|
+  ```
+
+- obligation是唯一计数单位；execution、attack、Evidence文件与callback不是。未触发、未物化、未到达、未消费、未exercise、
+  evidence unqualified、rule unsatisfied或harness error只能使义务留在`D \ E`，不得缩小D；重复命中不得膨胀E。复合义务必须满足
+  预先封存的role、cardinality、identity与relation要求。
+- Coverage fulfillment与case reconciliation正交。一项义务可以完整履行，同时`case_reconciliation = BREACH`；这表示反例充分
+  执行并发现缺陷，不表示未覆盖。100% coverage也不替代全部case符合期望。
+- 当前只能记录：
+
+  ```text
+  PR_544_QUALIFIED_HISTORY_RETAINED
+  POST_R1_COUNTEREXAMPLE_QUALIFICATION_CONTRACT_0_1_FROZEN_HISTORY_RETAINED
+  VERITRAIL_GOAL_AND_METHOD_ROUTE_0_1_FROZEN_REFERENCE
+  POST_R1_COVERAGE_DENOMINATOR_BINDING_REOPENED
+  POST_R1_COVERAGE_DENOMINATOR_BINDING_CORRECTION_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_1_2_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  POST_R1_COUNTEREXAMPLE_BASELINE_NOT_STARTED_NOT_FROZEN
+  POST_R1_CORPUS_NOT_STARTED
+  POST_R1_HARNESS_NOT_STARTED
+  POST_R1_ADVERSARIAL_EXECUTION_NOT_STARTED
+  R1_PUBLIC_REVIEW_PRODUCT_NOT_STARTED
+  EXTERNAL_OSS_INTEGRATION_NOT_STARTED
+  POST_R1_HUMAN_AI_GLOBAL_REVIEW_NOT_STARTED
+  R2_R6_NOT_STARTED
+  ```
+
+- doc481只允许README、AGENTS、doc481、project-state与milestones；doc479/doc480及runtime、tests、fixtures、workflow、Schema、
+  Provider、Collector、Core、Oracle、case、corpus与harness保持base bytes不变。完整资格链闭合后最多使denominator correction与
+  projection 1.2生效；随后必须返回CONTROL LOOP，不得在同一链中创建corpus、执行攻击、接入外部系统、启动public Review、
+  R2–R6或全项目human+AI复核。
