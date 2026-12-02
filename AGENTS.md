@@ -11679,3 +11679,40 @@ D/E、Fault Model、corpus或harness，执行攻击，接入外部工具或启�
   不证明Claim普遍正确，不授予Oracle authority，不创建D/E、FulfillmentRule、Fault Model、corpus或harness，不执行DUT攻击，
   不预设后继Case数量，也不启动外部组件接入、public Review、正式human+AI全项目复核或R2–R6。本candidate只允许README、
   AGENTS、doc484、Case Qualification JSON、project-state与milestones；完整资格链闭合后必须返回fresh CONTROL LOOP。
+
+### VeriTrail目标、产品分层与方法路线0.2 successor候选
+
+- PR #548已经把doc484与Case Qualification record从
+  `base=0cfe1107d62f3e538d8e2bd514d436a98bcf6c00 / head=6c14b552aaa6600ba641c0b4a89f8275861201bc`
+  精确合入`main@3dffc6c0d67ecfaf3346793f0d5c82331b9b22b9`，tree
+  `356127bc7a86c6a7846576969d1c51d4dad67611`。original/exact-main Public CI `46480490802` / `46491816458`与
+  Browser Smoke `46491816276`均attempt 1 SUCCESS（15/15、15/15、1/1），没有rerun；fresh readback、independent
+  reconciliation、99-artifact finite closeout与integrity已经闭合。因此首个X/K bounded Case Qualification与projection 1.5已冻结。
+- 新的[文档485](docs/485-veritrail-goal-and-method-route-0.2-successor.md)只更新长期产品方向：最高层用户价值是可靠、可行动地处理
+  真实工程问题；完整产品模型是Intent-to-Qualified-Outcome工程体系；VeriTrail是语义、身份、证据、资格、权限边界与裁决内核；
+  Agent、Analyzer、Provider与运行时是外部能力生态。四层不能互相冒充完成。
+- Task Semantic Seal、Action Authorization与Global Baseline / Stage Seal是三个独立控制节点；Qualification、Outcome、Task
+  Completion与System Utility是四本独立账。Human Seal不创造Reality，组件资格不产生组合资格，合格Outcome不自动等于任务完成，
+  任务完成也不自动产生正向系统效用。
+- 有语义意义的Transformation必须声明来源、保留不变量、获准变化、信息损失、authority owner、consumer purpose与用途相关资格；
+  原样传递的不可变Artifact可以保持Artifact identity，但handoff、consumption、attempt与authority不得隐式继承。
+- 当前只能记录：
+
+  ```text
+  VERITRAIL_GOAL_AND_METHOD_ROUTE_0_1_FROZEN_REFERENCE
+  VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_1_6_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  POST_R1_FIRST_CLAIM_SPECIFIC_CASE_QUALIFICATION_0_1_FROZEN
+  POST_R1_ORACLE_INDEPENDENCE_AUDIT_NOT_STARTED
+  CAPABILITY_ASSEMBLY_NOT_STARTED_NOT_AUTHORIZED
+  EXTERNAL_OSS_INTEGRATION_NOT_STARTED_NOT_AUTHORIZED
+  ACTION_LAYER_PRODUCT_EXPANSION_NOT_AUTHORIZED
+  ```
+
+- 首轮local marker-count helper因PowerShell把`foreach`后的直接管道解析为empty pipe而以`ParserError`结束；首轮relative-link
+  helper又因仓库根文件的`Split-Path -Parent`为空而没有形成合格link observation。第一轮正式local reconciliation随后因checker
+  错把Markdown中的单反斜线LaTeX公式匹配为双反斜线字面量，只在`qualified_linking`一项得到false并以FAIL终止；正文公式实际存在。
+  三者都是proof-facility failure，不改变candidate语义或任何资格；不得用后继成功回填为“未发生”。
+- 本candidate只允许README、AGENTS、doc485、project-state与milestones。它不创建Task IR / Transformation Schema、新Claim、D/E、
+  Oracle、Fault Model、corpus、harness或System Utility certificate，不修改runtime、tests、workflow、Core或M/R1历史，也不授权自主
+  长任务、外部工具接入、Action Layer或Capability Assembly。完整资格链闭合后必须返回fresh CONTROL LOOP；路线图不得变成scheduler。

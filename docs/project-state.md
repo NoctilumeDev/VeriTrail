@@ -7,26 +7,27 @@
 ## 投影身份
 
 ```text
-projection_contract: R1_PROJECT_STATE_PUBLIC_PROJECTION_1_5
-projection_status_rule: IF_DOC484_ALL_FINAL_GATES_CLOSED_THEN_FROZEN_CURRENT_ELSE_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
-construction_exact_base: 0cfe1107d62f3e538d8e2bd514d436a98bcf6c00
-construction_tree: 5e964adc1c58e06633e9339fc294a5f31e37b628
-last_qualified_projection: R1_PROJECT_STATE_PUBLIC_PROJECTION_1_4_FROZEN_CURRENT
+projection_contract: R1_PROJECT_STATE_PUBLIC_PROJECTION_1_6
+projection_status_rule: IF_DOC485_ALL_FINAL_GATES_CLOSED_THEN_FROZEN_CURRENT_ELSE_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+construction_exact_base: 3dffc6c0d67ecfaf3346793f0d5c82331b9b22b9
+construction_tree: 356127bc7a86c6a7846576969d1c51d4dad67611
+last_qualified_projection: R1_PROJECT_STATE_PUBLIC_PROJECTION_1_5_FROZEN_CURRENT
 post_r1_qualification_contract_0_1: FROZEN_QUALIFIED_HISTORY
 coverage_denominator_binding_correction_0_1: DOC481_FROZEN_QUALIFIED_HISTORY
 external_source_material_inventory_0_1: DOC482_FROZEN_QUALIFIED_HISTORY
 claim_inventory_0_1: DOC483_FROZEN_QUALIFIED_HISTORY
-first_claim_specific_case_qualification_candidate: DOC484_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
-goal_and_method_route: DOC480_FROZEN_REFERENCE_UNCHANGED
+first_claim_specific_case_qualification_0_1: DOC484_FROZEN_QUALIFIED_HISTORY
+goal_and_method_route_0_1: DOC480_FROZEN_QUALIFIED_HISTORY
+goal_and_method_route_0_2_successor_candidate: DOC485_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
 upstream_r1_state: R1_0_1_TERMINAL_CLOSED
 ```
 
-在[首个claim-specific Case Qualification 0.1 candidate](484-post-r1-first-claim-specific-case-qualification-candidate.md)全部最后门闭合
-以前，本页只能是`R1_PROJECT_STATE_PUBLIC_PROJECTION_1_5_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`；doc484与配套JSON仍是
-`POST_R1_FIRST_CLAIM_SPECIFIC_CASE_QUALIFICATION_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。
-`projection_status_rule`不是自我认证。
-
-全部最后门闭合以后，外部资格证据才使：
+PR #548已经把[首个claim-specific Case Qualification 0.1](484-post-r1-first-claim-specific-case-qualification-candidate.md)与
+[机器可读record](post-r1-case-qualification-0.1.json)精确合入
+`main@3dffc6c0d67ecfaf3346793f0d5c82331b9b22b9`，tree `356127bc7a86c6a7846576969d1c51d4dad67611`。
+original Public CI `46480490802`、exact-main Public CI `46491816458`与Browser Smoke `46491816276`均attempt 1 SUCCESS
+（15/15、15/15、1/1），没有rerun。fresh readback、independent reconciliation、99-artifact finite closeout与integrity已闭合。
+因此以下状态已经成立：
 
 ```text
 R1_PROJECT_STATE_PUBLIC_PROJECTION_1_5_FROZEN_CURRENT
@@ -34,33 +35,54 @@ POST_R1_FIRST_CLAIM_SPECIFIC_CASE_QUALIFICATION_0_1_FROZEN
 CASE_GIT_2520_ROOT_TERMINAL_INVENTORY_001_QUALIFIED_FOR_BOUNDED_CLAIM_TEST
 ```
 
-成为事实。它仍不证明universal Claim truth；Oracle、Corpus、Fault Model、具体CoverageDenominator、FulfillmentRule、harness与
-counterexample baseline仍未创建、未执行、未冻结。
+它仍不证明universal Claim truth；Oracle、Corpus、Fault Model、具体CoverageDenominator、FulfillmentRule、harness与counterexample
+baseline仍未创建、未执行、未冻结。
 
-## 当前最小post-R1 seam
+新的[目标、产品分层与方法路线0.2 successor](485-veritrail-goal-and-method-route-0.2-successor.md)只在长期方向层把用户价值、完整产品、
+VeriTrail内核与外部能力生态分开；固定三个独立控制节点、四本账、Transformation纪律、Qualified Linking与preventive-rule
+promotion。它不改写doc480历史，不增加post-R1 Claim，不创建Task IR或Transformation Schema，不授予Action Layer、自主长任务、
+外部组件接入或Capability Assembly权限。
 
-PR #547已经把doc483与Claim Inventory从`base=7e6cb22… / head=f2887c9…`精确合入当前
-`main@0cfe1107d62f3e538d8e2bd514d436a98bcf6c00`，tree `5e964adc1c58e06633e9339fc294a5f31e37b628`。
-original Public CI `46449553554`、exact-main Public CI `46461584759`与Browser Smoke `46461584958`均attempt 1 SUCCESS
-（15/15、15/15、1/1），没有rerun。fresh readback、independent reconciliation、81-artifact finite closeout与integrity全部闭合；
-后三项SHA-256分别为：
+doc485全部最后门闭合以前，本页只能是
+`R1_PROJECT_STATE_PUBLIC_PROJECTION_1_6_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`，doc485只能是
+`VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`；doc480继续保持
+`VERITRAIL_GOAL_AND_METHOD_ROUTE_0_1_FROZEN_REFERENCE`。`projection_status_rule`不是自我认证。
+
+## 当前方向校准与post-R1 seam
+
+长期产品方向使用三层主体与一个外部生态：
 
 ```text
-9f1b2c928a7646e812c6ef63e3f8038e411cd4d87860a75ff986dab65bdb4ed2
-114aed659811723e3fc269fccb3945cfc4ecfa0548011eca6e27250b5e043dff
-c8bb579070cb9a7b4c9d67d675009325d3f105717411220e85f32a3f3ffe50f8
+用户价值
+  -> 可靠、可行动地处理真实工程问题
+
+完整产品模型
+  -> Intent-to-Qualified-Outcome Compiler
+
+VeriTrail内核
+  -> semantic / identity / evidence / qualification / authority / verdict
+
+外部能力生态
+  -> Agent / Analyzer / Provider / tests / browser / runtime / CI
 ```
 
-因此Claim Inventory 0.1与projection 1.4已冻结。fresh CONTROL LOOP核对九项当前候选Claim和exact外部材料后，没有把9项Claim
-机械展开成9个Case；当前只选择Git v2.52.0 root tree与`INTEGRITY-SNAPSHOT-INVENTORY-001`这一组`(X,K)`，进入
-[文档484](484-post-r1-first-claim-specific-case-qualification-candidate.md)与
-[机器可读record](post-r1-case-qualification-0.1.json)。本Case只争取exact source world中的有限检验资格，不建立universal Claim truth。
+完整产品必须分别输出`Qualification / Outcome / Task Completion / System Utility`，并区分Task Semantic Seal、Action
+Authorization与Global Baseline / Stage Seal。Qualification不能冒充Specification correctness，组件资格不能冒充组合资格，组合资格也
+不能冒充正向系统效用。
+
+该方向校准不改变post-R1最小候选：首个Case闭合后的下一项有理由考察的seam仍是同一
+`CASE-GIT-2520-ROOT-TERMINAL-INVENTORY-001 × INTEGRITY-SNAPSHOT-INVENTORY-001`的claim-specific Oracle independence
+audit。但必须先独立闭合doc485资格链并返回fresh CONTROL LOOP；不得从路线文档直接启动Oracle施工。
 
 当前继续保持：
 
 ```text
 POST_R1_CLAIM_INVENTORY_0_1_FROZEN
-POST_R1_FIRST_CLAIM_SPECIFIC_CASE_QUALIFICATION_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+POST_R1_FIRST_CLAIM_SPECIFIC_CASE_QUALIFICATION_0_1_FROZEN
+CASE_GIT_2520_ROOT_TERMINAL_INVENTORY_001_QUALIFIED_FOR_BOUNDED_CLAIM_TEST
+VERITRAIL_GOAL_AND_METHOD_ROUTE_0_1_FROZEN_REFERENCE
+VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+R1_PROJECT_STATE_PUBLIC_PROJECTION_1_6_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
 POST_R1_UNIVERSAL_CLAIM_TRUTH_QUALIFICATION_NOT_ESTABLISHED
 POST_R1_ADDITIONAL_CASE_QUALIFICATIONS_NOT_PRECOMMITTED
 POST_R1_ORACLE_INDEPENDENCE_AUDIT_NOT_STARTED
@@ -74,7 +96,9 @@ POST_R1_CORPUS_NOT_STARTED
 POST_R1_HARNESS_NOT_STARTED
 POST_R1_ADVERSARIAL_EXECUTION_NOT_STARTED
 R1_PUBLIC_REVIEW_PRODUCT_NOT_STARTED
-EXTERNAL_OSS_INTEGRATION_NOT_STARTED
+EXTERNAL_OSS_INTEGRATION_NOT_STARTED_NOT_AUTHORIZED
+CAPABILITY_ASSEMBLY_NOT_STARTED_NOT_AUTHORIZED
+ACTION_LAYER_PRODUCT_EXPANSION_NOT_AUTHORIZED
 INDUSTRIAL_CAPABILITY_RECONNAISSANCE_READ_ONLY_COMPLETED_SEPARATE_AUTHORITY_LINE
 INDUSTRIAL_COUNTEREXAMPLE_LEADS_UNQUALIFIED_NOT_ADMITTED_NO_R1_BREACH_ESTABLISHED
 POST_R1_HUMAN_AI_GLOBAL_REVIEW_NOT_STARTED

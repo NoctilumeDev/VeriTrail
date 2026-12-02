@@ -12596,3 +12596,49 @@ human+AI全项目检查。
   effect为`NONE`。本candidate只允许README、AGENTS、doc484、Case Qualification JSON、project-state与milestones；完整资格链闭合
   后最多使首个Case对指定Claim的有限检验资格与projection 1.5生效。随后必须返回fresh CONTROL LOOP，不得预设后继Case数量或
   自动进入Oracle、D/E、Fault Model、corpus、harness、攻击、组件接入、public Review、正式全项目复核或R2–R6。
+
+## VeriTrail目标、产品分层与方法路线0.2 successor候选（2026-12-03）
+
+- PR #548已经把doc484与Case Qualification record从
+  `base=0cfe1107d62f3e538d8e2bd514d436a98bcf6c00 / head=6c14b552aaa6600ba641c0b4a89f8275861201bc`
+  精确合入`main@3dffc6c0d67ecfaf3346793f0d5c82331b9b22b9`，tree
+  `356127bc7a86c6a7846576969d1c51d4dad67611`。original/exact-main Public CI `46480490802` / `46491816458`与
+  Browser Smoke `46491816276`均attempt 1 SUCCESS（15/15、15/15、1/1），没有rerun；fresh readback、independent
+  reconciliation、99-artifact finite closeout与integrity已经闭合。因此
+  `POST_R1_FIRST_CLAIM_SPECIFIC_CASE_QUALIFICATION_0_1_FROZEN /
+  CASE_GIT_2520_ROOT_TERMINAL_INVENTORY_001_QUALIFIED_FOR_BOUNDED_CLAIM_TEST /
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_1_5_FROZEN_CURRENT`已经成立。
+- fresh产品方向CONTROL LOOP确认doc480的`Invariant -> Composition -> Adversarial Qualification -> Capability Assembly`顺序继续成立，
+  但长期地图需要把用户价值、完整产品、VeriTrail内核与外部执行生态分开。新的
+  [文档485](485-veritrail-goal-and-method-route-0.2-successor.md)把完整产品解释为Intent-to-Qualified-Outcome工程体系，VeriTrail只拥有
+  语义、身份、证据、资格、权限边界与裁决内核职责；它不替人决定业务意图，也不吞并Business Layer、Agent Runtime、Action Layer
+  或外部能力。
+- doc485固定三个独立控制节点：Task Semantic Seal、Action Authorization、Global Baseline / Stage Seal；固定四本独立账：
+  Qualification、Outcome、Task Completion、System Utility。Human Seal不创造Reality；合格Outcome不等于任务完成；任务完成不等于
+  方案值得采用；Utility评价标准须在执行前声明。
+- doc485还固定有语义意义的Transformation纪律、Qualified Linking与preventive-rule promotion。不可变Artifact原样传递可以保持
+  Artifact identity；派生、交接、消费、attempt、用途与authority仍须按各自边界重新绑定。前置约束是资格化经验的可失效缓存，
+  必须能够version、supersede、requalify或retire，不能成为truth来源。
+- 当前只能记录：
+
+  ```text
+  VERITRAIL_GOAL_AND_METHOD_ROUTE_0_1_FROZEN_REFERENCE
+  VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_1_6_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  POST_R1_ORACLE_INDEPENDENCE_AUDIT_NOT_STARTED
+  POST_R1_COUNTEREXAMPLE_BASELINE_NOT_STARTED_NOT_FROZEN
+  POST_R1_HUMAN_AI_GLOBAL_REVIEW_NOT_STARTED
+  CAPABILITY_ASSEMBLY_NOT_STARTED_NOT_AUTHORIZED
+  EXTERNAL_OSS_INTEGRATION_NOT_STARTED_NOT_AUTHORIZED
+  ACTION_LAYER_PRODUCT_EXPANSION_NOT_AUTHORIZED
+  ```
+
+- 首轮local marker-count helper因PowerShell把`foreach`后的直接管道解析为empty pipe而以`ParserError`结束；首轮relative-link
+  helper又因仓库根文件的`Split-Path -Parent`为空而没有形成合格link observation。第一轮正式local reconciliation随后因checker
+  错把Markdown中的单反斜线LaTeX公式匹配为双反斜线字面量，只在`qualified_linking`一项得到false并以FAIL终止；正文公式实际存在。
+  三者都是proof-facility failure，不改变candidate语义或任何资格；后继修正检查不得把它们回填为“未发生”。
+- 本candidate只允许README、AGENTS、doc485、project-state与milestones。它不创建Task IR / Transformation Schema、新Claim、D/E、
+  Oracle、Fault Model、corpus、harness或System Utility certificate，不修改runtime、tests、workflow、Core或M/R1历史，也不授权自主
+  长任务、外部组件接入、Action Layer或Capability Assembly。完整local、original PR、protected exact-head merge、新exact-main gates、
+  fresh readback、independent reconciliation与finite closeout全部闭合后，才允许doc485成为当前冻结route reference并使projection 1.6
+  生效；随后必须返回fresh CONTROL LOOP，不得在同一资格链中自动进入Oracle或后继施工。

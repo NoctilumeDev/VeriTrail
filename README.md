@@ -15,6 +15,12 @@ AI说任务完成了。**但是，凭什么相信？**
 
 源码审查辅助、运行与测试证据采集、验证调度仍处于不同研究或开发阶段，具体进度见[扩展构想与研究状态](#系统家族与未来边界)。
 
+长期产品方向继续以“可靠、可行动地处理真实工程问题”为最高层用户价值。新的
+[目标、产品分层与方法路线0.2 successor candidate](docs/485-veritrail-goal-and-method-route-0.2-successor.md)把完整产品解释为
+Intent-to-Qualified-Outcome工程体系，并把VeriTrail限定为其中的语义、身份、证据、资格、权限边界与裁决内核；Qualification、
+Outcome、Task Completion与System Utility必须分别核账。该candidate只是versioned navigation successor，不创建Task IR Schema、
+新Claim、Action Layer或施工授权，也不启动Capability Assembly。
+
 当前R1边界：PR #544已经把
 [Post-R1 counterexample qualification contract 0.1](docs/479-post-r1-counterexample-qualification-contract.md)与
 [VeriTrail目标、方法路线与能力装配边界0.1](docs/480-veritrail-goal-and-method-route.md)精确合入
@@ -54,14 +60,18 @@ original/exact-main Public CI与Browser Smoke均attempt 1 SUCCESS（15/15、15/1
 readback、independent reconciliation、81-artifact finite closeout与integrity均已闭合。因此Claim Inventory 0.1与projection 1.4已冻结：
 10项claim中9项是当前资格候选，1项`BENEFIT`只登记并排除；entry count不是D/E。
 
-fresh CONTROL LOOP现进入
-[首个claim-specific Case Qualification 0.1 candidate](docs/484-post-r1-first-claim-specific-case-qualification-candidate.md)与
-[机器可读Case Qualification record](docs/post-r1-case-qualification-0.1.json)。首个配对只绑定Git v2.52.0 exact root tree
-`94f1ac8de654644ceff7b83c48619d420e6d37b6`与`INTEGRITY-SNAPSHOT-INVENTORY-001`，当前只能记录
-`POST_R1_FIRST_CLAIM_SPECIFIC_CASE_QUALIFICATION_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN /
-R1_PROJECT_STATE_PUBLIC_PROJECTION_1_5_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。9项Claim不意味着9个Case；本轮不预设后继Case数量，
-也不证明Claim普遍正确。本候选不授予Oracle authority，不创建D/E、FulfillmentRule、Fault Model、corpus或harness，不执行DUT攻击
-或组件接入；public Review、正式human+AI全项目复核与R2–R6仍未开始。
+PR #548已经把[首个claim-specific Case Qualification 0.1](docs/484-post-r1-first-claim-specific-case-qualification-candidate.md)与
+[机器可读Case Qualification record](docs/post-r1-case-qualification-0.1.json)精确合入
+`main@3dffc6c0d67ecfaf3346793f0d5c82331b9b22b9`，tree `356127bc7a86c6a7846576969d1c51d4dad67611`。
+original/exact-main Public CI `46480490802` / `46491816458`与Browser Smoke `46491816276`均attempt 1 SUCCESS
+（15/15、15/15、1/1），没有rerun；fresh readback、independent reconciliation、99-artifact finite closeout与integrity已闭合。
+因此首个`(X,K)`对指定Claim的有限检验资格与projection 1.5已经冻结；它仍不证明Claim普遍正确，也不授予Oracle authority或创建D/E。
+
+fresh产品方向CONTROL LOOP现在只建立doc485与projection 1.6 candidate。当前只能记录
+`VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN /
+R1_PROJECT_STATE_PUBLIC_PROJECTION_1_6_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。doc480继续保持冻结reference历史；当前post-R1下一候选仍是
+同一`(X,K)`的claim-specific Oracle independence audit，但doc485不授权在本资格链中进入Oracle、D/E、Fault Model、corpus、
+harness、攻击、自主长任务、组件接入、public Review、正式human+AI全项目复核或R2–R6。
 
 PR #472已使[same-attempt DerivationEvidence continuity private implementation](docs/411-r1-same-attempt-derivation-evidence-continuity-private-implementation-freeze-publication.md)
 完成原始门、保护合并、exact-main双门、fresh installed-product读回与独立reconciliation，所以该有界private
