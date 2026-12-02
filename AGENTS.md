@@ -11713,6 +11713,11 @@ D/E、Fault Model、corpus或harness，执行攻击，接入外部工具或启�
   helper又因仓库根文件的`Split-Path -Parent`为空而没有形成合格link observation。第一轮正式local reconciliation随后因checker
   错把Markdown中的单反斜线LaTeX公式匹配为双反斜线字面量，只在`qualified_linking`一项得到false并以FAIL终止；正文公式实际存在。
   三者都是proof-facility failure，不改变candidate语义或任何资格；不得用后继成功回填为“未发生”。
+- PR #549首个head `ee1b45b40a892bd34768352df7caf6bcb5c8a875`、tree
+  `531f70dadae07bb80a47a07a72722e55775f5010`建立后，`pull_request opened`没有创建任何workflow run；仓库Actions与Public CI
+  workflow均为enabled/active。随后按workflow显式支持的`pull_request edited`事件在PR正文保留dispatch observation，仍没有创建run。
+  两次外部调度观察固定为`NO_WORKFLOW_RUN_CREATED / LOWER_CAUSE_UNKNOWN / ORIGINAL_GATES_NOT_EXECUTED /
+  NOT_QUALIFIED`；不得用后继`synchronize`成功改写为从未发生，也不得用`workflow_dispatch`冒充original PR gate。
 - 本candidate只允许README、AGENTS、doc485、project-state与milestones。它不创建Task IR / Transformation Schema、新Claim、D/E、
   Oracle、Fault Model、corpus、harness或System Utility certificate，不修改runtime、tests、workflow、Core或M/R1历史，也不授权自主
   长任务、外部工具接入、Action Layer或Capability Assembly。完整资格链闭合后必须返回fresh CONTROL LOOP；路线图不得变成scheduler。
