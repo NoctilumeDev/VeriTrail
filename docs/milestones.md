@@ -12596,3 +12596,28 @@ human+AI全项目检查。
   effect为`NONE`。本candidate只允许README、AGENTS、doc484、Case Qualification JSON、project-state与milestones；完整资格链闭合
   后最多使首个Case对指定Claim的有限检验资格与projection 1.5生效。随后必须返回fresh CONTROL LOOP，不得预设后继Case数量或
   自动进入Oracle、D/E、Fault Model、corpus、harness、攻击、组件接入、public Review、正式全项目复核或R2–R6。
+
+## Workbench dependency audit 2026-12 recovery候选（2026-12-03）
+
+- goal-route 0.2 successor PR #549的current-head original Public CI `46931123375` / attempt 1为13 SUCCESS、1 FAILURE、
+  1 SKIPPED。唯一根失败是Workbench required audit；测试、lint与build均通过，固定`npm@11.19.1 audit`随后报告13个
+  vulnerabilities并以exit 1停止。旧head edited run `46929377397`被后继synchronize按concurrency取消；两个run均保留原identity。
+- #549是5-file docs-only candidate，base/head共享未修改的lock SHA-256
+  `ff6b4bb86dbe3c369d29f6230633b7db57c73a650ddc3fe923e6d5c821aa9904`。同一lock与审计命令在2026-11-30的
+  exact-main run `46491816458`仍为0 vulnerabilities；2026-12-01新发布的cross-spawn、glob与minimatch advisories建立
+  shared dependency audit地基失败，不建立goal-route内容回归、worktree原因或代理原因。
+- [文档486](486-workbench-dependency-audit-dec2026-recovery.md)建立独立最小候选：`cross-spawn 7.1.2`、`glob 14.0.7`、
+  `minimatch 11.0.10`。lock只改变root声明与5个必要package nodes；本地fresh install、179/179测试、lint、type-check/build、
+  official-registry audit 0与exact dependency tree均通过。
+- 当前只能记录：
+
+  ```text
+  PR_549_CURRENT_HEAD_ORIGINAL_PUBLIC_CI_FAILED_RETAINED
+  VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  WORKBENCH_DEPENDENCY_AUDIT_DEC2026_RECOVERY_CANDIDATE_NOT_QUALIFIED
+  POST_R1_ORACLE_INDEPENDENCE_AUDIT_NOT_STARTED
+  CAPABILITY_ASSEMBLY_NOT_STARTED_NOT_AUTHORIZED
+  ```
+
+- 本candidate只允许AGENTS、doc486、milestones与两个web dependency文件。完整资格链闭合后也不得回填#549或自动恢复
+  goal-route施工；必须返回fresh CONTROL LOOP，从新的exact main重建/更新#549并取得独立资格。
