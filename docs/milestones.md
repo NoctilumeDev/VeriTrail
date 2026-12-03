@@ -12899,3 +12899,43 @@ human+AI全项目检查。
   fresh readback、independent reconciliation、finite closeout与integrity全部成立后，0.3才可成为当前冻结北极星reference并使projection
   2.0生效；doc485随后保留为qualified history。之后必须返回fresh CONTROL LOOP，不得在同一资格链恢复doc490、创建D/E、启动攻击、
   global review、Capability Assembly、外部组件接入、Action Layer或R2–R6。
+
+## VeriTrail产品北极星0.3 exact-main资格失败边界审计候选（2026-12-04）
+
+- PR #555 final head `7ec13f8883208aebb65942c89d668dab8db47a40`的original Public CI `47198157373` attempt 1为
+  15/15 SUCCESS，随后精确合入`main@6356f4abfa41ebe5abd548815ffc14b7b962cd1a`，tree
+  `b4f4577119a76f01cdf20626c2b8515a87e0bb1e`。exact-main Browser Smoke `47208561185` attempt 1为1/1 SUCCESS。
+- exact-main Public CI `47208561088` attempt 1以7 SUCCESS / 1 FAILURE / 4 SKIPPED终结。失败job
+  `Python 3.13 on Windows / 144644684886`在`python -O -m unittest -v`的M10同权威重复正向test中观察到mobile loopback document
+  `net::ERR_NO_BUFFER_SPACE`。产品正确保存`network:mobile / HostSocketNoBufferSpace`，Browser capture incomplete而cleanup complete，
+  lifecycle以`COLLECTOR_ERROR / ERROR / FAIL`停止。structured run SHA-256为
+  `f66979a54ba8570d1eeb04bc12cf684569cffd7e9eb26698811e80c2c6297fa1`；failed log LF-normalized UTF-8 SHA-256为
+  `21497cb3496f9ec5d9f6b83511498d0cca4f0b40ba7d75859f2ae0a5595d4d19`。
+- 该事实证明doc491没有通过自己的exact-main required gate；不证明doc491产品语义错误，也不证明唯一底层host resource根因。冻结的
+  host-socket分类、fail-closed与failure-observation facility均按合同工作。fresh installed-product readback、independent reconciliation、
+  finite closeout与integrity均未启动。
+- 新的[doc492](492-veritrail-goal-route-0.3-exact-main-qualification-failure-boundary-audit.md)只建立docs-only failure-boundary
+  candidate。当前状态是：
+
+  ```text
+  VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_FROZEN_REFERENCE
+  VERITRAIL_GOAL_AND_METHOD_ROUTE_0_3_PR555_MERGED_EXACT_MAIN_PUBLIC_CI_FAILED_NOT_QUALIFIED_NOT_FROZEN
+  VERITRAIL_GOAL_ROUTE_0_3_EXACT_MAIN_QUALIFICATION_FAILURE_BOUNDARY_AUDIT_CANDIDATE_NOT_QUALIFIED
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_2_0_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  ```
+
+- 首轮local exact-scope gate只使用`git diff --name-only origin/main`，未枚举尚未加入index的新doc492，因而把真实五文件面误报为
+  四文件并FAIL。该proof-facility setup failure无文件副作用、资格影响为NONE；后继改用tracked diff与untracked files去重并集，
+  不删除首败。
+- 精简复核已经正确显示五文件集合，但PowerShell helper以嵌套数组调用`Compare-Object`，把相同集合误判为`Exact scope mismatch`；
+  该second proof-facility setup failure同样无文件副作用、资格影响为NONE。修正版先扁平化字符串集合，后继PASS不覆盖该假阴性。
+- 修正scope枚举后的第二轮marker reconciliation发现README遗漏doc492精确candidate marker，五个投影面只有四个包含该身份；
+  reader-visible缺口已补齐，原FAIL继续保留。
+- pre-PR逐段diff review发现候选曾把既有冻结身份`VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_FROZEN_REFERENCE`静默改写成新增的
+  `..._CURRENT` marker；三处候选投影已恢复既有精确身份。当前reference责任由正文和公开投影表达，不通过新造marker表达。
+- 首次post-commit只读核对在PowerShell中没有给`HEAD^{tree}`加引号，shell拆解后产生ambiguous revision错误；commit/worktree无
+  副作用。后继以quoted tree-ish重新观察，不能回填该setup failure。
+
+- 不得rerun失败attempt、retry until PASS、修改timeout/retry/required oracle、用PR/Browser/Python 3.10成功覆盖、把downstream skip写成
+  PASS，或用后继绿灯回填#555。doc492自己的完整资格链闭合后最多形成qualified failure history；随后必须返回fresh CONTROL LOOP，
+  不得自动创建recovery、恢复doc490、启动post-R1攻击、global review、Capability Assembly、外部组件接入、Action Layer或R2–R6。
