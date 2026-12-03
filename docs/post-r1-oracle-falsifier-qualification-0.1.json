@@ -1,0 +1,156 @@
+{
+  "schema": "veritrail/post-r1-oracle-falsifier-qualification/0.1",
+  "record_id": "POST_R1_ORACLE_FALSIFIER_QUALIFICATION_GIT2520_LS_TREE_0_1",
+  "record_state": "CANDIDATE_NOT_QUALIFIED_NOT_FROZEN",
+  "construction": {
+    "exact_base": "59d9fe40d863eaead38ab25fcc4f4a918a51b96d",
+    "exact_tree": "954a5069c9a4406ca9d3306f57464ddd08673485",
+    "case_id": "CASE-GIT-2520-ROOT-TERMINAL-INVENTORY-001",
+    "claim_id": "INTEGRITY-SNAPSHOT-INVENTORY-001",
+    "oracle_path_id": "ORACLE-PATH-GIT2520-LS-TREE-001",
+    "case_qualification_doc_blob": "cf55cb1b066ddf33a02c839f09b0afa248053c23",
+    "case_qualification_record_blob": "aa60949df34899837848d33ae109947b33e0ac94",
+    "independence_audit_doc_blob": "c6b4d82a1da118c04794aaf9f0150a0dba2fcede",
+    "independence_audit_record_blob": "60a30ca7c570066da15738ee12506d1e544e57a2"
+  },
+  "qualification_inputs": {
+    "plan_path": "docs/post-r1-oracle-falsifier-qualification-plan-0.1.json",
+    "plan_sha256": "d334a41952bb5929a73dbcbc21fb43507e4c7b592d01397c5a47094ad283f9dc",
+    "facility_path": "scripts/post_r1_oracle_falsifier_qualification.py",
+    "facility_sha256": "2ff3b0e9aee1d5bb5f939de78cf22599d4d6bc211fe41076aed9f18c214264e5",
+    "test_path": "tests/test_post_r1_oracle_falsifier_qualification.py",
+    "test_sha256": "bb0e2ccda8287dab7028dbb7bc89ac09ba1a0485de157b9783d077d3ebe1b993",
+    "reference_repository": "https://github.com/git/git.git",
+    "tag_object_sha1": "8273149fa7c8cbc30474b3d0028b62e2a474e152",
+    "peeled_commit_sha1": "9a2fb147f2c61d0cab52c883e7e26f5b7948e3ed",
+    "root_tree_sha1": "94f1ac8de654644ceff7b83c48619d420e6d37b6",
+    "git_version": "git version 2.56.1.windows.1",
+    "git_executable_sha256": "177bc8a9af84fa3a400c694c975fda731d048279c074e1a93947ce8b067ebb48",
+    "source_to_binary_attestation": "NOT_ESTABLISHED"
+  },
+  "baseline_reference": {
+    "terminal_entry_count": 4682,
+    "entry_kind_counts": {
+      "EXECUTABLE_BLOB": 1258,
+      "GITLINK": 1,
+      "REGULAR_BLOB": 3422,
+      "SYMLINK_BLOB": 1
+    },
+    "raw_ls_tree_sha256": "545f7ec8186243915d027c2bcfe7b3991ccfc076df90d982bce2b419fad94a61",
+    "canonical_records_sha256": "427931a8ab7b5bc4b853c79c2afc4b38a28c934fba17ad3397b7bd818d121a71",
+    "baseline_disposition": "REFERENCE_BASELINE_CONSISTENT"
+  },
+  "real_execution_matrix": [
+    {
+      "coordinate": "CPYTHON_3_10_NORMAL",
+      "observed_at": "2026-12-03T23:07:02.036974+08:00",
+      "execution_identity": "a286b6559de4bbe9b2c1a528bbbd1d67336ae5d91fea5d428070052f68112751",
+      "evidence_file_sha256": "ea41dda76ba0b6931edbbb05835468d453f096abc7dae5e4d418f9f32bff2639",
+      "suite_result": "QUALIFIED",
+      "required": 18,
+      "qualified": 18,
+      "unqualified": 0
+    },
+    {
+      "coordinate": "CPYTHON_3_10_OPTIMIZED",
+      "observed_at": "2026-12-03T23:07:03.149777+08:00",
+      "execution_identity": "c7c6236f014bedce427261802ba4da612cf26b94f8e52610f7f80223bcb513a7",
+      "evidence_file_sha256": "18db5628194417ade4ec6453a8bb15efdf452068fdf0eaccc70a7bba19798752",
+      "suite_result": "QUALIFIED",
+      "required": 18,
+      "qualified": 18,
+      "unqualified": 0
+    },
+    {
+      "coordinate": "CPYTHON_3_13_NORMAL",
+      "observed_at": "2026-12-03T23:07:04.424826+08:00",
+      "execution_identity": "d96e3b7c009c0d6736c20aa9fa88992692fa3c69113f7ce11ffe3032face70e8",
+      "evidence_file_sha256": "5741cbf20a60a0a91a74bcca5a217ea47f1078fdaf50ca1cb5cf58186bfc3b43",
+      "suite_result": "QUALIFIED",
+      "required": 18,
+      "qualified": 18,
+      "unqualified": 0
+    },
+    {
+      "coordinate": "CPYTHON_3_13_OPTIMIZED",
+      "observed_at": "2026-12-03T23:07:05.731516+08:00",
+      "execution_identity": "3df165847174844e4227f4db2a0a57a7d89b99450971d1ba72ed322007fcb4fd",
+      "evidence_file_sha256": "34868697e6f1bfd7b1eb0078064f132775cb5d24fa8e4bb0bda4a60ff1100e24",
+      "suite_result": "QUALIFIED",
+      "required": 18,
+      "qualified": 18,
+      "unqualified": 0
+    }
+  ],
+  "cross_runtime_receipt_projection_sha256": "1e76a753fd82c4b93e89ec4acffbe72e5ece4681f43bd48a422ccbd4c3902b2b",
+  "suite_receipts": [
+    {"id": "FALSIFIER-OBLIGATION-OMISSION", "reason": "EXPECTED_UNIVERSE_MISMATCH", "mutant_loaded": true, "target_present": true, "property_exercised": true, "causal_rejection": true, "qualified_kill": true},
+    {"id": "FALSIFIER-OBLIGATION-DUPLICATION", "reason": "DUPLICATE_PATH", "mutant_loaded": true, "target_present": true, "property_exercised": true, "causal_rejection": true, "qualified_kill": true},
+    {"id": "FALSIFIER-CROSS-SUBJECT-CONTAMINATION", "reason": "SUBJECT_IDENTITY_MISMATCH", "mutant_loaded": true, "target_present": true, "property_exercised": true, "causal_rejection": true, "qualified_kill": true},
+    {"id": "FALSIFIER-DUT-PROJECTOR-REUSE", "reason": "DUT_PROJECTOR_REUSE", "mutant_loaded": true, "target_present": true, "property_exercised": true, "causal_rejection": true, "qualified_kill": true},
+    {"id": "FALSIFIER-SHARED-NORMALIZATION-DEFECT", "reason": "SHARED_NORMALIZATION_DEFECT", "mutant_loaded": true, "target_present": true, "property_exercised": true, "causal_rejection": true, "qualified_kill": true},
+    {"id": "FALSIFIER-REQUIRED-EVIDENCE-REMOVAL", "reason": "REQUIRED_EVIDENCE_MISSING", "mutant_loaded": true, "target_present": true, "property_exercised": true, "causal_rejection": true, "qualified_kill": true},
+    {"id": "FALSIFIER-UNKNOWN-TO-COMPLETE", "reason": "INCONSISTENT_COMPLETION_CLAIM", "mutant_loaded": true, "target_present": true, "property_exercised": true, "causal_rejection": true, "qualified_kill": true},
+    {"id": "FALSIFIER-DENOMINATOR-SHRINKAGE", "reason": "DENOMINATOR_SHRINKAGE", "mutant_loaded": true, "target_present": true, "property_exercised": true, "causal_rejection": true, "qualified_kill": true},
+    {"id": "MUTATION-UNIQUE-SYMLINK-OMISSION", "reason": "EXPECTED_UNIVERSE_MISMATCH", "mutant_loaded": true, "target_present": true, "property_exercised": true, "causal_rejection": true, "qualified_kill": true},
+    {"id": "MUTATION-UNIQUE-GITLINK-OMISSION", "reason": "EXPECTED_UNIVERSE_MISMATCH", "mutant_loaded": true, "target_present": true, "property_exercised": true, "causal_rejection": true, "qualified_kill": true},
+    {"id": "MUTATION-REGULAR-BLOB-OMISSION", "reason": "EXPECTED_UNIVERSE_MISMATCH", "mutant_loaded": true, "target_present": true, "property_exercised": true, "causal_rejection": true, "qualified_kill": true},
+    {"id": "MUTATION-EXECUTABLE-BLOB-OMISSION", "reason": "EXPECTED_UNIVERSE_MISMATCH", "mutant_loaded": true, "target_present": true, "property_exercised": true, "causal_rejection": true, "qualified_kill": true},
+    {"id": "MUTATION-DIRECTORY-INSERTED-AS-TERMINAL", "reason": "DIRECTORY_ENTRY_IN_TERMINAL_UNIVERSE", "mutant_loaded": true, "target_present": true, "property_exercised": true, "causal_rejection": true, "qualified_kill": true},
+    {"id": "MUTATION-PATH-DRIFT", "reason": "EXPECTED_UNIVERSE_MISMATCH", "mutant_loaded": true, "target_present": true, "property_exercised": true, "causal_rejection": true, "qualified_kill": true},
+    {"id": "MUTATION-MODE-DRIFT", "reason": "EXPECTED_UNIVERSE_MISMATCH", "mutant_loaded": true, "target_present": true, "property_exercised": true, "causal_rejection": true, "qualified_kill": true},
+    {"id": "MUTATION-TYPE-DRIFT", "reason": "EXPECTED_UNIVERSE_MISMATCH", "mutant_loaded": true, "target_present": true, "property_exercised": true, "causal_rejection": true, "qualified_kill": true},
+    {"id": "MUTATION-OID-DRIFT", "reason": "EXPECTED_UNIVERSE_MISMATCH", "mutant_loaded": true, "target_present": true, "property_exercised": true, "causal_rejection": true, "qualified_kill": true},
+    {"id": "MUTATION-DUPLICATE-TERMINAL-RECORD", "reason": "DUPLICATE_PATH", "mutant_loaded": true, "target_present": true, "property_exercised": true, "causal_rejection": true, "qualified_kill": true}
+  ],
+  "qualification_result": {
+    "status": "ORACLE_PATH_QUALIFIED_FOR_BOUNDED_EXPECTED_UNIVERSE_CONSTRUCTION",
+    "required_suite_items": 18,
+    "qualified_suite_items": 18,
+    "unqualified_suite_items": 0,
+    "expected_universe_sealed": false,
+    "oracle_execution_admitted_as_expected": false
+  },
+  "retained_pre_fix_observations": [
+    {
+      "id": "PRE_FIX_MATRIX_CONTROLLER_OBSERVATION_BUDGET_EXCEEDED",
+      "classification": "QUALIFICATION_FACILITY_PERFORMANCE_FAILURE_RETAINED",
+      "result": "The first encode_records implementation sorted all 4682 records inside every iteration. The controller exceeded its 30-second observation budget before the matrix completed."
+    },
+    {
+      "id": "PRE_FIX_PY310_NORMAL_OUTPUT",
+      "classification": "SUPERSEDED_FACILITY_EXECUTION_RETAINED_NOT_COUNTED",
+      "file_sha256": "38a07d4ed7eb90c32b8c923378bda304ba9e9c3cad60d4b3b40c518d03d4c910",
+      "execution_identity": "68d0be442d836ff4bf802962ba0f0e78e35f11698a9369882eaa848156b86a90",
+      "facility_identity": "NOT_RECORDED_BY_PRE_FIX_IMPLEMENTATION"
+    },
+    {
+      "id": "PRE_FIX_PY310_OPTIMIZED_TERMINATED_BEFORE_OUTPUT",
+      "classification": "QUALIFICATION_FACILITY_EXECUTION_INTERRUPTED_RETAINED",
+      "result": "The owned execution was terminated after the performance defect was identified; no result artifact was written."
+    },
+    {
+      "id": "LOCAL_EVIDENCE_HELPER_FIELD_NAME_MISMATCH",
+      "classification": "PROOF_FACILITY_RESULT_SCHEMA_ASSUMPTION_ERROR_RETAINED",
+      "result": "The first local cross-file evidence helper assumed top-level required_suite_item_count and qualified_suite_item_count fields. The retained execution schema stores required_suite_ids, qualified_suite_ids, receipts, and suite_result under suite. The helper stopped on its first coordinate before producing a cross-file PASS; the evidence artifact was not modified."
+    },
+    {
+      "id": "LOCAL_RECEIPT_PROJECTION_RECONSTRUCTION_MISMATCH",
+      "classification": "PROOF_FACILITY_PROJECTION_ASSUMPTION_ERROR_RETAINED",
+      "result": "The first receipt-digest helper hashed only the receipts array with Python canonical JSON. The recorded digest binds the ordered PowerShell projection suite_result, baseline, required, qualified, unqualified, and receipts serialized by ConvertTo-Json -Compress. The first helper produced a different digest and no reconciliation PASS; retained execution artifacts were not modified."
+    }
+  ],
+  "authority_ceiling": [
+    "ORACLE_PATH_QUALIFICATION_FOR_BOUNDED_EXPECTED_UNIVERSE_CONSTRUCTION_ONLY",
+    "NO_EXPECTED_KNOWLEDGE_CONTRACT",
+    "NO_SEALED_EXPECTED_UNIVERSE",
+    "NO_UNIVERSAL_CLAIM_TRUTH",
+    "NO_DUT_CONFORMS_OR_BREACH",
+    "NO_COVERAGE_OBLIGATION_OR_D_E",
+    "NO_FULFILLMENT_RULE",
+    "NO_FAULT_MODEL_OR_ADVERSARIAL_CORPUS",
+    "NO_DUT_ATTACK",
+    "NO_EXTERNAL_COMPONENT_INTEGRATION",
+    "NO_CAPABILITY_ASSEMBLY_ACTION_LAYER_OR_R2_R6"
+  ]
+}

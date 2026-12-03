@@ -12759,3 +12759,50 @@ human+AI全项目检查。
   closeout/integrity链成立后，最多冻结本audit、准入该reference path进入falsifier qualification并使projection 1.7
   生效。随后必须返回fresh CONTROL LOOP；不得在同一资格链启动falsifier、D/E、Fault Model、corpus、harness、DUT
   attack、外部组件接入、global review、Action Layer、Capability Assembly或R2–R6。
+
+## Post-R1首个claim-specific Oracle falsifier qualification 0.1候选（2026-12-03）
+
+- PR #552已把doc488 exact candidate精确合入
+  `main@59d9fe40d863eaead38ab25fcc4f4a918a51b96d`，tree
+  `954a5069c9a4406ca9d3306f57464ddd08673485`。original Public CI `47107692286`、exact-main Public CI
+  `47117949433`与Browser Smoke `47117949465`均attempt 1 SUCCESS（15/15、15/15、1/1），没有rerun；9/9 fresh anonymous
+  readback、6/6 raw blob match、3/3 Render、independent reconciliation、28-file finite closeout与integrity成立。因此doc488已冻结，
+  reference path已准入falsifier qualification，projection 1.7为`FROZEN_CURRENT`。
+- fresh CONTROL LOOP只选择同一
+  `CASE-GIT-2520-ROOT-TERMINAL-INVENTORY-001 × INTEGRITY-SNAPSHOT-INVENTORY-001 × ORACLE-PATH-GIT2520-LS-TREE-001`
+  的Oracle falsifier seam，建立
+  [doc489](489-post-r1-first-claim-specific-oracle-falsifier-qualification-candidate.md)、
+  [封存plan](post-r1-oracle-falsifier-qualification-plan-0.1.json)、
+  [qualification result](post-r1-oracle-falsifier-qualification-0.1.json)、facility与tests。
+- 8个protocol falsifier与10个critical mutation在CPython 3.10/3.13普通与优化四格中各为18/18 QUALIFIED；每项均证明
+  loaded、target present、property exercised与causal rejection。首版facility在每次循环内重排全部4,682 records，导致controller超过
+  30秒观察预算；旧3.10 normal输出保留但不计数，owned optimized child终止且没有输出。修正只改变设施复杂度与execution identity
+  binding，不改变sealed suite或authority ceiling。
+- 当前只能记录：
+
+  ```text
+  POST_R1_FIRST_CLAIM_SPECIFIC_ORACLE_FALSIFIER_QUALIFICATION_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  ORACLE_PATH_GIT2520_LS_TREE_001_QUALIFICATION_CANDIDATE_NOT_EFFECTIVE
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_1_8_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  POST_R1_ORACLE_QUALIFICATION_NOT_ESTABLISHED
+  POST_R1_EXPECTED_KNOWLEDGE_CONTRACT_NOT_STARTED
+  POST_R1_EXPECTED_UNIVERSE_NOT_QUALIFIED_NOT_SEALED
+  POST_R1_COVERAGE_OBLIGATION_CONSTRUCTION_NOT_STARTED
+  POST_R1_COVERAGE_DENOMINATOR_CONSTRUCTION_NOT_STARTED
+  POST_R1_FULFILLMENT_RULE_CONSTRUCTION_NOT_STARTED
+  POST_R1_FAULT_MODEL_NOT_STARTED
+  POST_R1_CORPUS_NOT_STARTED
+  POST_R1_HARNESS_NOT_STARTED
+  POST_R1_ADVERSARIAL_EXECUTION_NOT_STARTED
+  POST_R1_HUMAN_AI_GLOBAL_REVIEW_NOT_STARTED
+  EXTERNAL_OSS_INTEGRATION_NOT_STARTED_NOT_AUTHORIZED
+  CAPABILITY_ASSEMBLY_NOT_STARTED_NOT_AUTHORIZED
+  ACTION_LAYER_PRODUCT_EXPANSION_NOT_AUTHORIZED
+  R2_R6_NOT_STARTED
+  ```
+
+- 本candidate只允许README、AGENTS、doc489、milestones、plan/result JSON、project-state、qualification script与test。完整
+  local/original PR/protected exact-head merge/new exact-main dual gates/fresh readback/independent reconciliation/finite closeout/integrity链
+  成立后，最多冻结本qualification、准入该path用于有界expected-universe构造并使projection 1.8生效。随后必须返回fresh CONTROL
+  LOOP；不得在同一资格链创建ExpectedKnowledgeContract、expected universe、D/E、Fault Model、corpus、harness或DUT attack，接入
+  外部组件，或启动global review、Action Layer、Capability Assembly或R2–R6。

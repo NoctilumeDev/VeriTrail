@@ -11817,3 +11817,55 @@ D/E、Fault Model、corpus或harness，执行攻击，接入外部工具或启�
   projection 1.7生效。随后必须返回fresh CONTROL LOOP；不得在同一资格链实现falsifier suite、Oracle、D/E、
   FulfillmentRule、Fault Model、corpus、harness或DUT attack，也不得接入外部组件、启动global review、Action Layer、
   Capability Assembly或R2–R6。
+
+### Post-R1首个claim-specific Oracle falsifier qualification 0.1候选
+
+- PR #552已把doc488 exact candidate精确合入
+  `main@59d9fe40d863eaead38ab25fcc4f4a918a51b96d`，tree
+  `954a5069c9a4406ca9d3306f57464ddd08673485`。original Public CI `47107692286`、exact-main Public CI
+  `47117949433`与Browser Smoke `47117949465`均attempt 1 SUCCESS（15/15、15/15、1/1）；9/9 fresh anonymous
+  readback、6/6 raw blob match、3/3 Render、independent reconciliation、28-file finite closeout与integrity成立。因此doc488已冻结，
+  `ORACLE_PATH_GIT2520_LS_TREE_001_ADMITTED_FOR_FALSIFIER_QUALIFICATION`与projection 1.7已经生效。
+- fresh CONTROL LOOP只建立同一
+  `CASE-GIT-2520-ROOT-TERMINAL-INVENTORY-001 × INTEGRITY-SNAPSHOT-INVENTORY-001 × ORACLE-PATH-GIT2520-LS-TREE-001`
+  的[doc489](docs/489-post-r1-first-claim-specific-oracle-falsifier-qualification-candidate.md)、封存plan、资格设施、测试与机器可读result。
+  8个protocol falsifier与10个critical record mutation都必须证明loaded、target present、property exercised与causal rejection；
+  facility crash、未触达或无关拒绝不得冒充qualified detection。
+- 修正后的同一facility在CPython 3.10/3.13普通与优化四格中各为18/18 QUALIFIED，且receipt projection digest相同。第一版
+  `encode_records`在循环内重复排序4,682 records导致controller超过30秒观察预算；旧3.10 normal输出保留但不计数，owned optimized
+  child被终止且没有输出。后继性能修正与四格PASS不覆盖这条首败。
+- runtime仍为`git version 2.56.1.windows.1`，binary SHA-256为
+  `177bc8a9af84fa3a400c694c975fda731d048279c074e1a93947ce8b067ebb48`；
+  `SOURCE_TO_BINARY_ATTESTATION_NOT_ESTABLISHED`继续保留。
+- 当前只能记录：
+
+  ```text
+  POST_R1_FIRST_CLAIM_SPECIFIC_ORACLE_INDEPENDENCE_AUDIT_0_1_FROZEN
+  ORACLE_PATH_GIT2520_LS_TREE_001_ADMITTED_FOR_FALSIFIER_QUALIFICATION
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_1_7_FROZEN_CURRENT
+  POST_R1_FIRST_CLAIM_SPECIFIC_ORACLE_FALSIFIER_QUALIFICATION_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  ORACLE_PATH_GIT2520_LS_TREE_001_QUALIFICATION_CANDIDATE_NOT_EFFECTIVE
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_1_8_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  POST_R1_ORACLE_QUALIFICATION_NOT_ESTABLISHED
+  POST_R1_EXPECTED_KNOWLEDGE_CONTRACT_NOT_STARTED
+  POST_R1_EXPECTED_UNIVERSE_NOT_QUALIFIED_NOT_SEALED
+  POST_R1_COVERAGE_OBLIGATION_CONSTRUCTION_NOT_STARTED
+  POST_R1_COVERAGE_DENOMINATOR_CONSTRUCTION_NOT_STARTED
+  POST_R1_FULFILLMENT_RULE_CONSTRUCTION_NOT_STARTED
+  POST_R1_FAULT_MODEL_NOT_STARTED
+  POST_R1_CORPUS_NOT_STARTED
+  POST_R1_HARNESS_NOT_STARTED
+  POST_R1_ADVERSARIAL_EXECUTION_NOT_STARTED
+  POST_R1_HUMAN_AI_GLOBAL_REVIEW_NOT_STARTED
+  EXTERNAL_OSS_INTEGRATION_NOT_STARTED_NOT_AUTHORIZED
+  CAPABILITY_ASSEMBLY_NOT_STARTED_NOT_AUTHORIZED
+  ACTION_LAYER_PRODUCT_EXPANSION_NOT_AUTHORIZED
+  R2_R6_NOT_STARTED
+  ```
+
+- 本candidate只允许README、AGENTS、doc489、milestones、plan/result JSON、project-state、qualification script与test。它自己的
+  local/original PR/protected exact-head merge/new exact-main dual gates/fresh anonymous readback/independent reconciliation/finite
+  closeout/integrity全部成立后，最多使
+  `ORACLE_PATH_GIT2520_LS_TREE_001_QUALIFIED_FOR_BOUNDED_EXPECTED_UNIVERSE_CONSTRUCTION`与projection 1.8生效。随后必须返回fresh
+  CONTROL LOOP；不得在同一资格链创建ExpectedKnowledgeContract、expected universe、D/E、FulfillmentRule、Fault Model、corpus、
+  harness或DUT attack，也不得接入外部组件、启动global review、Action Layer、Capability Assembly或R2–R6。

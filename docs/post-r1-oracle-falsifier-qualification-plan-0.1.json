@@ -1,0 +1,204 @@
+{
+  "schema": "veritrail/post-r1-oracle-falsifier-qualification-plan/0.1",
+  "plan_id": "POST_R1_ORACLE_FALSIFIER_PLAN_GIT2520_LS_TREE_0_1",
+  "plan_state": "SEALED_FOR_QUALIFICATION",
+  "case_id": "CASE-GIT-2520-ROOT-TERMINAL-INVENTORY-001",
+  "claim_id": "INTEGRITY-SNAPSHOT-INVENTORY-001",
+  "case_identity": {
+    "tag_name": "v2.52.0",
+    "tag_object_sha1": "8273149fa7c8cbc30474b3d0028b62e2a474e152",
+    "peeled_commit_sha1": "9a2fb147f2c61d0cab52c883e7e26f5b7948e3ed",
+    "root_tree_sha1": "94f1ac8de654644ceff7b83c48619d420e6d37b6"
+  },
+  "oracle_path": {
+    "path_id": "ORACLE-PATH-GIT2520-LS-TREE-001",
+    "reference_projector_id": "git-ls-tree-r-z-full-tree/0.1",
+    "reference_normalization_id": "post-r1-ls-tree-terminal-records/0.1",
+    "dut_projector_id": "veritrail-review-python-raw-tree-projector/0.1",
+    "dut_normalization_id": "veritrail-review-source-snapshot-canonicalization/0.1",
+    "imports_dut_code": false
+  },
+  "runtime_expectation": {
+    "git_version": "git version 2.56.1.windows.1",
+    "git_executable_sha256": "177bc8a9af84fa3a400c694c975fda731d048279c074e1a93947ce8b067ebb48",
+    "source_to_binary_attestation": "NOT_ESTABLISHED"
+  },
+  "required_evidence_ids": [
+    "SEALED_PLAN",
+    "TAG_BINDING",
+    "PEELED_COMMIT_BINDING",
+    "ROOT_TREE_BINDING",
+    "RUNTIME_VERSION",
+    "RUNTIME_EXECUTABLE_SHA256",
+    "RAW_OUTPUT",
+    "RAW_OUTPUT_SHA256",
+    "CANONICAL_RECORDS_SHA256",
+    "INDEPENDENCE_MAP"
+  ],
+  "sealed_reference_expectation": {
+    "terminal_entry_count": 4682,
+    "entry_kind_counts": {
+      "EXECUTABLE_BLOB": 1258,
+      "GITLINK": 1,
+      "REGULAR_BLOB": 3422,
+      "SYMLINK_BLOB": 1
+    },
+    "directory_entries_in_output": 0,
+    "duplicate_path_count": 0,
+    "raw_ls_tree_sha256": "545f7ec8186243915d027c2bcfe7b3991ccfc076df90d982bce2b419fad94a61",
+    "canonical_records_sha256": "427931a8ab7b5bc4b853c79c2afc4b38a28c934fba17ad3397b7bd818d121a71",
+    "selected_records": {
+      "unique_symlink": {
+        "git_mode": "120000",
+        "git_object_type": "BLOB",
+        "git_oid_sha1": "6d16c0077a11cbf41ee8e728d76bb63964cb03b4",
+        "git_path_hex": "52656c4e6f746573"
+      },
+      "unique_gitlink": {
+        "git_mode": "160000",
+        "git_object_type": "COMMIT",
+        "git_oid_sha1": "855827c583bc30645ba427885caa40c5b81764d2",
+        "git_path_hex": "73686131636f6c6c6973696f6e646574656374696f6e"
+      },
+      "regular_blob": {
+        "git_mode": "100644",
+        "git_object_type": "BLOB",
+        "git_oid_sha1": "fef04a38402fee6465a6a4225374d493b47421c0",
+        "git_path_hex": "2e6369727275732e796d6c"
+      },
+      "executable_blob": {
+        "git_mode": "100755",
+        "git_object_type": "BLOB",
+        "git_oid_sha1": "781da12b2ee8c98d77c95dfeaafdd7d1e7593620",
+        "git_path_hex": "446f63756d656e746174696f6e2f6275696c642d646f636465702e7065726c"
+      }
+    }
+  },
+  "required_falsifiers": [
+    {
+      "id": "FALSIFIER-OBLIGATION-OMISSION",
+      "operation": "omit_path",
+      "target_path_hex": "2e6369727275732e796d6c",
+      "expected_reasons": ["EXPECTED_UNIVERSE_MISMATCH"]
+    },
+    {
+      "id": "FALSIFIER-OBLIGATION-DUPLICATION",
+      "operation": "duplicate_path",
+      "target_path_hex": "2e6369727275732e796d6c",
+      "expected_reasons": ["DUPLICATE_PATH"]
+    },
+    {
+      "id": "FALSIFIER-CROSS-SUBJECT-CONTAMINATION",
+      "operation": "cross_subject",
+      "expected_reasons": ["SUBJECT_IDENTITY_MISMATCH"]
+    },
+    {
+      "id": "FALSIFIER-DUT-PROJECTOR-REUSE",
+      "operation": "reuse_dut_projector",
+      "expected_reasons": ["DUT_PROJECTOR_REUSE"]
+    },
+    {
+      "id": "FALSIFIER-SHARED-NORMALIZATION-DEFECT",
+      "operation": "share_dut_normalization",
+      "expected_reasons": ["SHARED_NORMALIZATION_DEFECT"]
+    },
+    {
+      "id": "FALSIFIER-REQUIRED-EVIDENCE-REMOVAL",
+      "operation": "remove_required_evidence",
+      "evidence_id": "RAW_OUTPUT_SHA256",
+      "expected_reasons": ["REQUIRED_EVIDENCE_MISSING"]
+    },
+    {
+      "id": "FALSIFIER-UNKNOWN-TO-COMPLETE",
+      "operation": "unknown_to_complete",
+      "evidence_id": "RAW_OUTPUT_SHA256",
+      "expected_reasons": ["INCONSISTENT_COMPLETION_CLAIM"]
+    },
+    {
+      "id": "FALSIFIER-DENOMINATOR-SHRINKAGE",
+      "operation": "shrink_denominator",
+      "target_path_hex": "2e6369727275732e796d6c",
+      "expected_reasons": ["DENOMINATOR_SHRINKAGE"]
+    }
+  ],
+  "critical_mutations": [
+    {
+      "id": "MUTATION-UNIQUE-SYMLINK-OMISSION",
+      "operation": "omit_path",
+      "target_path_hex": "52656c4e6f746573",
+      "expected_reasons": ["EXPECTED_UNIVERSE_MISMATCH"]
+    },
+    {
+      "id": "MUTATION-UNIQUE-GITLINK-OMISSION",
+      "operation": "omit_path",
+      "target_path_hex": "73686131636f6c6c6973696f6e646574656374696f6e",
+      "expected_reasons": ["EXPECTED_UNIVERSE_MISMATCH"]
+    },
+    {
+      "id": "MUTATION-REGULAR-BLOB-OMISSION",
+      "operation": "omit_path",
+      "target_path_hex": "2e6369727275732e796d6c",
+      "expected_reasons": ["EXPECTED_UNIVERSE_MISMATCH"]
+    },
+    {
+      "id": "MUTATION-EXECUTABLE-BLOB-OMISSION",
+      "operation": "omit_path",
+      "target_path_hex": "446f63756d656e746174696f6e2f6275696c642d646f636465702e7065726c",
+      "expected_reasons": ["EXPECTED_UNIVERSE_MISMATCH"]
+    },
+    {
+      "id": "MUTATION-DIRECTORY-INSERTED-AS-TERMINAL",
+      "operation": "insert_directory",
+      "git_path_hex": "446f63756d656e746174696f6e",
+      "git_oid_sha1": "76fe4e8934b9cbab24471afef14b62b7c2180c9e",
+      "expected_reasons": ["DIRECTORY_ENTRY_IN_TERMINAL_UNIVERSE"]
+    },
+    {
+      "id": "MUTATION-PATH-DRIFT",
+      "operation": "drift_path",
+      "target_path_hex": "2e6369727275732e796d6c",
+      "replacement_path_hex": "2e6369727275732e796d6c2e6d7574616e74",
+      "expected_reasons": ["EXPECTED_UNIVERSE_MISMATCH"]
+    },
+    {
+      "id": "MUTATION-MODE-DRIFT",
+      "operation": "drift_mode",
+      "target_path_hex": "2e6369727275732e796d6c",
+      "replacement_git_mode": "100755",
+      "expected_reasons": ["EXPECTED_UNIVERSE_MISMATCH"]
+    },
+    {
+      "id": "MUTATION-TYPE-DRIFT",
+      "operation": "drift_type",
+      "target_path_hex": "2e6369727275732e796d6c",
+      "replacement_git_object_type": "COMMIT",
+      "expected_reasons": ["EXPECTED_UNIVERSE_MISMATCH"]
+    },
+    {
+      "id": "MUTATION-OID-DRIFT",
+      "operation": "drift_oid",
+      "target_path_hex": "2e6369727275732e796d6c",
+      "replacement_git_oid_sha1": "0ef04a38402fee6465a6a4225374d493b47421c0",
+      "expected_reasons": ["EXPECTED_UNIVERSE_MISMATCH"]
+    },
+    {
+      "id": "MUTATION-DUPLICATE-TERMINAL-RECORD",
+      "operation": "duplicate_path",
+      "target_path_hex": "2e6369727275732e796d6c",
+      "expected_reasons": ["DUPLICATE_PATH"]
+    }
+  ],
+  "authority_ceiling": [
+    "ORACLE_PATH_QUALIFICATION_FOR_BOUNDED_EXPECTED_UNIVERSE_CONSTRUCTION_ONLY",
+    "NO_EXPECTED_KNOWLEDGE_CONTRACT",
+    "NO_SEALED_EXPECTED_UNIVERSE",
+    "NO_UNIVERSAL_CLAIM_TRUTH",
+    "NO_DUT_CONFORMS_OR_BREACH",
+    "NO_COVERAGE_OBLIGATION_OR_D_E",
+    "NO_FULFILLMENT_RULE",
+    "NO_FAULT_MODEL_OR_ADVERSARIAL_CORPUS",
+    "NO_DUT_ATTACK",
+    "NO_EXTERNAL_COMPONENT_INTEGRATION",
+    "NO_CAPABILITY_ASSEMBLY_ACTION_LAYER_OR_R2_R6"
+  ]
+}
