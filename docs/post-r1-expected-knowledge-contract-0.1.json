@@ -1,0 +1,202 @@
+{
+  "schema": "veritrail/post-r1-expected-knowledge-contract/0.1",
+  "contract_id": "POST_R1_EXPECTED_KNOWLEDGE_CONTRACT_GIT2520_ROOT_TERMINAL_INVENTORY_0_1",
+  "contract_state": "SEALED_FOR_QUALIFICATION",
+  "construction": {
+    "exact_base": "35f88161c9722868d5b205b0e9bf7f18bb9e96af",
+    "exact_tree": "fc9d1d17e3fd642e13baa81326b219d409c808ac",
+    "case_id": "CASE-GIT-2520-ROOT-TERMINAL-INVENTORY-001",
+    "claim_id": "INTEGRITY-SNAPSHOT-INVENTORY-001",
+    "oracle_path_id": "ORACLE-PATH-GIT2520-LS-TREE-001"
+  },
+  "upstream_qualified_inputs": {
+    "case_qualification": {
+      "path": "docs/post-r1-case-qualification-0.1.json",
+      "git_blob_sha1": "aa60949df34899837848d33ae109947b33e0ac94",
+      "sha256": "e519ffb72948a046a9bf1abf7c725d7157c5981e326994901d1406bc233ce706"
+    },
+    "oracle_independence_audit": {
+      "path": "docs/post-r1-oracle-independence-audit-0.1.json",
+      "git_blob_sha1": "60a30ca7c570066da15738ee12506d1e544e57a2",
+      "sha256": "698ee2a05a9aa99e0fa94274e526d67c697a39f4e2ab33f39cdd7ed37187cab2"
+    },
+    "oracle_falsifier_plan": {
+      "path": "docs/post-r1-oracle-falsifier-qualification-plan-0.1.json",
+      "git_blob_sha1": "b3e1cafa04b1eca023c7a4fd73ac6c21053e6573",
+      "sha256": "d334a41952bb5929a73dbcbc21fb43507e4c7b592d01397c5a47094ad283f9dc"
+    },
+    "oracle_falsifier_qualification": {
+      "path": "docs/post-r1-oracle-falsifier-qualification-0.1.json",
+      "git_blob_sha1": "95c5489aad95df6f59f1a43a46f8d3c4482c7f2f",
+      "sha256": "340827dcd4ea2af75865a92c90e892b8985a2acab948004c2f1701181bdaa8d8",
+      "qualified_state": "ORACLE_PATH_GIT2520_LS_TREE_001_QUALIFIED_FOR_BOUNDED_EXPECTED_UNIVERSE_CONSTRUCTION",
+      "qualification_closeout_manifest_sha256": "f883891fd3ef766fffee9c90a887af3f987274b6fe3368572cd3bbdfec75a357",
+      "qualification_integrity_sha256": "3b04f6596011e39a641fab5f81912b7152a9c8df93892c9953ad1e5ea3c76783"
+    }
+  },
+  "human_seal": {
+    "authority_owner": "USER_OR_EXPLICITLY_DELEGATED_HUMAN_TASK_AUTHORITY",
+    "authorization_basis": "BOUNDED_CONTINUOUS_POST_R1_QUALIFICATION_WITH_FRESH_CONTROL_LOOP",
+    "sealed_purpose": "DEFINE_THE_EXPECTED_TERMINAL_RECORD_UNIVERSE_FOR_THIS_ONE_CASE_CLAIM_PAIR",
+    "authority_ceiling": "EXPECTED_KNOWLEDGE_FOR_THIS_X_K_ONLY"
+  },
+  "case_identity": {
+    "repository": "https://github.com/git/git.git",
+    "tag_name": "v2.52.0",
+    "tag_object_sha1": "8273149fa7c8cbc30474b3d0028b62e2a474e152",
+    "peeled_commit_sha1": "9a2fb147f2c61d0cab52c883e7e26f5b7948e3ed",
+    "root_tree_sha1": "94f1ac8de654644ceff7b83c48619d420e6d37b6",
+    "object_format": "sha1",
+    "analysis_root": "REPOSITORY_ROOT"
+  },
+  "claim_binding": {
+    "claim_text": "A qualified SourceSnapshot terminal inventory must preserve the complete terminal entry universe of the exact selected Git tree, including entries unsupported by later parsers.",
+    "profile": "R1_SOURCE_SNAPSHOT_EXACT_GIT_OBJECT_DATABASE",
+    "authority_owner": "SOURCE_SNAPSHOT_PROVIDER",
+    "proof_scope": "EXACT_TERMINAL_RECORD_SET_FOR_THE_BOUND_GIT_2_52_0_ROOT_TREE_ONLY"
+  },
+  "sealed_expected_universe": {
+    "record_unit": "UNIQUE_TERMINAL_PATH_MODE_OBJECT_TYPE_OBJECT_ID_TUPLE",
+    "terminal_entry_count": 4682,
+    "entry_kind_counts": {
+      "EXECUTABLE_BLOB": 1258,
+      "GITLINK": 1,
+      "REGULAR_BLOB": 3422,
+      "SYMLINK_BLOB": 1
+    },
+    "directory_entries_in_output": 0,
+    "duplicate_path_count": 0,
+    "raw_ls_tree_sha256": "545f7ec8186243915d027c2bcfe7b3991ccfc076df90d982bce2b419fad94a61",
+    "canonical_records_sha256": "427931a8ab7b5bc4b853c79c2afc4b38a28c934fba17ad3397b7bd818d121a71",
+    "selected_records": {
+      "unique_symlink": {
+        "git_mode": "120000",
+        "git_object_type": "BLOB",
+        "git_oid_sha1": "6d16c0077a11cbf41ee8e728d76bb63964cb03b4",
+        "git_path_hex": "52656c4e6f746573"
+      },
+      "unique_gitlink": {
+        "git_mode": "160000",
+        "git_object_type": "COMMIT",
+        "git_oid_sha1": "855827c583bc30645ba427885caa40c5b81764d2",
+        "git_path_hex": "73686131636f6c6c6973696f6e646574656374696f6e"
+      },
+      "regular_blob": {
+        "git_mode": "100644",
+        "git_object_type": "BLOB",
+        "git_oid_sha1": "fef04a38402fee6465a6a4225374d493b47421c0",
+        "git_path_hex": "2e6369727275732e796d6c"
+      },
+      "executable_blob": {
+        "git_mode": "100755",
+        "git_object_type": "BLOB",
+        "git_oid_sha1": "781da12b2ee8c98d77c95dfeaafdd7d1e7593620",
+        "git_path_hex": "446f63756d656e746174696f6e2f6275696c642d646f636465702e7065726c"
+      }
+    }
+  },
+  "construction_protocol": {
+    "reference_projector_id": "git-ls-tree-r-z-full-tree/0.1",
+    "reference_normalization_id": "post-r1-ls-tree-terminal-records/0.1",
+    "command": [
+      "git",
+      "ls-tree",
+      "-r",
+      "-z",
+      "--full-tree",
+      "94f1ac8de654644ceff7b83c48619d420e6d37b6"
+    ],
+    "imports_dut_code": false,
+    "runtime_expectation": {
+      "git_version": "git version 2.56.1.windows.1",
+      "git_executable_sha256": "177bc8a9af84fa3a400c694c975fda731d048279c074e1a93947ce8b067ebb48",
+      "source_to_binary_attestation": "NOT_ESTABLISHED"
+    },
+    "required_evidence_ids": [
+      "SEALED_EXPECTED_KNOWLEDGE_CONTRACT",
+      "UPSTREAM_CASE_QUALIFICATION",
+      "UPSTREAM_INDEPENDENCE_AUDIT",
+      "UPSTREAM_FALSIFIER_QUALIFICATION",
+      "TAG_BINDING",
+      "PEELED_COMMIT_BINDING",
+      "ROOT_TREE_BINDING",
+      "RUNTIME_VERSION",
+      "RUNTIME_EXECUTABLE_SHA256",
+      "RAW_REFERENCE_OUTPUT",
+      "RAW_REFERENCE_OUTPUT_SHA256",
+      "CANONICAL_RECORDS_SHA256"
+    ]
+  },
+  "oracle_qualification_boundary": {
+    "independent_evidence_roots": [
+      "GIT_FOR_WINDOWS_LS_TREE_READ_TREE_TREE_ENTRY_IMPLEMENTATION",
+      "NUL_DELIMITED_LS_TREE_RECORD_PARSER_WITHOUT_VERITRAIL_DUT_IMPORTS",
+      "RAW_LS_TREE_OUTPUT_BYTES"
+    ],
+    "shared_trusted_roots": [
+      "EXACT_GIT_OBJECT_GRAPH",
+      "GIT_OBJECT_FORMAT_SEMANTICS",
+      "R1_FROZEN_CONTRACT_BYTES",
+      "CASE_SCOPE_AND_HUMAN_SEAL",
+      "ACTUAL_GIT_EXECUTABLE_AND_OBJECT_DATABASE"
+    ],
+    "shared_implementation_paths": [
+      "GIT_EXECUTABLE_OBJECT_DATABASE_READ_AND_OBJECT_DECOMPRESSION",
+      "SAME_EXACT_REPOSITORY_OBJECT_STORE"
+    ],
+    "shared_normalization_projection_paths": [],
+    "common_mode_failure_surface": [
+      "GIT_EXECUTABLE_OR_OBJECT_DATABASE_COMMON_DEFECT",
+      "WRONG_ROOT_COORDINATE_SHARED_BY_BOTH_PATHS",
+      "SHARED_MODE_SEMANTICS_PREMISE_ERROR",
+      "REFERENCE_OUTPUT_PARSER_DEFECT",
+      "CASE_SOURCE_VERSION_CONFUSED_WITH_RUNTIME_TOOL_VERSION"
+    ],
+    "unresolved_assumptions": [
+      "SOURCE_TO_BINARY_BUILD_ATTESTATION_NOT_ESTABLISHED",
+      "FUTURE_DUT_WORLD_BINDING_NOT_ESTABLISHED",
+      "FUTURE_EXECUTION_PROFILE_APPLICABILITY_NOT_ESTABLISHED"
+    ],
+    "qualified_falsifier_suite": {
+      "required_items": 18,
+      "qualified_items": 18,
+      "cross_runtime_receipt_projection_sha256": "1e76a753fd82c4b93e89ec4acffbe72e5ece4681f43bd48a422ccbd4c3902b2b"
+    }
+  },
+  "expected_meaning": {
+    "supported": [
+      "THE_FUTURE_BOUND_DUT_INVENTORY_MUST_EQUAL_THIS_EXACT_4682_RECORD_UNIVERSE",
+      "EACH_RECORD_PRESERVES_PATH_MODE_OBJECT_TYPE_AND_OBJECT_ID",
+      "DIRECTORIES_ARE_NOT_TERMINAL_RECORDS",
+      "REGULAR_EXECUTABLE_SYMLINK_AND_GITLINK_RECORDS_ARE_ALL_RETAINED",
+      "LATER_PARSER_SUPPORT_DOES_NOT_SHRINK_THIS_SOURCE_INVENTORY"
+    ],
+    "not_supported": [
+      "UNIVERSAL_CLAIM_TRUTH",
+      "UNKNOWN_OR_OTHER_TERMINAL_MODE_BEHAVIOR",
+      "MALFORMED_CORRUPT_OR_MISSING_OBJECT_BEHAVIOR",
+      "SHA256_GIT_OBJECT_FORMAT_BEHAVIOR",
+      "RESOURCE_EXHAUSTION_OR_INTERRUPTION_BEHAVIOR",
+      "ALL_GIT_PATH_EDGE_CASES",
+      "ANY_OTHER_CLAIM_OR_CASE"
+    ]
+  },
+  "failure_semantics": {
+    "source_or_subject_mismatch": "EXPECTED_KNOWLEDGE_CONTRACT_NOT_APPLICABLE",
+    "construction_path_or_evidence_mismatch": "ORACLE_UNQUALIFIED",
+    "expected_digest_or_count_mismatch": "EXPECTED_UNIVERSE_CONSTRUCTION_BREACH",
+    "facility_failure": "QUALIFICATION_FACILITY_ERROR",
+    "unknown_lower_cause": "UNKNOWN_NO_AUTHORITY_UPGRADE"
+  },
+  "authority_ceiling": [
+    "EXPECTED_KNOWLEDGE_FOR_THIS_X_K_ONLY",
+    "NO_UNIVERSAL_CLAIM_TRUTH",
+    "NO_DUT_CONFORMS_OR_BREACH",
+    "NO_COVERAGE_OBLIGATION_OR_D_E",
+    "NO_FULFILLMENT_RULE",
+    "NO_FAULT_MODEL_OR_ADVERSARIAL_CORPUS",
+    "NO_DUT_ATTACK",
+    "NO_EXTERNAL_COMPONENT_INTEGRATION",
+    "NO_CAPABILITY_ASSEMBLY_ACTION_LAYER_OR_R2_R6"
+  ]
+}
