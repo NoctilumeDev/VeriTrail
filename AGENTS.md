@@ -11951,3 +11951,30 @@ D/E、Fault Model、corpus或harness，执行攻击，接入外部工具或启�
   readback/independent reconciliation/finite closeout/integrity全部成立后，最多使doc491成为当前冻结北极星reference并使projection 2.0
   生效；doc485随后保留为qualified history。之后必须返回fresh CONTROL LOOP，不得在同一资格链恢复doc490、创建D/E、启动攻击、
   global review、Capability Assembly、外部组件接入、Action Layer或R2–R6。
+
+### VeriTrail产品北极星0.3 exact-main资格失败边界审计候选
+
+- PR #555 final head `7ec13f8883208aebb65942c89d668dab8db47a40`的original Public CI `47198157373` attempt 1为
+  15/15 SUCCESS；受保护merge形成`main@6356f4abfa41ebe5abd548815ffc14b7b962cd1a`，tree
+  `b4f4577119a76f01cdf20626c2b8515a87e0bb1e`。exact-main Browser Smoke `47208561185` attempt 1为1/1 SUCCESS。
+- exact-main Public CI `47208561088` attempt 1为FAILURE：7 jobs SUCCESS、1 FAILURE、4 SKIPPED。Python 3.13 `-O`的
+  `test_same_sealed_authorities_repeat_without_residual_contamination`在第一次positive run的mobile document request观察到raw
+  `net::ERR_NO_BUFFER_SPACE`；产品保留`network:mobile / HostSocketNoBufferSpace`、Browser capture incomplete与cleanup complete，
+  并按冻结边界以`COLLECTOR_ERROR / ERROR / FAIL`停止。Python 3.10与Browser Smoke的成功不能与该失败拼接。
+- [doc492](docs/492-veritrail-goal-route-0.3-exact-main-qualification-failure-boundary-audit.md)只保存失败identity、资格影响、正确分类、
+  `UNKNOWN`根因与最小后继责任。它不修改doc491、Core、test、fixture、workflow、timeout、retry或required oracle；也不授权MCP API、
+  Task IR、Capability Assembly、外部组件接入或新的post-R1 seam。
+- 当前必须保持：
+
+  ```text
+  VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_FROZEN_REFERENCE
+  VERITRAIL_GOAL_AND_METHOD_ROUTE_0_3_PR555_MERGED_EXACT_MAIN_PUBLIC_CI_FAILED_NOT_QUALIFIED_NOT_FROZEN
+  VERITRAIL_GOAL_ROUTE_0_3_EXACT_MAIN_QUALIFICATION_FAILURE_BOUNDARY_AUDIT_CANDIDATE_NOT_QUALIFIED
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_2_0_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  POST_R1_HUMAN_AI_GLOBAL_REVIEW_NOT_STARTED
+  CAPABILITY_ASSEMBLY_NOT_STARTED_NOT_AUTHORIZED
+  ```
+
+- 禁止rerun `47208561088`、retry until PASS、放宽host-socket分类/timeout/required门、用PR或Browser绿灯覆盖、命名未证明的底层根因，
+  或用后继PASS回填#555。doc492自己的local/original/merge/new exact-main/readback/reconciliation/closeout/integrity全部成立后，最多
+  成为qualified failure history；随后必须返回fresh CONTROL LOOP，不得按文档编号自动创建0.3 recovery。

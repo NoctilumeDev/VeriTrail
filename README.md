@@ -22,8 +22,16 @@ AI说任务完成了。**但是，凭什么相信？**
 Agent、Analyzer和执行工具继续只是可替换能力零件。VeriTrail提供工程控制平面而不重造IDE；MCP、HTTP、CLI或本地库可以成为适配
 入口，但transport不产生Task、Evidence或Verdict authority。该candidate只更新长期产品身份与防漂移标准，不创建Task IR Schema、新Claim、
 Action Layer或施工授权，也不启动Capability Assembly；全部最后门闭合以前，0.2仍是当前冻结reference并与其资格历史一起保留。
-当前只能记录为`VERITRAIL_GOAL_AND_METHOD_ROUTE_0_3_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN / `
-`R1_PROJECT_STATE_PUBLIC_PROJECTION_2_0_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。
+PR #555已经把该candidate精确合入`main@6356f4abfa41ebe5abd548815ffc14b7b962cd1a`。final-head original Public CI
+`47198157373` attempt 1为15/15 SUCCESS，exact-main Browser Smoke `47208561185` attempt 1为1/1 SUCCESS；但exact-main Public CI
+`47208561088` attempt 1在Python 3.13 `-O`的M10同权威重复正向test观察到mobile loopback
+`net::ERR_NO_BUFFER_SPACE`，产品正确保留`network:mobile / HostSocketNoBufferSpace`并以
+`COLLECTOR_ERROR / ERROR / FAIL`停止。因此0.3资格链已经停止，fresh readback与reconciliation没有启动。精确失败边界见
+[doc492](docs/492-veritrail-goal-route-0.3-exact-main-qualification-failure-boundary-audit.md)；不得rerun、放宽门禁或用PR/Browser绿灯覆盖。
+当前只能记录为
+`VERITRAIL_GOAL_AND_METHOD_ROUTE_0_3_PR555_MERGED_EXACT_MAIN_PUBLIC_CI_FAILED_NOT_QUALIFIED_NOT_FROZEN / `
+`VERITRAIL_GOAL_ROUTE_0_3_EXACT_MAIN_QUALIFICATION_FAILURE_BOUNDARY_AUDIT_CANDIDATE_NOT_QUALIFIED / `
+`R1_PROJECT_STATE_PUBLIC_PROJECTION_2_0_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`，0.2继续是当前冻结reference。
 
 当前R1边界：PR #544已经把
 [Post-R1 counterexample qualification contract 0.1](docs/479-post-r1-counterexample-qualification-contract.md)与
