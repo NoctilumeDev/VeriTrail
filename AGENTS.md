@@ -11680,7 +11680,49 @@ D/E、Fault Model、corpus或harness，执行攻击，接入外部工具或启�
   不预设后继Case数量，也不启动外部组件接入、public Review、正式human+AI全项目复核或R2–R6。本candidate只允许README、
   AGENTS、doc484、Case Qualification JSON、project-state与milestones；完整资格链闭合后必须返回fresh CONTROL LOOP。
 
-### Workbench dependency audit 2026-12 recovery候选
+### VeriTrail目标、产品分层与方法路线0.2 successor候选
+
+- PR #548已经把doc484与Case Qualification record从
+  `base=0cfe1107d62f3e538d8e2bd514d436a98bcf6c00 / head=6c14b552aaa6600ba641c0b4a89f8275861201bc`
+  精确合入`main@3dffc6c0d67ecfaf3346793f0d5c82331b9b22b9`，tree
+  `356127bc7a86c6a7846576969d1c51d4dad67611`。original/exact-main Public CI `46480490802` / `46491816458`与
+  Browser Smoke `46491816276`均attempt 1 SUCCESS（15/15、15/15、1/1），没有rerun；fresh readback、independent
+  reconciliation、99-artifact finite closeout与integrity已经闭合。因此首个X/K bounded Case Qualification与projection 1.5已冻结。
+- 新的[文档485](docs/485-veritrail-goal-and-method-route-0.2-successor.md)只更新长期产品方向：最高层用户价值是可靠、可行动地处理
+  真实工程问题；完整产品模型是Intent-to-Qualified-Outcome工程体系；VeriTrail是语义、身份、证据、资格、权限边界与裁决内核；
+  Agent、Analyzer、Provider与运行时是外部能力生态。四层不能互相冒充完成。
+- Task Semantic Seal、Action Authorization与Global Baseline / Stage Seal是三个独立控制节点；Qualification、Outcome、Task
+  Completion与System Utility是四本独立账。Human Seal不创造Reality，组件资格不产生组合资格，合格Outcome不自动等于任务完成，
+  任务完成也不自动产生正向系统效用。
+- 有语义意义的Transformation必须声明来源、保留不变量、获准变化、信息损失、authority owner、consumer purpose与用途相关资格；
+  原样传递的不可变Artifact可以保持Artifact identity，但handoff、consumption、attempt与authority不得隐式继承。
+- 当前只能记录：
+
+  ```text
+  VERITRAIL_GOAL_AND_METHOD_ROUTE_0_1_FROZEN_REFERENCE
+  VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_1_6_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  POST_R1_FIRST_CLAIM_SPECIFIC_CASE_QUALIFICATION_0_1_FROZEN
+  POST_R1_ORACLE_INDEPENDENCE_AUDIT_NOT_STARTED
+  CAPABILITY_ASSEMBLY_NOT_STARTED_NOT_AUTHORIZED
+  EXTERNAL_OSS_INTEGRATION_NOT_STARTED_NOT_AUTHORIZED
+  ACTION_LAYER_PRODUCT_EXPANSION_NOT_AUTHORIZED
+  ```
+
+- 首轮local marker-count helper因PowerShell把`foreach`后的直接管道解析为empty pipe而以`ParserError`结束；首轮relative-link
+  helper又因仓库根文件的`Split-Path -Parent`为空而没有形成合格link observation。第一轮正式local reconciliation随后因checker
+  错把Markdown中的单反斜线LaTeX公式匹配为双反斜线字面量，只在`qualified_linking`一项得到false并以FAIL终止；正文公式实际存在。
+  三者都是proof-facility failure，不改变candidate语义或任何资格；不得用后继成功回填为“未发生”。
+- PR #549首个head `ee1b45b40a892bd34768352df7caf6bcb5c8a875`、tree
+  `531f70dadae07bb80a47a07a72722e55775f5010`建立后，`pull_request opened`没有创建任何workflow run；仓库Actions与Public CI
+  workflow均为enabled/active。随后按workflow显式支持的`pull_request edited`事件在PR正文保留dispatch observation，仍没有创建run。
+  两次外部调度观察固定为`NO_WORKFLOW_RUN_CREATED / LOWER_CAUSE_UNKNOWN / ORIGINAL_GATES_NOT_EXECUTED /
+  NOT_QUALIFIED`；不得用后继`synchronize`成功改写为从未发生，也不得用`workflow_dispatch`冒充original PR gate。
+- 本candidate只允许README、AGENTS、doc485、project-state与milestones。它不创建Task IR / Transformation Schema、新Claim、D/E、
+  Oracle、Fault Model、corpus、harness或System Utility certificate，不修改runtime、tests、workflow、Core或M/R1历史，也不授权自主
+  长任务、外部工具接入、Action Layer或Capability Assembly。完整资格链闭合后必须返回fresh CONTROL LOOP；路线图不得变成scheduler。
+
+### Workbench dependency audit 2026-12 recovery qualified history与goal-route rebind
 
 - goal-route 0.2 successor PR #549当前head `90adab408fae518c073b4aa44c15a44491bb417f`的original Public CI
   `46931123375` / attempt 1真实结束为13 SUCCESS、1 FAILURE、1 SKIPPED。唯一根失败是required Workbench dependency
@@ -11693,7 +11735,11 @@ D/E、Fault Model、corpus或harness，执行攻击，接入外部工具或启�
   advisories因此只重开Workbench dev dependency audit地基，不击穿goal-route正文语义。
 - [文档486](docs/486-workbench-dependency-audit-dec2026-recovery.md)只把`cross-spawn`收敛到`7.1.2`、`glob`收敛到
   `14.0.7`、`minimatch`收敛到`11.0.10`，并保留exact override；没有升级其他工具链、修改workflow或降低audit。
-  当前只能记录`WORKBENCH_DEPENDENCY_AUDIT_DEC2026_RECOVERY_CANDIDATE_NOT_QUALIFIED`。
-- 本candidate只允许AGENTS、doc486、milestones与两个web dependency文件。其local/original PR/protected merge/new
-  exact-main双门、fresh anonymous readback、independent reconciliation与finite closeout全部闭合后，才成为qualified history。
-  随后必须返回fresh CONTROL LOOP；#549须从新的exact main重新绑定并取得自己的资格，维护PASS不能回填其旧失败。
+  PR #550以`base=3dffc6c0d67ecfaf3346793f0d5c82331b9b22b9 / head=b5ce44cf09309ef8e79476a866ab254598ecf52d`
+  合入`main@377273d8e5980a16cb147af7daccaec750983445`，tree
+  `973e4553c5280db19f517f49c09d2c4e81c52859`。original/exact-main Public CI与Browser Smoke均attempt 1 SUCCESS
+  （15/15、15/15、1/1）；fresh anonymous exact-SHA Render/raw readback、independent reconciliation、19-artifact finite closeout与
+  post-closeout integrity已经闭合。因此当前是`WORKBENCH_DEPENDENCY_AUDIT_DEC2026_RECOVERY_QUALIFIED_HISTORY`。
+- fresh CONTROL LOOP没有回填#549的失败，也没有从维护PASS推导goal-route PASS。它只允许同一5-file docs-only candidate以
+  `main@377273d8e5980a16cb147af7daccaec750983445`为新的requalification base重新取得local/original/exact-main/readback/
+  reconciliation/closeout资格。doc485与projection 1.6继续是`CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`；Oracle与Capability Assembly仍未授权。
