@@ -78,12 +78,17 @@ Browser Smoke `47059695016`均attempt 1 SUCCESS（15/15、15/15、1/1），并�
 AGENTS与milestones把edited run错误写成“没有创建”，所以#549保持`MERGED / EXACT_MAIN_DUAL_GATES_PASS /
 READBACK_BYTES_PASS / RECONCILIATION_FAILED / NOT_QUALIFIED / NOT_FROZEN`。
 
+[dispatch-history reader-visible correction与freeze publication](docs/487-veritrail-goal-route-dispatch-history-reader-visible-correction-and-freeze.md)
+随后经PR #551的original/exact-main Public CI与Browser Smoke attempt 1全绿、8/8 fresh anonymous exact-SHA readback、independent
+reconciliation、29-artifact finite closeout与integrity闭合在`main@7dca406c94b7bf0177f5e4669ad7262b9c9c7398`。因此doc485现为
+`VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_FROZEN_REFERENCE`，projection 1.6为`FROZEN_CURRENT`；PR #549原reconciliation失败继续保留。
+
 fresh CONTROL LOOP现只建立
-[dispatch-history reader-visible correction与freeze publication candidate](docs/487-veritrail-goal-route-dispatch-history-reader-visible-correction-and-freeze.md)。
-doc487完整local/original/protected-merge/exact-main/readback/reconciliation/closeout链闭合后，才允许doc485成为
-`VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_FROZEN_REFERENCE`并使projection 1.6成为`FROZEN_CURRENT`。在此以前两者继续
-`CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`；doc480保持冻结reference历史，Oracle、D/E、Fault Model、corpus、harness、攻击、自主长任务、
-组件接入、public Review、正式human+AI全项目复核与R2–R6均未获本链授权。
+[首个claim-specific Oracle independence audit 0.1 candidate](docs/488-post-r1-first-claim-specific-oracle-independence-audit-candidate.md)与
+[机器可读audit record](docs/post-r1-oracle-independence-audit-0.1.json)。它只识别同一Git 2.52.0 Case下、Git `ls-tree` reference path相对
+DUT Python tree projector的有界因果独立性，并公开共享Git executable/ODB、toolchain provenance与common-mode surface。其完整资格链闭合
+以前，当前状态只是`POST_R1_FIRST_CLAIM_SPECIFIC_ORACLE_INDEPENDENCE_AUDIT_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`；
+Oracle qualification、expected universe、D/E、Fault Model、corpus、harness、DUT attack、Capability Assembly与R2–R6仍未开始。
 
 PR #472已使[same-attempt DerivationEvidence continuity private implementation](docs/411-r1-same-attempt-derivation-evidence-continuity-private-implementation-freeze-publication.md)
 完成原始门、保护合并、exact-main双门、fresh installed-product读回与独立reconciliation，所以该有界private

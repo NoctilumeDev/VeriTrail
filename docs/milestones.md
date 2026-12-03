@@ -12714,3 +12714,48 @@ human+AI全项目检查。
   doc485成为`VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_FROZEN_REFERENCE`并使projection 1.6成为`FROZEN_CURRENT`。随后必须返回fresh
   CONTROL LOOP，不得在同一资格链进入Oracle、D/E、Fault Model、corpus、harness、攻击、自主长任务、正式global review、外部组件
   接入、Action Layer或Capability Assembly。
+
+## Post-R1首个claim-specific Oracle independence audit 0.1候选（2026-12-03）
+
+- PR #551已将doc487 exact candidate合入
+  `main@7dca406c94b7bf0177f5e4669ad7262b9c9c7398`，tree
+  `cf124764adda56b8bf3a17d32667673131bfcf70`。original Public CI `47072331254`、exact-main Public CI
+  `47082725185`与Browser Smoke `47082725006`均attempt 1 SUCCESS（15/15、15/15、1/1）；8/8 fresh anonymous exact-SHA
+  readback、independent reconciliation、29-artifact finite closeout与integrity全部成立。因此doc485为
+  `VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_FROZEN_REFERENCE`，doc487为qualified history，projection 1.6为`FROZEN_CURRENT`。
+- fresh CONTROL LOOP只选择同一
+  `CASE-GIT-2520-ROOT-TERMINAL-INVENTORY-001 × INTEGRITY-SNAPSHOT-INVENTORY-001`的Oracle independence seam，建立
+  [doc488](488-post-r1-first-claim-specific-oracle-independence-audit-candidate.md)与
+  [machine-readable audit record](post-r1-oracle-independence-audit-0.1.json)。它只判断Git `ls-tree`候选reference path对DUT Python
+  terminal projector关键错误路径的有界因果分离，不把agreement写成Oracle truth。
+- runtime实际为`git version 2.56.1.windows.1`，不是case source的Git项目`v2.52.0`。binary SHA-256、Git for
+  Windows source tag/commit与exact source blobs全部保留为provenance；`SOURCE_TO_BINARY_ATTESTATION_NOT_ESTABLISHED`不得被自动升级。
+- 候选reference与DUT共享Git executable/ODB与exact object graph，所以不能裁决该共享根自身。它与DUT的关键非共享路径是
+  Git C `read_tree/tree_entry/ls-tree`与Python `_parse_tree/_walk_tree/mode-kind projection`；该结论最多准入后继
+  falsifier qualification，不授予Oracle、expected-universe、Claim truth、DUT或Coverage authority。
+- 当前只能记录：
+
+  ```text
+  POST_R1_FIRST_CLAIM_SPECIFIC_ORACLE_INDEPENDENCE_AUDIT_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_1_7_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  POST_R1_ORACLE_QUALIFICATION_NOT_ESTABLISHED
+  POST_R1_ORACLE_FALSIFIER_SUITE_NOT_STARTED
+  POST_R1_COVERAGE_OBLIGATION_CONSTRUCTION_NOT_STARTED
+  POST_R1_COVERAGE_DENOMINATOR_CONSTRUCTION_NOT_STARTED
+  POST_R1_FULFILLMENT_RULE_CONSTRUCTION_NOT_STARTED
+  POST_R1_FAULT_MODEL_NOT_STARTED
+  POST_R1_CORPUS_NOT_STARTED
+  POST_R1_HARNESS_NOT_STARTED
+  POST_R1_ADVERSARIAL_EXECUTION_NOT_STARTED
+  POST_R1_HUMAN_AI_GLOBAL_REVIEW_NOT_STARTED
+  EXTERNAL_OSS_INTEGRATION_NOT_STARTED_NOT_AUTHORIZED
+  CAPABILITY_ASSEMBLY_NOT_STARTED_NOT_AUTHORIZED
+  ACTION_LAYER_PRODUCT_EXPANSION_NOT_AUTHORIZED
+  R2_R6_NOT_STARTED
+  ```
+
+- 本candidate只允许README、AGENTS、doc488、Oracle independence audit JSON、project-state与milestones。完整
+  local/original PR/protected exact-head merge/new exact-main dual gates/fresh readback/independent reconciliation/finite
+  closeout/integrity链成立后，最多冻结本audit、准入该reference path进入falsifier qualification并使projection 1.7
+  生效。随后必须返回fresh CONTROL LOOP；不得在同一资格链启动falsifier、D/E、Fault Model、corpus、harness、DUT
+  attack、外部组件接入、global review、Action Layer、Capability Assembly或R2–R6。

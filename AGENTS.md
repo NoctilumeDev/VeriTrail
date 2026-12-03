@@ -11767,3 +11767,53 @@ D/E、Fault Model、corpus或harness，执行攻击，接入外部工具或启�
   `VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_FROZEN_REFERENCE /
   R1_PROJECT_STATE_PUBLIC_PROJECTION_1_6_FROZEN_CURRENT`生效。随后必须返回fresh CONTROL LOOP；Oracle、D/E、Fault Model、corpus、
   harness、攻击、自主长任务、正式global review、外部组件接入、Action Layer与Capability Assembly均未由本链授权。
+
+### Post-R1首个claim-specific Oracle independence audit 0.1候选
+
+- PR #551已将doc487 exact candidate合入
+  `main@7dca406c94b7bf0177f5e4669ad7262b9c9c7398`，tree
+  `cf124764adda56b8bf3a17d32667673131bfcf70`。original Public CI `47072331254`、exact-main Public CI
+  `47082725185`与Browser Smoke `47082725006`均attempt 1 SUCCESS（15/15、15/15、1/1），没有rerun；8/8 fresh anonymous
+  exact-SHA readback、independent reconciliation、29-artifact finite closeout与post-closeout integrity全部成立。因此doc485现为
+  `VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_FROZEN_REFERENCE`，doc487为qualified history，projection 1.6为
+  `R1_PROJECT_STATE_PUBLIC_PROJECTION_1_6_FROZEN_CURRENT`；PR #549的reader-visible reconciliation失败与原run identity继续保留。
+- fresh CONTROL LOOP从上述exact main重新核对doc292、doc479、doc481、doc484、Case JSON、DUT源码与公开PR后，
+  只建立同一`CASE-GIT-2520-ROOT-TERMINAL-INVENTORY-001 × INTEGRITY-SNAPSHOT-INVENTORY-001`的
+  [doc488](docs/488-post-r1-first-claim-specific-oracle-independence-audit-candidate.md)与
+  [machine-readable audit record](docs/post-r1-oracle-independence-audit-0.1.json)。它只审计Git `ls-tree`候选reference path相对
+  DUT Python raw-tree projector的claim-specific causal independence，不构造expected answer。
+- case source仍绑定Git项目`v2.52.0`；实际runtime工具是`git version 2.56.1.windows.1`，可执行文件SHA-256为
+  `177bc8a9af84fa3a400c694c975fda731d048279c074e1a93947ce8b067ebb48`。Git for Windows source tag、peeled commit、source
+  blobs与binary hash都作provenance；`SOURCE_TO_BINARY_ATTESTATION_NOT_ESTABLISHED`继续保留，不得把case版本写成runtime版本，
+  也不得把source tag写成本地binary build attestation。
+- 候选reference与DUT共享exact Git object graph、Git executable/ODB与object-format semantics；关键非共享路径是Git C
+  `read_tree/tree_entry/ls-tree`与DUT Python `_parse_tree/_walk_tree/mode-kind projection`。这只支持
+  `BOUNDED_CAUSAL_INDEPENDENCE_PATH_IDENTIFIED / REFERENCE_PATH_ADMITTED_FOR_FALSIFIER_QUALIFICATION_ONLY`，不支持
+  `ORACLE_QUALIFIED`、`EXPECTED_UNIVERSE_QUALIFIED`、Claim truth、DUT PASS/BREACH或任何D/E。
+- 当前只能记录：
+
+  ```text
+  POST_R1_FIRST_CLAIM_SPECIFIC_ORACLE_INDEPENDENCE_AUDIT_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_1_7_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  POST_R1_ORACLE_QUALIFICATION_NOT_ESTABLISHED
+  POST_R1_ORACLE_FALSIFIER_SUITE_NOT_STARTED
+  POST_R1_COVERAGE_OBLIGATION_CONSTRUCTION_NOT_STARTED
+  POST_R1_COVERAGE_DENOMINATOR_CONSTRUCTION_NOT_STARTED
+  POST_R1_FULFILLMENT_RULE_CONSTRUCTION_NOT_STARTED
+  POST_R1_FAULT_MODEL_NOT_STARTED
+  POST_R1_CORPUS_NOT_STARTED
+  POST_R1_HARNESS_NOT_STARTED
+  POST_R1_ADVERSARIAL_EXECUTION_NOT_STARTED
+  POST_R1_HUMAN_AI_GLOBAL_REVIEW_NOT_STARTED
+  EXTERNAL_OSS_INTEGRATION_NOT_STARTED_NOT_AUTHORIZED
+  CAPABILITY_ASSEMBLY_NOT_STARTED_NOT_AUTHORIZED
+  ACTION_LAYER_PRODUCT_EXPANSION_NOT_AUTHORIZED
+  R2_R6_NOT_STARTED
+  ```
+
+- 本candidate只允许README、AGENTS、doc488、Oracle independence audit JSON、project-state与milestones。它自己的
+  local/original PR/protected exact-head merge/new exact-main dual gates/fresh anonymous readback/independent reconciliation/
+  finite closeout/integrity全部成立后，最多使`ORACLE_PATH_GIT2520_LS_TREE_001_ADMITTED_FOR_FALSIFIER_QUALIFICATION`与
+  projection 1.7生效。随后必须返回fresh CONTROL LOOP；不得在同一资格链实现falsifier suite、Oracle、D/E、
+  FulfillmentRule、Fault Model、corpus、harness或DUT attack，也不得接入外部组件、启动global review、Action Layer、
+  Capability Assembly或R2–R6。
