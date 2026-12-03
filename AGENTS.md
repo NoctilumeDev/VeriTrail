@@ -11869,3 +11869,48 @@ D/E、Fault Model、corpus或harness，执行攻击，接入外部工具或启�
   `ORACLE_PATH_GIT2520_LS_TREE_001_QUALIFIED_FOR_BOUNDED_EXPECTED_UNIVERSE_CONSTRUCTION`与projection 1.8生效。随后必须返回fresh
   CONTROL LOOP；不得在同一资格链创建ExpectedKnowledgeContract、expected universe、D/E、FulfillmentRule、Fault Model、corpus、
   harness或DUT attack，也不得接入外部组件、启动global review、Action Layer、Capability Assembly或R2–R6。
+
+### Post-R1首个claim-specific ExpectedKnowledgeContract与expected universe qualification 0.1候选
+
+- PR #553已把doc489 exact candidate精确合入
+  `main@35f88161c9722868d5b205b0e9bf7f18bb9e96af`，tree
+  `fc9d1d17e3fd642e13baa81326b219d409c808ac`；original/exact-main Public CI与Browser Smoke均attempt 1 SUCCESS，fresh anonymous
+  readback、independent reconciliation、finite closeout与integrity成立。因此doc489已冻结，reference path已准入有界
+  expected-universe construction，projection 1.8为`FROZEN_CURRENT`。
+- fresh CONTROL LOOP只建立同一`(X,K,Oracle path)`的
+  [doc490](docs/490-post-r1-first-claim-specific-expected-knowledge-contract-candidate.md)、
+  [ExpectedKnowledgeContract](docs/post-r1-expected-knowledge-contract-0.1.json)、
+  [qualification result](docs/post-r1-expected-universe-qualification-0.1.json)、facility与tests。合同在execution前固定预期知识；
+  execution后record只证明同一exact source world能重建该预期，不得反向改写合同。
+- 唯一expected universe是Git 2.52.0 exact root tree的4,682条terminal records：3422 regular、1258 executable、1 symlink、
+  1 gitlink，0 directory与0 duplicate path。四格完整records artifact逐字节相同；4,682不是Coverage denominator。
+- 首次测试入口的`pytest`依赖假设错误与首次construction的Python布尔字面量`NameError`均作为proof-facility failure保留；后继
+  `unittest`与设施修正PASS不覆盖首败，也不升级Oracle、Case或R1 failure。
+- 当前只能记录：
+
+  ```text
+  POST_R1_FIRST_CLAIM_SPECIFIC_ORACLE_FALSIFIER_QUALIFICATION_0_1_FROZEN
+  ORACLE_PATH_GIT2520_LS_TREE_001_QUALIFIED_FOR_BOUNDED_EXPECTED_UNIVERSE_CONSTRUCTION
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_1_8_FROZEN_CURRENT
+  POST_R1_FIRST_CLAIM_SPECIFIC_EXPECTED_KNOWLEDGE_CONTRACT_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  POST_R1_FIRST_CLAIM_SPECIFIC_EXPECTED_UNIVERSE_0_1_CANDIDATE_NOT_QUALIFIED
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_1_9_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  POST_R1_COVERAGE_OBLIGATION_CONSTRUCTION_NOT_STARTED
+  POST_R1_COVERAGE_DENOMINATOR_CONSTRUCTION_NOT_STARTED
+  POST_R1_FULFILLMENT_RULE_CONSTRUCTION_NOT_STARTED
+  POST_R1_FAULT_MODEL_NOT_STARTED
+  POST_R1_CORPUS_NOT_STARTED
+  POST_R1_HARNESS_NOT_STARTED
+  POST_R1_ADVERSARIAL_EXECUTION_NOT_STARTED
+  POST_R1_HUMAN_AI_GLOBAL_REVIEW_NOT_STARTED
+  EXTERNAL_OSS_INTEGRATION_NOT_STARTED_NOT_AUTHORIZED
+  CAPABILITY_ASSEMBLY_NOT_STARTED_NOT_AUTHORIZED
+  ACTION_LAYER_PRODUCT_EXPANSION_NOT_AUTHORIZED
+  R2_R6_NOT_STARTED
+  ```
+
+- 本candidate只允许README、AGENTS、doc490、milestones、contract/result JSON、project-state、qualification script与test。完整
+  local/original PR/protected exact-head merge/new exact-main dual gates/fresh anonymous readback/independent reconciliation/finite
+  closeout/integrity全部成立后，最多冻结本ExpectedKnowledgeContract、资格化本X/K expected universe并使projection 1.9生效。随后
+  必须返回fresh CONTROL LOOP；不得在同一资格链创建CoverageObligation、D/E、FulfillmentRule、Fault Model、corpus、harness或DUT
+  attack，也不得接入外部组件、启动global review、Action Layer、Capability Assembly或R2–R6。

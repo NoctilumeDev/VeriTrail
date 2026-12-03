@@ -1,0 +1,99 @@
+{
+  "schema": "veritrail/post-r1-expected-universe-qualification/0.1",
+  "record_id": "POST_R1_EXPECTED_UNIVERSE_QUALIFICATION_GIT2520_ROOT_TERMINAL_INVENTORY_0_1",
+  "record_state": "CANDIDATE_NOT_QUALIFIED_NOT_FROZEN",
+  "construction": {
+    "exact_base": "35f88161c9722868d5b205b0e9bf7f18bb9e96af",
+    "exact_tree": "fc9d1d17e3fd642e13baa81326b219d409c808ac",
+    "case_id": "CASE-GIT-2520-ROOT-TERMINAL-INVENTORY-001",
+    "claim_id": "INTEGRITY-SNAPSHOT-INVENTORY-001",
+    "oracle_path_id": "ORACLE-PATH-GIT2520-LS-TREE-001"
+  },
+  "contract": {
+    "contract_id": "POST_R1_EXPECTED_KNOWLEDGE_CONTRACT_GIT2520_ROOT_TERMINAL_INVENTORY_0_1",
+    "contract_sha256": "61a3feb95dc47f6d81d563c3b8036dd2913fcdf62e677b3993fd35ef74b221a7"
+  },
+  "execution": {
+    "observed_at": "2026-12-04T01:51:50.498416+08:00",
+    "execution_identity": "e7f4e3e9c5b4486c0f3e1427d4f81eab54da754bd1173052109611b8876ceac0",
+    "runtime": {
+      "python_version": "3.10.6",
+      "python_implementation": "CPython",
+      "python_optimized": false,
+      "python_executable_sha256": "32ce1d2650ea8b9d394f5b8f94677d27888dccdc3713365bf903a8c465c9d776",
+      "git_version": "git version 2.56.1.windows.1",
+      "git_executable_sha256": "177bc8a9af84fa3a400c694c975fda731d048279c074e1a93947ce8b067ebb48"
+    }
+  },
+  "upstream_bindings": [
+    {
+      "name": "case_qualification",
+      "path": "docs/post-r1-case-qualification-0.1.json",
+      "git_blob_sha1": "aa60949df34899837848d33ae109947b33e0ac94",
+      "sha256": "e519ffb72948a046a9bf1abf7c725d7157c5981e326994901d1406bc233ce706"
+    },
+    {
+      "name": "oracle_independence_audit",
+      "path": "docs/post-r1-oracle-independence-audit-0.1.json",
+      "git_blob_sha1": "60a30ca7c570066da15738ee12506d1e544e57a2",
+      "sha256": "698ee2a05a9aa99e0fa94274e526d67c697a39f4e2ab33f39cdd7ed37187cab2"
+    },
+    {
+      "name": "oracle_falsifier_plan",
+      "path": "docs/post-r1-oracle-falsifier-qualification-plan-0.1.json",
+      "git_blob_sha1": "b3e1cafa04b1eca023c7a4fd73ac6c21053e6573",
+      "sha256": "d334a41952bb5929a73dbcbc21fb43507e4c7b592d01397c5a47094ad283f9dc"
+    },
+    {
+      "name": "oracle_falsifier_qualification",
+      "path": "docs/post-r1-oracle-falsifier-qualification-0.1.json",
+      "git_blob_sha1": "95c5489aad95df6f59f1a43a46f8d3c4482c7f2f",
+      "sha256": "340827dcd4ea2af75865a92c90e892b8985a2acab948004c2f1701181bdaa8d8"
+    }
+  ],
+  "source_binding": {
+    "tag_object_sha1": "8273149fa7c8cbc30474b3d0028b62e2a474e152",
+    "peeled_commit_sha1": "9a2fb147f2c61d0cab52c883e7e26f5b7948e3ed",
+    "root_tree_sha1": "94f1ac8de654644ceff7b83c48619d420e6d37b6"
+  },
+  "expected_universe": {
+    "expected_universe_identity": "e964f1a795d0b0731838c68c324a91da52d83806f8d35cf827d0ad670d8970f1",
+    "terminal_entry_count": 4682,
+    "entry_kind_counts": {
+      "EXECUTABLE_BLOB": 1258,
+      "GITLINK": 1,
+      "REGULAR_BLOB": 3422,
+      "SYMLINK_BLOB": 1
+    },
+    "raw_ls_tree_sha256": "545f7ec8186243915d027c2bcfe7b3991ccfc076df90d982bce2b419fad94a61",
+    "canonical_records_sha256": "427931a8ab7b5bc4b853c79c2afc4b38a28c934fba17ad3397b7bd818d121a71",
+    "records_artifact_sha256": "a0f8d291574061e7e6cfd6955fa7f0ec85553a41f6be53a827a7b72bd60a0fd9",
+    "records_artifact_bytes": 1199447
+  },
+  "qualification_result": {
+    "status": "BOUNDED_EXPECTED_UNIVERSE_CONSTRUCTION_QUALIFIED",
+    "oracle_qualification": "QUALIFIED_FOR_THIS_X_K_EXPECTED_UNIVERSE_ONLY",
+    "expected_knowledge_contract_qualified": true,
+    "expected_universe_qualified": true,
+    "future_dut_result_admitted": false,
+    "coverage_obligations_created": false,
+    "dut_attack_executed": false
+  },
+  "unresolved_assumptions": [
+    "SOURCE_TO_BINARY_BUILD_ATTESTATION_NOT_ESTABLISHED",
+    "FUTURE_DUT_WORLD_BINDING_NOT_ESTABLISHED",
+    "FUTURE_EXECUTION_PROFILE_APPLICABILITY_NOT_ESTABLISHED"
+  ],
+  "authority_ceiling": [
+    "EXPECTED_KNOWLEDGE_FOR_THIS_X_K_ONLY",
+    "NO_UNIVERSAL_CLAIM_TRUTH",
+    "NO_DUT_CONFORMS_OR_BREACH",
+    "NO_COVERAGE_OBLIGATION_OR_D_E",
+    "NO_FULFILLMENT_RULE",
+    "NO_FAULT_MODEL_OR_ADVERSARIAL_CORPUS",
+    "NO_DUT_ATTACK",
+    "NO_EXTERNAL_COMPONENT_INTEGRATION",
+    "NO_CAPABILITY_ASSEMBLY_ACTION_LAYER_OR_R2_R6"
+  ],
+  "semantic_projection_sha256": "393ef0539f965baf000ae32501bd09cc220a574753ed1e8433d4cb19fdaef87f"
+}

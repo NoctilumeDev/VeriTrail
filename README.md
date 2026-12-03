@@ -89,15 +89,21 @@ PR #552随后使
 fresh anonymous readback、6/6 raw blob match、3/3 Render、independent reconciliation及28-file finite closeout/integrity成立。因此
 `ORACLE_PATH_GIT2520_LS_TREE_001_ADMITTED_FOR_FALSIFIER_QUALIFICATION`与projection 1.7已经生效。
 
+PR #553已把
+[首个claim-specific Oracle falsifier qualification 0.1](docs/489-post-r1-first-claim-specific-oracle-falsifier-qualification-candidate.md)
+闭合在`main@35f88161c9722868d5b205b0e9bf7f18bb9e96af`：original/exact-main Public CI与Browser Smoke均attempt 1 SUCCESS，
+fresh anonymous readback、independent reconciliation、finite closeout与integrity成立。因此8个协议falsifier与10个critical mutation已经
+把该reference path准入有界expected-universe构造，projection 1.8已经生效；首个设施性能失败及其他proof-facility observations继续
+保持原identity。
+
 fresh CONTROL LOOP现只建立同一`(X,K,Oracle path)`的
-[首个claim-specific Oracle falsifier qualification 0.1 candidate](docs/489-post-r1-first-claim-specific-oracle-falsifier-qualification-candidate.md)、
-[封存计划](docs/post-r1-oracle-falsifier-qualification-plan-0.1.json)与
-[机器可读结果](docs/post-r1-oracle-falsifier-qualification-0.1.json)。8个协议falsifier与10个critical record mutation已在双Python、普通/优化
-四格中各自满足loaded/reached/exercised/causal rejection；首个近二次排序导致的设施超时仍保留。完整资格链闭合以前，当前状态只是
-`POST_R1_FIRST_CLAIM_SPECIFIC_ORACLE_FALSIFIER_QUALIFICATION_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN / `
-`ORACLE_PATH_GIT2520_LS_TREE_001_QUALIFICATION_CANDIDATE_NOT_EFFECTIVE / `
-`R1_PROJECT_STATE_PUBLIC_PROJECTION_1_8_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`；Oracle、expected contract/universe、D/E、Fault Model、
-DUT attack、Capability Assembly与R2–R6仍未开始。
+[首个claim-specific ExpectedKnowledgeContract与expected universe qualification 0.1 candidate](docs/490-post-r1-first-claim-specific-expected-knowledge-contract-candidate.md)、
+[封存合同](docs/post-r1-expected-knowledge-contract-0.1.json)与
+[机器可读资格结果](docs/post-r1-expected-universe-qualification-0.1.json)。四个独立Python execution重建逐字节相同的4,682-record
+artifact；首次`pytest`依赖假设错误与Python布尔字面量`NameError`继续保留。完整资格链闭合以前，当前状态只是
+`POST_R1_FIRST_CLAIM_SPECIFIC_EXPECTED_KNOWLEDGE_CONTRACT_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN / `
+`R1_PROJECT_STATE_PUBLIC_PROJECTION_1_9_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`；D/E、FulfillmentRule、Fault Model、DUT attack、
+Capability Assembly与R2–R6仍未开始。
 
 PR #472已使[same-attempt DerivationEvidence continuity private implementation](docs/411-r1-same-attempt-derivation-evidence-continuity-private-implementation-freeze-publication.md)
 完成原始门、保护合并、exact-main双门、fresh installed-product读回与独立reconciliation，所以该有界private
