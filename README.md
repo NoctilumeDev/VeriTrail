@@ -83,12 +83,21 @@ READBACK_BYTES_PASS / RECONCILIATION_FAILED / NOT_QUALIFIED / NOT_FROZEN`。
 reconciliation、29-artifact finite closeout与integrity闭合在`main@7dca406c94b7bf0177f5e4669ad7262b9c9c7398`。因此doc485现为
 `VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_FROZEN_REFERENCE`，projection 1.6为`FROZEN_CURRENT`；PR #549原reconciliation失败继续保留。
 
-fresh CONTROL LOOP现只建立
-[首个claim-specific Oracle independence audit 0.1 candidate](docs/488-post-r1-first-claim-specific-oracle-independence-audit-candidate.md)与
-[机器可读audit record](docs/post-r1-oracle-independence-audit-0.1.json)。它只识别同一Git 2.52.0 Case下、Git `ls-tree` reference path相对
-DUT Python tree projector的有界因果独立性，并公开共享Git executable/ODB、toolchain provenance与common-mode surface。其完整资格链闭合
-以前，当前状态只是`POST_R1_FIRST_CLAIM_SPECIFIC_ORACLE_INDEPENDENCE_AUDIT_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`；
-Oracle qualification、expected universe、D/E、Fault Model、corpus、harness、DUT attack、Capability Assembly与R2–R6仍未开始。
+PR #552随后使
+[首个claim-specific Oracle independence audit 0.1](docs/488-post-r1-first-claim-specific-oracle-independence-audit-candidate.md)闭合在
+`main@59d9fe40d863eaead38ab25fcc4f4a918a51b96d`：original/exact-main Public CI与Browser Smoke均attempt 1 SUCCESS，9/9
+fresh anonymous readback、6/6 raw blob match、3/3 Render、independent reconciliation及28-file finite closeout/integrity成立。因此
+`ORACLE_PATH_GIT2520_LS_TREE_001_ADMITTED_FOR_FALSIFIER_QUALIFICATION`与projection 1.7已经生效。
+
+fresh CONTROL LOOP现只建立同一`(X,K,Oracle path)`的
+[首个claim-specific Oracle falsifier qualification 0.1 candidate](docs/489-post-r1-first-claim-specific-oracle-falsifier-qualification-candidate.md)、
+[封存计划](docs/post-r1-oracle-falsifier-qualification-plan-0.1.json)与
+[机器可读结果](docs/post-r1-oracle-falsifier-qualification-0.1.json)。8个协议falsifier与10个critical record mutation已在双Python、普通/优化
+四格中各自满足loaded/reached/exercised/causal rejection；首个近二次排序导致的设施超时仍保留。完整资格链闭合以前，当前状态只是
+`POST_R1_FIRST_CLAIM_SPECIFIC_ORACLE_FALSIFIER_QUALIFICATION_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN / `
+`ORACLE_PATH_GIT2520_LS_TREE_001_QUALIFICATION_CANDIDATE_NOT_EFFECTIVE / `
+`R1_PROJECT_STATE_PUBLIC_PROJECTION_1_8_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`；Oracle、expected contract/universe、D/E、Fault Model、
+DUT attack、Capability Assembly与R2–R6仍未开始。
 
 PR #472已使[same-attempt DerivationEvidence continuity private implementation](docs/411-r1-same-attempt-derivation-evidence-continuity-private-implementation-freeze-publication.md)
 完成原始门、保护合并、exact-main双门、fresh installed-product读回与独立reconciliation，所以该有界private
