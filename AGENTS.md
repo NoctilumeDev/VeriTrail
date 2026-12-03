@@ -11926,6 +11926,9 @@ D/E、Fault Model、corpus或harness，执行攻击，接入外部工具或启�
 - doc491固定完整产品架构、三个控制节点、五类产品问题、四本账、合法Outcome、外部组件authority ceiling、M/R1实际完成物与抽象的
   区别、Capability Assembly后的Business Validation，以及每一项技术施工必须回答的八个防漂移问题。它不创建Task IR Schema、
   Planner、Linker、Provider、Action Layer、System Utility certificate或新post-R1义务，也不授权外部组件接入或Capability Assembly。
+- VeriTrail最终提供工程控制平面，不重造Codex、Claude Code或IDE。MCP、HTTP、CLI与本地库都只能是候选transport/adapter；
+  transport不产生Task、Action、Evidence、Verdict或Stage authority。doc491中的候选方法名只解释未来交互形状，不冻结API、MCP tool、
+  Schema或调用顺序，也不授予当前实现权。
 - 当前只能记录：
 
   ```text

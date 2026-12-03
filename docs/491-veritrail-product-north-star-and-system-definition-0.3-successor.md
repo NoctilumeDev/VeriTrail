@@ -214,6 +214,51 @@ review Proposal producer
 每个角色必须有独立role identity、输入、输出、authority ceiling与failure semantics。同一个模型在多个角色中出现，不等于这些角色共享
 资格或权力；同一个自然语言总结也不能替代原始Evidence或Human Seal。
 
+### 5.1 VeriTrail是工程控制平面，不重造IDE
+
+VeriTrail不需要替代Codex、Claude Code、IDE Agent或其他交互产品。它向这些入口和执行能力提供稳定的工程控制协议，使它们能够进入
+受控工程模式：
+
+```text
+ordinary AI coding
+  -> Agent edits code
+  -> Agent self-reports completion
+
+VeriTrail-qualified engineering
+  -> exact task semantics and authority
+  -> controlled capability calls and attempts
+  -> Evidence / provenance / coverage
+  -> qualification and bounded Verdicts
+  -> Outcome / Completion / Utility reconciliation
+```
+
+未接入VeriTrail的Agent仍可能完成真实开发；它的“完成”只是没有进入VeriTrail资格体系，不能获得`VeriTrail-qualified`工程保证。
+
+MCP可以成为一种候选传输与适配入口，但MCP本身不是Task authority、Evidence qualification或工程协议。稳定边界必须位于协议语义中，
+而不是绑定某一种transport：
+
+```text
+MCP / HTTP / CLI / local library
+  -> transport and adapter
+
+Task / identity / authority / evidence / failure contracts
+  -> VeriTrail engineering protocol
+```
+
+未来接口可以出现类似能力：
+
+```text
+create_candidate_task / seal_task
+request_capability / authorize_action
+begin_attempt / submit_observation / submit_artifact
+close_provider_run / qualify / get_verdict
+reconcile_outcome / get_task_completion
+```
+
+这些名称只说明可能的产品交互面，不冻结API、MCP tool、Schema或调用顺序，也不授予当前实现权。实际Human Seal不能被Agent自调用
+冒充；Action Authorization仍须来自明确authority。控制流也不是单向“Agent调用VeriTrail”：VeriTrail未来可以按Sealed Task从
+Capability Provider请求有界工作，再接收其Observation、Artifact或Proposal。
+
 ## 6. 三个独立控制节点
 
 | 控制节点 | 决定什么 | 不代表什么 |

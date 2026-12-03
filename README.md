@@ -19,7 +19,8 @@ AI说任务完成了。**但是，凭什么相信？**
 [最终产品北极星与系统定义0.3 successor candidate](docs/491-veritrail-product-north-star-and-system-definition-0.3-successor.md)修正0.2的
 产品包含关系：VeriTrail本身是模型无关、工具无关的智能工程控制与资格系统，Intent-to-Qualified-Outcome Compiler是其最终产品
 形态描述，VeriTrail Core才是内部有界裁决内核。Qualification、Outcome、Task Completion与System Utility继续分别核账；外部
-Agent、Analyzer和执行工具继续只是可替换能力零件。该candidate只更新长期产品身份与防漂移标准，不创建Task IR Schema、新Claim、
+Agent、Analyzer和执行工具继续只是可替换能力零件。VeriTrail提供工程控制平面而不重造IDE；MCP、HTTP、CLI或本地库可以成为适配
+入口，但transport不产生Task、Evidence或Verdict authority。该candidate只更新长期产品身份与防漂移标准，不创建Task IR Schema、新Claim、
 Action Layer或施工授权，也不启动Capability Assembly；全部最后门闭合以前，0.2仍是当前冻结reference并与其资格历史一起保留。
 当前只能记录为`VERITRAIL_GOAL_AND_METHOD_ROUTE_0_3_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN / `
 `R1_PROJECT_STATE_PUBLIC_PROJECTION_2_0_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。

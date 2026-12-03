@@ -12872,6 +12872,8 @@ human+AI全项目检查。
 - doc491还固定完整产品链、五类产品问题、四本账、合法Outcome、M/R1在最终产品中的真实位置、Business Validation、preventive-rule
   feedback与八个防目标漂移的施工准入问题。它只更新长期产品身份与导航，不创建Task IR Schema、Planner、Linker、Action Layer、
   System Utility certificate或新post-R1义务，不授权外部组件接入或Capability Assembly。
+- VeriTrail最终提供工程控制平面，不重造Codex、Claude Code或IDE；MCP、HTTP、CLI与本地库只是候选transport/adapter，不能产生
+  Task、Action、Evidence、Verdict或Stage authority。doc491中的示例方法名不冻结API、MCP tool、Schema或调用顺序。
 - 首轮local marker reconciliation因doc491只写projection 2.0条件化冻结目标、没有在当前状态块写出精确candidate marker而FAIL；该
   reader-visible缺口已在同一candidate中补齐，首败继续保留，后继PASS不得将它改写成从未发生。
 - 当前只能记录：

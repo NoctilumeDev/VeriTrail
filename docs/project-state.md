@@ -115,6 +115,9 @@ Authorization与Global Baseline / Stage Seal。Qualification不能冒充Specific
 不能冒充正向系统效用。doc491不创建Task IR、Planner、Linker、Action Layer或外部组件接入；doc485在0.3全部最后门闭合以前继续是
 当前冻结reference。
 
+VeriTrail最终提供工程控制平面，不替代Codex、Claude Code或IDE。MCP可以作为候选transport/adapter，但不等于VeriTrail工程协议，
+也不产生Task Semantic、Action、Evidence、Verdict或Stage authority；本文没有创建任何MCP tool、API或Schema。
+
 fresh CONTROL LOOP从上述新exact main重新核对后，只建立[首个claim-specific Oracle independence audit 0.1 candidate](488-post-r1-first-claim-specific-oracle-independence-audit-candidate.md)
 与[机器可读audit record](post-r1-oracle-independence-audit-0.1.json)。对象仍是
 `CASE-GIT-2520-ROOT-TERMINAL-INVENTORY-001 × INTEGRITY-SNAPSHOT-INVENTORY-001`，但当前只审计候选reference path与DUT关键
