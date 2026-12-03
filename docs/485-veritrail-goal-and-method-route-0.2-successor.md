@@ -10,6 +10,9 @@
 > 构造基线：`main@3dffc6c0d67ecfaf3346793f0d5c82331b9b22b9`，tree
 > `356127bc7a86c6a7846576969d1c51d4dad67611`。
 >
+> 当前重新资格化基线：`main@377273d8e5980a16cb147af7daccaec750983445`，tree
+> `973e4553c5280db19f517f49c09d2c4e81c52859`。原构造坐标与#549失败attempt继续保留，不被新基线回填。
+>
 > 影响：`L0_DOCUMENTATION / LONG_TERM_DIRECTION_AND_LAYERING_ONLY`。本文是
 > [目标与方法路线0.1](480-veritrail-goal-and-method-route.md)的versioned successor candidate；它不改写0.1的冻结历史，不创建新的
 > Claim、实验合同、Acceptance Criteria、Task IR Schema、Provider、Action Layer或施工授权，不改变当前post-R1范围与停止条件，
@@ -38,6 +41,17 @@
 2. 用户封存的工程问题是否真的得到解决，以及完整方案是否值得采用。
 
 技术资格不能冒充任务完成，任务完成也不能冒充系统净效用。
+
+### 1.1 重新资格化地基
+
+PR #549旧head `90adab408fae518c073b4aa44c15a44491bb417f`的original Public CI
+`46931123375` / attempt 1以13 SUCCESS、1 FAILURE、1 SKIPPED结束；唯一根失败是未由本candidate修改的Workbench
+dependency audit。该失败保持原identity，不被后继PASS解释成goal-route正文曾经通过。
+
+独立维护PR #550只修复Workbench dev dependency graph，并以original/exact-main Public CI 15/15、Browser Smoke 1/1、
+fresh anonymous readback、independent reconciliation与19-artifact finite closeout闭合在上述新基线。因此该维护最多是
+`WORKBENCH_DEPENDENCY_AUDIT_DEC2026_RECOVERY_QUALIFIED_HISTORY`；它不授予本文资格。本文仍须从新基线重新走完自己的final
+bytes、original PR、protected merge、exact-main、readback、reconciliation与closeout。
 
 ## 2. 第一层：用户价值北极星
 
@@ -402,6 +416,8 @@ POST_R1_COVERAGE_DENOMINATOR_BINDING_CORRECTION_0_1_FROZEN
 POST_R1_CLAIM_INVENTORY_0_1_FROZEN
 POST_R1_FIRST_CLAIM_SPECIFIC_CASE_QUALIFICATION_0_1_FROZEN
 CASE_GIT_2520_ROOT_TERMINAL_INVENTORY_001_QUALIFIED_FOR_BOUNDED_CLAIM_TEST
+PR_549_CURRENT_HEAD_ORIGINAL_PUBLIC_CI_FAILED_RETAINED
+WORKBENCH_DEPENDENCY_AUDIT_DEC2026_RECOVERY_QUALIFIED_HISTORY
 POST_R1_ORACLE_INDEPENDENCE_AUDIT_NOT_STARTED
 POST_R1_COUNTEREXAMPLE_BASELINE_NOT_STARTED_NOT_FROZEN
 POST_R1_HUMAN_AI_GLOBAL_REVIEW_NOT_STARTED

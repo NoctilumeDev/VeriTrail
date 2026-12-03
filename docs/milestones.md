@@ -12647,3 +12647,36 @@ human+AI全项目检查。
   长任务、外部组件接入、Action Layer或Capability Assembly。完整local、original PR、protected exact-head merge、新exact-main gates、
   fresh readback、independent reconciliation与finite closeout全部闭合后，才允许doc485成为当前冻结route reference并使projection 1.6
   生效；随后必须返回fresh CONTROL LOOP，不得在同一资格链中自动进入Oracle或后继施工。
+## Workbench dependency audit 2026-12 recovery qualified history与goal-route rebind（2026-12-03）
+
+- goal-route 0.2 successor PR #549的current-head original Public CI `46931123375` / attempt 1为13 SUCCESS、1 FAILURE、
+  1 SKIPPED。唯一根失败是Workbench required audit；测试、lint与build均通过，固定`npm@11.19.1 audit`随后报告13个
+  vulnerabilities并以exit 1停止。旧head edited run `46929377397`被后继synchronize按concurrency取消；两个run均保留原identity。
+- #549是5-file docs-only candidate，base/head共享未修改的lock SHA-256
+  `ff6b4bb86dbe3c369d29f6230633b7db57c73a650ddc3fe923e6d5c821aa9904`。同一lock与审计命令在2026-11-30的
+  exact-main run `46491816458`仍为0 vulnerabilities；2026-12-01新发布的cross-spawn、glob与minimatch advisories建立
+  shared dependency audit地基失败，不建立goal-route内容回归、worktree原因或代理原因。
+- [文档486](486-workbench-dependency-audit-dec2026-recovery.md)建立独立最小候选：`cross-spawn 7.1.2`、`glob 14.0.7`、
+  `minimatch 11.0.10`。lock只改变root声明与5个必要package nodes；本地fresh install、179/179测试、lint、type-check/build、
+  official-registry audit 0与exact dependency tree均通过。
+- PR #550以`base=3dffc6c0d67ecfaf3346793f0d5c82331b9b22b9 / head=b5ce44cf09309ef8e79476a866ab254598ecf52d`
+  合入`main@377273d8e5980a16cb147af7daccaec750983445`，tree
+  `973e4553c5280db19f517f49c09d2c4e81c52859`。original Public CI `47034830761`、exact-main Public CI
+  `47042227005`与Browser Smoke `47042227033`均attempt 1 SUCCESS（15/15、15/15、1/1）。fresh anonymous exact-SHA
+  doc486 Render/raw及AGENTS/milestones/package/lock raw字节读回、independent reconciliation、19-artifact finite closeout与
+  post-closeout integrity全部PASS；closeout与integrity SHA-256分别为
+  `cc388137722936f8e52e024c46aac4f8ffcc11159c929bb2db0965a0d30cc043`与
+  `e3830986b2b0f19ce39d7ae5f07fb1205c32528d9d108d886b2ece7609c1c319`。
+- 当前记录：
+
+  ```text
+  PR_549_CURRENT_HEAD_ORIGINAL_PUBLIC_CI_FAILED_RETAINED
+  VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  WORKBENCH_DEPENDENCY_AUDIT_DEC2026_RECOVERY_QUALIFIED_HISTORY
+  POST_R1_ORACLE_INDEPENDENCE_AUDIT_NOT_STARTED
+  CAPABILITY_ASSEMBLY_NOT_STARTED_NOT_AUTHORIZED
+  ```
+
+- fresh CONTROL LOOP没有回填#549或继承维护PASS；它只允许同一5-file docs-only goal-route candidate从
+  `main@377273d8e5980a16cb147af7daccaec750983445`重新绑定并取得自己的完整资格。doc485与projection 1.6继续
+  `CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`，不得在同一链中进入Oracle、Capability Assembly或外部组件接入。

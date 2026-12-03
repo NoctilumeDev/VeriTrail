@@ -67,6 +67,12 @@ original/exact-main Public CI `46480490802` / `46491816458`与Browser Smoke `464
 （15/15、15/15、1/1），没有rerun；fresh readback、independent reconciliation、99-artifact finite closeout与integrity已闭合。
 因此首个`(X,K)`对指定Claim的有限检验资格与projection 1.5已经冻结；它仍不证明Claim普遍正确，也不授予Oracle authority或创建D/E。
 
+goal-route successor PR #549旧head的original Public CI `46931123375` / attempt 1随后在未修改的Workbench dependency audit结束为
+13 SUCCESS、1 FAILURE、1 SKIPPED；该失败不建立goal-route正文回归。独立PR #550只把cross-spawn、glob与minimatch dev graph
+收敛到公告范围外，并以original/exact-main Public CI 15/15、Browser Smoke 1/1、fresh anonymous readback、independent
+reconciliation与19-artifact finite closeout闭合在`main@377273d8e5980a16cb147af7daccaec750983445`。该维护现在是qualified history，
+不回填#549；doc485与projection 1.6仍须从这个新exact base重新取得自己的资格。
+
 fresh产品方向CONTROL LOOP现在只建立doc485与projection 1.6 candidate。当前只能记录
 `VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN /
 R1_PROJECT_STATE_PUBLIC_PROJECTION_1_6_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。doc480继续保持冻结reference历史；当前post-R1下一候选仍是

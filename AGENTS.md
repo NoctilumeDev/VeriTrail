@@ -11721,3 +11721,25 @@ D/E、Fault Model、corpus或harness，执行攻击，接入外部工具或启�
 - 本candidate只允许README、AGENTS、doc485、project-state与milestones。它不创建Task IR / Transformation Schema、新Claim、D/E、
   Oracle、Fault Model、corpus、harness或System Utility certificate，不修改runtime、tests、workflow、Core或M/R1历史，也不授权自主
   长任务、外部工具接入、Action Layer或Capability Assembly。完整资格链闭合后必须返回fresh CONTROL LOOP；路线图不得变成scheduler。
+
+### Workbench dependency audit 2026-12 recovery qualified history与goal-route rebind
+
+- goal-route 0.2 successor PR #549当前head `90adab408fae518c073b4aa44c15a44491bb417f`的original Public CI
+  `46931123375` / attempt 1真实结束为13 SUCCESS、1 FAILURE、1 SKIPPED。唯一根失败是required Workbench dependency
+  audit：179项测试、lint、type-check/build均通过，随后`npm@11.19.1 audit`报告13个vulnerabilities（1 moderate、11 high、
+  1 critical）。Starter只因上游失败SKIPPED。该失败保留，禁止rerun洗白；#549继续
+  `VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。
+- PR #549没有修改`web/package.json`或lock；base/head共享lock raw SHA-256
+  `ff6b4bb86dbe3c369d29f6230633b7db57c73a650ddc3fe923e6d5c821aa9904`。同一exact main与同一审计命令在
+  2026-11-30的exact-main run `46491816458`仍为0 vulnerabilities；2026-12-01发布的cross-spawn、glob与minimatch
+  advisories因此只重开Workbench dev dependency audit地基，不击穿goal-route正文语义。
+- [文档486](docs/486-workbench-dependency-audit-dec2026-recovery.md)只把`cross-spawn`收敛到`7.1.2`、`glob`收敛到
+  `14.0.7`、`minimatch`收敛到`11.0.10`，并保留exact override；没有升级其他工具链、修改workflow或降低audit。
+  PR #550以`base=3dffc6c0d67ecfaf3346793f0d5c82331b9b22b9 / head=b5ce44cf09309ef8e79476a866ab254598ecf52d`
+  合入`main@377273d8e5980a16cb147af7daccaec750983445`，tree
+  `973e4553c5280db19f517f49c09d2c4e81c52859`。original/exact-main Public CI与Browser Smoke均attempt 1 SUCCESS
+  （15/15、15/15、1/1）；fresh anonymous exact-SHA Render/raw readback、independent reconciliation、19-artifact finite closeout与
+  post-closeout integrity已经闭合。因此当前是`WORKBENCH_DEPENDENCY_AUDIT_DEC2026_RECOVERY_QUALIFIED_HISTORY`。
+- fresh CONTROL LOOP没有回填#549的失败，也没有从维护PASS推导goal-route PASS。它只允许同一5-file docs-only candidate以
+  `main@377273d8e5980a16cb147af7daccaec750983445`为新的requalification base重新取得local/original/exact-main/readback/
+  reconciliation/closeout资格。doc485与projection 1.6继续是`CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`；Oracle与Capability Assembly仍未授权。

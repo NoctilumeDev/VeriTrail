@@ -11,6 +11,10 @@ projection_contract: R1_PROJECT_STATE_PUBLIC_PROJECTION_1_6
 projection_status_rule: IF_DOC485_ALL_FINAL_GATES_CLOSED_THEN_FROZEN_CURRENT_ELSE_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
 construction_exact_base: 3dffc6c0d67ecfaf3346793f0d5c82331b9b22b9
 construction_tree: 356127bc7a86c6a7846576969d1c51d4dad67611
+requalification_exact_base: 377273d8e5980a16cb147af7daccaec750983445
+requalification_tree: 973e4553c5280db19f517f49c09d2c4e81c52859
+workbench_dependency_audit_dec2026_recovery: QUALIFIED_HISTORY
+pr_549_original_gate: FAILED_RETAINED_NOT_QUALIFIED
 last_qualified_projection: R1_PROJECT_STATE_PUBLIC_PROJECTION_1_5_FROZEN_CURRENT
 post_r1_qualification_contract_0_1: FROZEN_QUALIFIED_HISTORY
 coverage_denominator_binding_correction_0_1: DOC481_FROZEN_QUALIFIED_HISTORY
@@ -37,6 +41,12 @@ CASE_GIT_2520_ROOT_TERMINAL_INVENTORY_001_QUALIFIED_FOR_BOUNDED_CLAIM_TEST
 
 它仍不证明universal Claim truth；Oracle、Corpus、Fault Model、具体CoverageDenominator、FulfillmentRule、harness与counterexample
 baseline仍未创建、未执行、未冻结。
+
+PR #549旧head的original Public CI `46931123375` / attempt 1在未修改的Workbench dependency audit失败；该事实继续保留。
+独立PR #550已把最小dev dependency修复合入
+`main@377273d8e5980a16cb147af7daccaec750983445`，tree `973e4553c5280db19f517f49c09d2c4e81c52859`，并完成自身
+original/exact-main双门、Browser Smoke、fresh anonymous readback、independent reconciliation与19-artifact closeout。因此依赖恢复
+现在是qualified history，但不回填#549，也不替doc485取得资格；projection 1.6必须从该新exact base重新闭合自己的资格链。
 
 新的[目标、产品分层与方法路线0.2 successor](485-veritrail-goal-and-method-route-0.2-successor.md)只在长期方向层把用户价值、完整产品、
 VeriTrail内核与外部能力生态分开；固定三个独立控制节点、四本账、Transformation纪律、Qualified Linking与preventive-rule
