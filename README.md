@@ -4,8 +4,8 @@
 
 AI说任务完成了。**但是，凭什么相信？**
 
-验迹是一个本地运行的开源工程证据核验工作台。它根据事先封存的验收条件与实际证据，独立计算验收结论，
-而不是直接把测试通过、CI绿灯或AI的完成声明当成验收通过。
+验迹当前以本地运行的开源工程证据核验工作台形态交付；它的最终产品北极星是一套模型无关、工具无关的智能工程控制与资格系统。
+当前实现根据事先封存的验收条件与实际证据独立计算验收结论，而不是直接把测试通过、CI绿灯或AI的完成声明当成验收通过。
 
 如果AI让代码生产越来越快，验收却始终依赖同比例增加审查劳动，验证就可能成为新的瓶颈。
 验迹希望把能够事先约定的验证义务交给可复用的规则，让人集中处理仍需判断的问题。这是长期产品方向，不是已经验证的规模收益。
@@ -16,10 +16,13 @@ AI说任务完成了。**但是，凭什么相信？**
 源码审查辅助、运行与测试证据采集、验证调度仍处于不同研究或开发阶段，具体进度见[扩展构想与研究状态](#系统家族与未来边界)。
 
 长期产品方向继续以“可靠、可行动地处理真实工程问题”为最高层用户价值。新的
-[目标、产品分层与方法路线0.2 successor candidate](docs/485-veritrail-goal-and-method-route-0.2-successor.md)把完整产品解释为
-Intent-to-Qualified-Outcome工程体系，并把VeriTrail限定为其中的语义、身份、证据、资格、权限边界与裁决内核；Qualification、
-Outcome、Task Completion与System Utility必须分别核账。该candidate只是versioned navigation successor，不创建Task IR Schema、
-新Claim、Action Layer或施工授权，也不启动Capability Assembly。
+[最终产品北极星与系统定义0.3 successor candidate](docs/491-veritrail-product-north-star-and-system-definition-0.3-successor.md)修正0.2的
+产品包含关系：VeriTrail本身是模型无关、工具无关的智能工程控制与资格系统，Intent-to-Qualified-Outcome Compiler是其最终产品
+形态描述，VeriTrail Core才是内部有界裁决内核。Qualification、Outcome、Task Completion与System Utility继续分别核账；外部
+Agent、Analyzer和执行工具继续只是可替换能力零件。该candidate只更新长期产品身份与防漂移标准，不创建Task IR Schema、新Claim、
+Action Layer或施工授权，也不启动Capability Assembly；全部最后门闭合以前，0.2仍是当前冻结reference并与其资格历史一起保留。
+当前只能记录为`VERITRAIL_GOAL_AND_METHOD_ROUTE_0_3_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN / `
+`R1_PROJECT_STATE_PUBLIC_PROJECTION_2_0_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。
 
 当前R1边界：PR #544已经把
 [Post-R1 counterexample qualification contract 0.1](docs/479-post-r1-counterexample-qualification-contract.md)与

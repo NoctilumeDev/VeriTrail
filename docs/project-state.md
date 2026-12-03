@@ -7,8 +7,8 @@
 ## 投影身份
 
 ```text
-projection_contract: R1_PROJECT_STATE_PUBLIC_PROJECTION_1_9
-projection_status_rule: IF_DOC490_ALL_FINAL_GATES_CLOSED_THEN_FROZEN_CURRENT_ELSE_EXPECTED_KNOWLEDGE_CONTRACT_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+projection_contract: R1_PROJECT_STATE_PUBLIC_PROJECTION_2_0
+projection_status_rule: IF_DOC491_ALL_FINAL_GATES_CLOSED_THEN_FROZEN_CURRENT_ELSE_GOAL_ROUTE_0_3_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
 construction_exact_base: 3dffc6c0d67ecfaf3346793f0d5c82331b9b22b9
 construction_tree: 356127bc7a86c6a7846576969d1c51d4dad67611
 requalification_exact_base: 377273d8e5980a16cb147af7daccaec750983445
@@ -21,6 +21,8 @@ oracle_falsifier_qualification_exact_base: 59d9fe40d863eaead38ab25fcc4f4a918a51b
 oracle_falsifier_qualification_tree: 954a5069c9a4406ca9d3306f57464ddd08673485
 expected_knowledge_contract_exact_base: 35f88161c9722868d5b205b0e9bf7f18bb9e96af
 expected_knowledge_contract_tree: fc9d1d17e3fd642e13baa81326b219d409c808ac
+product_north_star_0_3_exact_base: 6e27b51f6694a45ccfaf3c118d84ef688e45d598
+product_north_star_0_3_tree: d8351b5f3fd2cf28d28abab43ebfeae74e56dabc
 workbench_dependency_audit_dec2026_recovery: QUALIFIED_HISTORY
 pr_549_qualification: MERGED_EXACT_MAIN_DUAL_GATES_AND_READBACK_PASS_RECONCILIATION_FAILED_NOT_QUALIFIED_NOT_FROZEN
 last_qualified_projection: R1_PROJECT_STATE_PUBLIC_PROJECTION_1_8_FROZEN_CURRENT
@@ -30,7 +32,8 @@ external_source_material_inventory_0_1: DOC482_FROZEN_QUALIFIED_HISTORY
 claim_inventory_0_1: DOC483_FROZEN_QUALIFIED_HISTORY
 first_claim_specific_case_qualification_0_1: DOC484_FROZEN_QUALIFIED_HISTORY
 goal_and_method_route_0_1: DOC480_FROZEN_QUALIFIED_HISTORY
-goal_and_method_route_0_2_successor: DOC485_FROZEN_REFERENCE
+goal_and_method_route_0_2_successor: DOC485_FROZEN_REFERENCE_UNTIL_DOC491_QUALIFIED
+goal_and_method_route_0_3_successor: DOC491_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
 dispatch_history_reader_visible_correction: DOC487_QUALIFIED_HISTORY
 first_claim_specific_oracle_independence_audit_0_1: DOC488_FROZEN_QUALIFIED_HISTORY
 first_claim_specific_oracle_falsifier_qualification_0_1: DOC489_FROZEN_QUALIFIED_HISTORY
@@ -80,27 +83,37 @@ Public CI与Browser Smoke均attempt 1 SUCCESS（15/15、15/15、1/1），8/8 fre
 29-artifact closeout与integrity成立。因此doc485是`VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_FROZEN_REFERENCE`，doc487是qualified
 history，projection 1.6是`FROZEN_CURRENT`。PR #549原失败world没有被回填或洗白。
 
-## 当前方向校准与post-R1 seam
+## 当前产品身份校准与post-R1 seam
 
-长期产品方向使用三层主体与一个外部生态：
+doc485已经正确固定三个控制节点、四本账、Transformation、Qualified Linking与preventive-rule promotion，但它把VeriTrail放在
+Intent-to-Qualified-Outcome完整产品内部，并限定为语义、身份、Evidence、Qualification、authority与Verdict内核。M0–M14和R1的
+实际完成物构成该包含关系的反例：VeriTrail已经拥有执行、观察、持久化、比较、实验分析、Workbench、源码知识派生、Coverage与
+private composition等系统职责。
+
+新的[最终产品北极星与系统定义0.3 successor](491-veritrail-product-north-star-and-system-definition-0.3-successor.md)只version bump
+`PRODUCT_IDENTITY_AND_CONTAINMENT`：
 
 ```text
 用户价值
   -> 可靠、可行动地处理真实工程问题
 
-完整产品模型
-  -> Intent-to-Qualified-Outcome Compiler
+VeriTrail最终产品
+  -> 模型无关、工具无关的智能工程控制与资格系统
 
-VeriTrail内核
-  -> semantic / identity / evidence / qualification / authority / verdict
+Intent-to-Qualified-Outcome Compiler
+  -> VeriTrail最终产品形态的统一描述
+
+VeriTrail Core
+  -> identity / evidence / sufficiency / deterministic bounded Verdict内核
 
 外部能力生态
-  -> Agent / Analyzer / Provider / tests / browser / runtime / CI
+  -> 可替换Agent / Analyzer / Provider / tests / browser / runtime / CI
 ```
 
-完整产品必须分别输出`Qualification / Outcome / Task Completion / System Utility`，并区分Task Semantic Seal、Action
+完整产品继续分别输出`Qualification / Outcome / Task Completion / System Utility`，并区分Task Semantic Seal、Action
 Authorization与Global Baseline / Stage Seal。Qualification不能冒充Specification correctness，组件资格不能冒充组合资格，组合资格也
-不能冒充正向系统效用。
+不能冒充正向系统效用。doc491不创建Task IR、Planner、Linker、Action Layer或外部组件接入；doc485在0.3全部最后门闭合以前继续是
+当前冻结reference。
 
 fresh CONTROL LOOP从上述新exact main重新核对后，只建立[首个claim-specific Oracle independence audit 0.1 candidate](488-post-r1-first-claim-specific-oracle-independence-audit-candidate.md)
 与[机器可读audit record](post-r1-oracle-independence-audit-0.1.json)。对象仍是
@@ -134,6 +147,7 @@ POST_R1_FIRST_CLAIM_SPECIFIC_CASE_QUALIFICATION_0_1_FROZEN
 CASE_GIT_2520_ROOT_TERMINAL_INVENTORY_001_QUALIFIED_FOR_BOUNDED_CLAIM_TEST
 VERITRAIL_GOAL_AND_METHOD_ROUTE_0_1_FROZEN_REFERENCE
 VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_FROZEN_REFERENCE
+VERITRAIL_GOAL_AND_METHOD_ROUTE_0_3_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
 R1_PROJECT_STATE_PUBLIC_PROJECTION_1_8_FROZEN_CURRENT
 VERITRAIL_GOAL_ROUTE_0_2_DISPATCH_HISTORY_CORRECTION_QUALIFIED_HISTORY
 POST_R1_FIRST_CLAIM_SPECIFIC_ORACLE_INDEPENDENCE_AUDIT_0_1_FROZEN
@@ -142,6 +156,7 @@ POST_R1_FIRST_CLAIM_SPECIFIC_ORACLE_FALSIFIER_QUALIFICATION_0_1_FROZEN
 POST_R1_FIRST_CLAIM_SPECIFIC_EXPECTED_KNOWLEDGE_CONTRACT_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
 POST_R1_FIRST_CLAIM_SPECIFIC_EXPECTED_UNIVERSE_0_1_CANDIDATE_NOT_QUALIFIED
 R1_PROJECT_STATE_PUBLIC_PROJECTION_1_9_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+R1_PROJECT_STATE_PUBLIC_PROJECTION_2_0_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
 POST_R1_UNIVERSAL_CLAIM_TRUTH_QUALIFICATION_NOT_ESTABLISHED
 POST_R1_ADDITIONAL_CASE_QUALIFICATIONS_NOT_PRECOMMITTED
 POST_R1_ORACLE_QUALIFICATION_NOT_ESTABLISHED_OUTSIDE_THIS_X_K

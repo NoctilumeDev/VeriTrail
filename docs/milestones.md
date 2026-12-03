@@ -12854,3 +12854,46 @@ human+AI全项目检查。
   成立后，最多冻结本ExpectedKnowledgeContract、资格化本X/K expected universe并使projection 1.9生效。随后必须返回fresh
   CONTROL LOOP；不得在同一资格链创建CoverageObligation、D/E、FulfillmentRule、Fault Model、corpus、harness或DUT attack，接入
   外部组件，或启动global review、Action Layer、Capability Assembly或R2–R6。
+
+## VeriTrail最终产品北极星与系统定义0.3 successor候选（2026-12-04）
+
+- fresh产品身份CONTROL LOOP从`main@6e27b51f6694a45ccfaf3c118d84ef688e45d598`、tree
+  `d8351b5f3fd2cf28d28abab43ebfeae74e56dabc`重新核对doc485、M0–M14实际完成物与R1 terminal chain。0.2固定的三个控制节点、
+  四本账、Transformation、Qualified Linking与preventive-rule promotion继续成立；被新反例击穿的只是
+  `PRODUCT_IDENTITY_AND_CONTAINMENT`。
+- 具体反例是：doc485把VeriTrail限定为完整Intent-to-Qualified-Outcome产品内部的验证内核，但M0–M14已经建立封存、执行、观察、
+  Evidence、持久化、Comparison、Pairing、Batch、受控项目命令、完整自举、真实项目、Workbench、审计和发布，R1又建立exact
+  SourceSnapshot、CodeFacts、Relations、ReviewSlices、CoverageLedger、same-attempt continuity、carrier/manifest、admission与private
+  global composition。整个VeriTrail不能被等同为内部Core。
+- 新的[doc491](491-veritrail-product-north-star-and-system-definition-0.3-successor.md)修正为：VeriTrail是最终的模型无关、工具无关智能
+  工程控制与资格系统；Intent-to-Qualified-Outcome Compiler是该产品最终形态的统一描述；VeriTrail Core才是内部有界确定性裁决内核。
+  外部Agent、Analyzer和执行工具继续只是可替换能力零件，不获得Task Semantic、Oracle、Coverage、Verdict、Task Completion或Stage
+  Seal authority。
+- doc491还固定完整产品链、五类产品问题、四本账、合法Outcome、M/R1在最终产品中的真实位置、Business Validation、preventive-rule
+  feedback与八个防目标漂移的施工准入问题。它只更新长期产品身份与导航，不创建Task IR Schema、Planner、Linker、Action Layer、
+  System Utility certificate或新post-R1义务，不授权外部组件接入或Capability Assembly。
+- 首轮local marker reconciliation因doc491只写projection 2.0条件化冻结目标、没有在当前状态块写出精确candidate marker而FAIL；该
+  reader-visible缺口已在同一candidate中补齐，首败继续保留，后继PASS不得将它改写成从未发生。
+- 当前只能记录：
+
+  ```text
+  VERITRAIL_GOAL_AND_METHOD_ROUTE_0_1_FROZEN_QUALIFIED_HISTORY
+  VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_FROZEN_REFERENCE
+  VERITRAIL_GOAL_AND_METHOD_ROUTE_0_3_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_1_8_FROZEN_CURRENT
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_1_9_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_2_0_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  POST_R1_FIRST_CLAIM_SPECIFIC_EXPECTED_KNOWLEDGE_CONTRACT_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  POST_R1_FIRST_CLAIM_SPECIFIC_EXPECTED_UNIVERSE_0_1_CANDIDATE_NOT_QUALIFIED
+  POST_R1_COUNTEREXAMPLE_BASELINE_NOT_STARTED_NOT_FROZEN
+  POST_R1_HUMAN_AI_GLOBAL_REVIEW_NOT_STARTED
+  CAPABILITY_ASSEMBLY_NOT_STARTED_NOT_AUTHORIZED
+  EXTERNAL_OSS_INTEGRATION_NOT_STARTED_NOT_AUTHORIZED
+  ACTION_LAYER_PRODUCT_EXPANSION_NOT_AUTHORIZED
+  ```
+
+- 本candidate只允许README、AGENTS、doc491、project-state与milestones。doc480、doc485、doc487、doc490及全部post-R1
+  machine-readable records保持exact bytes不变。只有doc491自己的local、original PR、protected exact-head merge、新exact-main gates、
+  fresh readback、independent reconciliation、finite closeout与integrity全部成立后，0.3才可成为当前冻结北极星reference并使projection
+  2.0生效；doc485随后保留为qualified history。之后必须返回fresh CONTROL LOOP，不得在同一资格链恢复doc490、创建D/E、启动攻击、
+  global review、Capability Assembly、外部组件接入、Action Layer或R2–R6。

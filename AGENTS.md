@@ -11914,3 +11914,37 @@ D/E、Fault Model、corpus或harness，执行攻击，接入外部工具或启�
   closeout/integrity全部成立后，最多冻结本ExpectedKnowledgeContract、资格化本X/K expected universe并使projection 1.9生效。随后
   必须返回fresh CONTROL LOOP；不得在同一资格链创建CoverageObligation、D/E、FulfillmentRule、Fault Model、corpus、harness或DUT
   attack，也不得接入外部组件、启动global review、Action Layer、Capability Assembly或R2–R6。
+
+### VeriTrail最终产品北极星与系统定义0.3 successor候选
+
+- fresh产品身份CONTROL LOOP从`main@6e27b51f6694a45ccfaf3c118d84ef688e45d598`重新核对doc485、M0–M14实际完成物与R1
+  terminal chain后，发现0.2把VeriTrail限定为完整Intent-to-Qualified-Outcome产品内部的验证内核，与现有系统已经包含执行、观察、
+  Bundle/Catalog、Comparison/Pairing/Batch、真实项目自举、Workbench、源码知识派生、Coverage与private composition的事实冲突。
+- 新的[doc491](docs/491-veritrail-product-north-star-and-system-definition-0.3-successor.md)只version bump
+  `PRODUCT_IDENTITY_AND_CONTAINMENT`：VeriTrail是最终产品；Intent-to-Qualified-Outcome Compiler是其最终产品形态描述；
+  VeriTrail Core才是内部负责identity、Evidence integrity、coverage/sufficiency与有界确定性Verdict的裁决内核。
+- doc491固定完整产品架构、三个控制节点、五类产品问题、四本账、合法Outcome、外部组件authority ceiling、M/R1实际完成物与抽象的
+  区别、Capability Assembly后的Business Validation，以及每一项技术施工必须回答的八个防漂移问题。它不创建Task IR Schema、
+  Planner、Linker、Provider、Action Layer、System Utility certificate或新post-R1义务，也不授权外部组件接入或Capability Assembly。
+- 当前只能记录：
+
+  ```text
+  VERITRAIL_GOAL_AND_METHOD_ROUTE_0_1_FROZEN_QUALIFIED_HISTORY
+  VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_FROZEN_REFERENCE
+  VERITRAIL_GOAL_AND_METHOD_ROUTE_0_3_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_1_8_FROZEN_CURRENT
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_1_9_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_2_0_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  POST_R1_FIRST_CLAIM_SPECIFIC_EXPECTED_KNOWLEDGE_CONTRACT_0_1_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  POST_R1_COUNTEREXAMPLE_BASELINE_NOT_STARTED_NOT_FROZEN
+  POST_R1_HUMAN_AI_GLOBAL_REVIEW_NOT_STARTED
+  CAPABILITY_ASSEMBLY_NOT_STARTED_NOT_AUTHORIZED
+  EXTERNAL_OSS_INTEGRATION_NOT_STARTED_NOT_AUTHORIZED
+  ACTION_LAYER_PRODUCT_EXPANSION_NOT_AUTHORIZED
+  ```
+
+- 本candidate只允许README、AGENTS、doc491、project-state与milestones。doc480、doc485、doc487、doc490与全部post-R1
+  machine-readable records必须保持exact bytes不变。完整local/original PR/protected exact-head merge/new exact-main gates/fresh
+  readback/independent reconciliation/finite closeout/integrity全部成立后，最多使doc491成为当前冻结北极星reference并使projection 2.0
+  生效；doc485随后保留为qualified history。之后必须返回fresh CONTROL LOOP，不得在同一资格链恢复doc490、创建D/E、启动攻击、
+  global review、Capability Assembly、外部组件接入、Action Layer或R2–R6。
