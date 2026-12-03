@@ -11679,3 +11679,21 @@ D/E、Fault Model、corpus或harness，执行攻击，接入外部工具或启�
   不证明Claim普遍正确，不授予Oracle authority，不创建D/E、FulfillmentRule、Fault Model、corpus或harness，不执行DUT攻击，
   不预设后继Case数量，也不启动外部组件接入、public Review、正式human+AI全项目复核或R2–R6。本candidate只允许README、
   AGENTS、doc484、Case Qualification JSON、project-state与milestones；完整资格链闭合后必须返回fresh CONTROL LOOP。
+
+### Workbench dependency audit 2026-12 recovery候选
+
+- goal-route 0.2 successor PR #549当前head `90adab408fae518c073b4aa44c15a44491bb417f`的original Public CI
+  `46931123375` / attempt 1真实结束为13 SUCCESS、1 FAILURE、1 SKIPPED。唯一根失败是required Workbench dependency
+  audit：179项测试、lint、type-check/build均通过，随后`npm@11.19.1 audit`报告13个vulnerabilities（1 moderate、11 high、
+  1 critical）。Starter只因上游失败SKIPPED。该失败保留，禁止rerun洗白；#549继续
+  `VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。
+- PR #549没有修改`web/package.json`或lock；base/head共享lock raw SHA-256
+  `ff6b4bb86dbe3c369d29f6230633b7db57c73a650ddc3fe923e6d5c821aa9904`。同一exact main与同一审计命令在
+  2026-11-30的exact-main run `46491816458`仍为0 vulnerabilities；2026-12-01发布的cross-spawn、glob与minimatch
+  advisories因此只重开Workbench dev dependency audit地基，不击穿goal-route正文语义。
+- [文档486](docs/486-workbench-dependency-audit-dec2026-recovery.md)只把`cross-spawn`收敛到`7.1.2`、`glob`收敛到
+  `14.0.7`、`minimatch`收敛到`11.0.10`，并保留exact override；没有升级其他工具链、修改workflow或降低audit。
+  当前只能记录`WORKBENCH_DEPENDENCY_AUDIT_DEC2026_RECOVERY_CANDIDATE_NOT_QUALIFIED`。
+- 本candidate只允许AGENTS、doc486、milestones与两个web dependency文件。其local/original PR/protected merge/new
+  exact-main双门、fresh anonymous readback、independent reconciliation与finite closeout全部闭合后，才成为qualified history。
+  随后必须返回fresh CONTROL LOOP；#549须从新的exact main重新绑定并取得自己的资格，维护PASS不能回填其旧失败。
