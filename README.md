@@ -67,17 +67,23 @@ original/exact-main Public CI `46480490802` / `46491816458`与Browser Smoke `464
 （15/15、15/15、1/1），没有rerun；fresh readback、independent reconciliation、99-artifact finite closeout与integrity已闭合。
 因此首个`(X,K)`对指定Claim的有限检验资格与projection 1.5已经冻结；它仍不证明Claim普遍正确，也不授予Oracle authority或创建D/E。
 
-goal-route successor PR #549旧head的original Public CI `46931123375` / attempt 1随后在未修改的Workbench dependency audit结束为
-13 SUCCESS、1 FAILURE、1 SKIPPED；该失败不建立goal-route正文回归。独立PR #550只把cross-spawn、glob与minimatch dev graph
-收敛到公告范围外，并以original/exact-main Public CI 15/15、Browser Smoke 1/1、fresh anonymous readback、independent
-reconciliation与19-artifact finite closeout闭合在`main@377273d8e5980a16cb147af7daccaec750983445`。该维护现在是qualified history，
-不回填#549；doc485与projection 1.6仍须从这个新exact base重新取得自己的资格。
+goal-route successor PR #549旧head的original Public CI `46931123375` / attempt 1在未修改的Workbench dependency audit结束为
+13 SUCCESS、1 FAILURE、1 SKIPPED；更早的edited run `46929377397`存在并被后继`synchronize`按concurrency取消。独立PR #550只把
+cross-spawn、glob与minimatch dev graph收敛到公告范围外，并以自己的完整资格链闭合在
+`main@377273d8e5980a16cb147af7daccaec750983445`；该维护是qualified history，不回填#549。
 
-fresh产品方向CONTROL LOOP现在只建立doc485与projection 1.6 candidate。当前只能记录
-`VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN /
-R1_PROJECT_STATE_PUBLIC_PROJECTION_1_6_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`。doc480继续保持冻结reference历史；当前post-R1下一候选仍是
-同一`(X,K)`的claim-specific Oracle independence audit，但doc485不授权在本资格链中进入Oracle、D/E、Fault Model、corpus、
-harness、攻击、自主长任务、组件接入、public Review、正式human+AI全项目复核或R2–R6。
+PR #549随后从修复后main重新绑定，current-head original Public CI `47051383072`、exact-main Public CI `47059695013`与
+Browser Smoke `47059695016`均attempt 1 SUCCESS（15/15、15/15、1/1），并合入
+`main@9f407c3272d7181a531d56a67ed0fb8479487965`。fresh exact-SHA raw/Render readback字节也成立；但独立reconciliation发现
+AGENTS与milestones把edited run错误写成“没有创建”，所以#549保持`MERGED / EXACT_MAIN_DUAL_GATES_PASS /
+READBACK_BYTES_PASS / RECONCILIATION_FAILED / NOT_QUALIFIED / NOT_FROZEN`。
+
+fresh CONTROL LOOP现只建立
+[dispatch-history reader-visible correction与freeze publication candidate](docs/487-veritrail-goal-route-dispatch-history-reader-visible-correction-and-freeze.md)。
+doc487完整local/original/protected-merge/exact-main/readback/reconciliation/closeout链闭合后，才允许doc485成为
+`VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_FROZEN_REFERENCE`并使projection 1.6成为`FROZEN_CURRENT`。在此以前两者继续
+`CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`；doc480保持冻结reference历史，Oracle、D/E、Fault Model、corpus、harness、攻击、自主长任务、
+组件接入、public Review、正式human+AI全项目复核与R2–R6均未获本链授权。
 
 PR #472已使[same-attempt DerivationEvidence continuity private implementation](docs/411-r1-same-attempt-derivation-evidence-continuity-private-implementation-freeze-publication.md)
 完成原始门、保护合并、exact-main双门、fresh installed-product读回与独立reconciliation，所以该有界private

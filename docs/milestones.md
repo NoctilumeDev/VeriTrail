@@ -12638,10 +12638,10 @@ human+AI全项目检查。
   错把Markdown中的单反斜线LaTeX公式匹配为双反斜线字面量，只在`qualified_linking`一项得到false并以FAIL终止；正文公式实际存在。
   三者都是proof-facility failure，不改变candidate语义或任何资格；后继修正检查不得把它们回填为“未发生”。
 - PR #549首个head `ee1b45b40a892bd34768352df7caf6bcb5c8a875`、tree
-  `531f70dadae07bb80a47a07a72722e55775f5010`建立后，`pull_request opened`没有创建任何workflow run；仓库Actions与Public CI
-  workflow均为enabled/active。随后按workflow显式支持的`pull_request edited`事件在PR正文保留dispatch observation，仍没有创建run。
-  两次外部调度观察固定为`NO_WORKFLOW_RUN_CREATED / LOWER_CAUSE_UNKNOWN / ORIGINAL_GATES_NOT_EXECUTED /
-  NOT_QUALIFIED`；后继`synchronize`即使成功也不得覆盖该历史，且`workflow_dispatch`不得冒充original PR gate。
+  `531f70dadae07bb80a47a07a72722e55775f5010`建立后，最初检查没有立即观察到`pull_request opened` run；仓库Actions与Public CI
+  workflow均为enabled/active，lower cause保持`UNKNOWN`。后继`pull_request edited`事件实际建立Public CI run
+  `46929377397` / attempt 1，随后被`synchronize`活动按concurrency取消；取消不删除run identity。不得把瞬时未观察升级成“从未创建”，
+  也不得用后继`synchronize`成功或`workflow_dispatch`覆盖原事件身份。
 - 本candidate只允许README、AGENTS、doc485、project-state与milestones。它不创建Task IR / Transformation Schema、新Claim、D/E、
   Oracle、Fault Model、corpus、harness或System Utility certificate，不修改runtime、tests、workflow、Core或M/R1历史，也不授权自主
   长任务、外部组件接入、Action Layer或Capability Assembly。完整local、original PR、protected exact-head merge、新exact-main gates、
@@ -12680,3 +12680,37 @@ human+AI全项目检查。
 - fresh CONTROL LOOP没有回填#549或继承维护PASS；它只允许同一5-file docs-only goal-route candidate从
   `main@377273d8e5980a16cb147af7daccaec750983445`重新绑定并取得自己的完整资格。doc485与projection 1.6继续
   `CANDIDATE_NOT_QUALIFIED_NOT_FROZEN`，不得在同一链中进入Oracle、Capability Assembly或外部组件接入。
+
+## Goal-route 0.2 dispatch-history reader-visible correction候选（2026-12-03）
+
+- PR #549后继current head `c452bfd100b935265eec8e6c7ae11b275c3ad5c6`的original Public CI `47051383072` / attempt 1为
+  15/15 SUCCESS；protected exact-head merge进入`main@9f407c3272d7181a531d56a67ed0fb8479487965`，tree
+  `c5ffe9adbb2c32045a2d026df4ff1599bcc1cd2e`。exact-main Public CI `47059695013` / attempt 1为15/15 SUCCESS，
+  Browser Smoke `47059695016` / attempt 1为1/1 SUCCESS；没有rerun。
+- fresh exact-SHA readback对README、AGENTS、doc485、milestones与project-state的raw bytes全部PASS，对README、doc485与
+  project-state的Render也完成读取。但independent reconciliation发现AGENTS/milestones把edited run错误写成“仍没有创建”，而
+  retained GitHub run `46929377397`确实存在且被后继synchronize取消。因此PR #549只能记录为
+  `MERGED / EXACT_MAIN_DUAL_GATES_PASS / READBACK_BYTES_PASS / RECONCILIATION_FAILED / NOT_QUALIFIED / NOT_FROZEN`。
+- 失败world的independent reconciliation SHA-256为
+  `c6b5fbf171e59693d249e24e185901e3f86ec7db92327fc6b9da6e02441587ab`。23-artifact finite-closeout manifest与
+  post-closeout integrity文件SHA-256分别为`aaef997d62b5ff322529bed6f9f3aff6a265263064f045797810bbb8236b5f78`、
+  `5d13a028478f0b48a2354ca417b91fd83a68847bda48fd0168d2e2c8750da03f`。完整性PASS只封存失败证据，不升级doc485。
+- fresh CONTROL LOOP只重开`DISPATCH_HISTORY_READER_VISIBLE_PROJECTION`，建立
+  [文档487](487-veritrail-goal-route-dispatch-history-reader-visible-correction-and-freeze.md)。它不修改doc485产品语义，只把opened阶段
+  限定为“最初未立即观察到run、lower cause UNKNOWN”，并明确edited run `46929377397`存在、随后被synchronize取消。
+- 当前只能记录：
+
+  ```text
+  PR_549_MERGED_EXACT_MAIN_GATES_AND_READBACK_PASS_RECONCILIATION_FAILED_NOT_QUALIFIED_NOT_FROZEN
+  VERITRAIL_GOAL_ROUTE_0_2_DISPATCH_HISTORY_CORRECTION_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  R1_PROJECT_STATE_PUBLIC_PROJECTION_1_6_CANDIDATE_NOT_QUALIFIED_NOT_FROZEN
+  POST_R1_ORACLE_INDEPENDENCE_AUDIT_NOT_STARTED
+  CAPABILITY_ASSEMBLY_NOT_STARTED_NOT_AUTHORIZED
+  ```
+
+- 本candidate只允许README、AGENTS、doc487、project-state与milestones；doc485、doc480、doc484与Case Qualification JSON必须保持
+  exact bytes不变。doc487自己的完整local/original/protected-merge/exact-main/readback/reconciliation/closeout链全部成立后，才允许
+  doc485成为`VERITRAIL_GOAL_AND_METHOD_ROUTE_0_2_FROZEN_REFERENCE`并使projection 1.6成为`FROZEN_CURRENT`。随后必须返回fresh
+  CONTROL LOOP，不得在同一资格链进入Oracle、D/E、Fault Model、corpus、harness、攻击、自主长任务、正式global review、外部组件
+  接入、Action Layer或Capability Assembly。
