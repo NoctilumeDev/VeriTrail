@@ -1,0 +1,837 @@
+{
+  "scope": "Original Git commits found only in local reflogs; preserved without rewriting their objects.",
+  "branch": "archive/reflog-history-20261218",
+  "original_commit_count": 27,
+  "original_commits": [
+    {
+      "commit": "015bf8f19ca1269933749c53f67eebe33186bc58",
+      "parents": [
+        "65bdfa0a05f96693a7df9a1a86e27ecdb503b875"
+      ],
+      "author_date": "2026-09-21T14:43:29+08:00",
+      "committer_date": "2026-09-21T14:43:29+08:00",
+      "subject": "Implement private Relation observation qualification",
+      "files": [
+        {
+          "path": "plugins/review-attention/src/veritrail_review/_relation_observation_application.py",
+          "added": 700,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "plugins/review-attention/src/veritrail_review/_relation_observation_binding.py",
+          "added": 79,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "plugins/review-attention/src/veritrail_review/_relation_observation_cell.py",
+          "added": 357,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "plugins/review-attention/src/veritrail_review/_relation_observation_cell_values.py",
+          "added": 54,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "plugins/review-attention/src/veritrail_review/_relation_observation_cell_worker.py",
+          "added": 92,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "plugins/review-attention/src/veritrail_review/_relation_observation_domain.py",
+          "added": 343,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "plugins/review-attention/src/veritrail_review/_relation_observation_provider.py",
+          "added": 204,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "plugins/review-attention/src/veritrail_review/_relation_observation_qualification.py",
+          "added": 1099,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "plugins/review-attention/src/veritrail_review/_relation_observation_qualification_values.py",
+          "added": 58,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "plugins/review-attention/tests/test_boundaries.py",
+          "added": 27,
+          "deleted": 12,
+          "binary": false
+        },
+        {
+          "path": "plugins/review-attention/tests/test_relation_observation_qualification.py",
+          "added": 799,
+          "deleted": 0,
+          "binary": false
+        }
+      ]
+    },
+    {
+      "commit": "02d246240eafe99a31cb17aca0dab8fee58e39d5",
+      "parents": [
+        "ffe57f80d3c0eef85dcb5ad39753a0d7a1abbb11"
+      ],
+      "author_date": "2026-11-11T12:33:33+08:00",
+      "committer_date": "2026-11-11T12:33:33+08:00",
+      "subject": "docs: record engineering liveness reflection",
+      "files": [
+        {
+          "path": "docs/engineering-liveness-and-goal-continuity-reflection.md",
+          "added": 185,
+          "deleted": 0,
+          "binary": false
+        }
+      ]
+    },
+    {
+      "commit": "092bf0dca0718221d0ec7ca9178b15cc4f9869df",
+      "parents": [
+        "ceaec8fce6b695a35f5eb5ea35847b6f60063b63"
+      ],
+      "author_date": "2026-10-16T02:19:48+08:00",
+      "committer_date": "2026-10-16T02:19:48+08:00",
+      "subject": "docs(r1): audit slice coverage composition precontract",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "added": 39,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "README.md",
+          "added": 6,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "docs/266-r1-review-slice-set-coverage-composition-precontract-audit.md",
+          "added": 369,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/milestones.md",
+          "added": 39,
+          "deleted": 0,
+          "binary": false
+        }
+      ]
+    },
+    {
+      "commit": "1d7a398e66ac931669bff902465141b332f561e0",
+      "parents": [
+        "ffe57f80d3c0eef85dcb5ad39753a0d7a1abbb11"
+      ],
+      "author_date": "2026-11-11T12:33:33+08:00",
+      "committer_date": "2026-11-11T12:33:50+08:00",
+      "subject": "docs: record engineering liveness reflection",
+      "files": [
+        {
+          "path": "docs/engineering-liveness-and-goal-continuity-reflection.md",
+          "added": 185,
+          "deleted": 0,
+          "binary": false
+        }
+      ]
+    },
+    {
+      "commit": "2e2b325ff5e8e43a7370a85e59d41eec12006768",
+      "parents": [
+        "f2394bdbb2910d5cc14bd1296d7ef503d2b60e66"
+      ],
+      "author_date": "2026-11-21T20:14:34+08:00",
+      "committer_date": "2026-11-21T20:14:34+08:00",
+      "subject": "docs(r1): authorize manifest 0.2 private implementation candidate",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "added": 41,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "README.md",
+          "added": 13,
+          "deleted": 10,
+          "binary": false
+        },
+        {
+          "path": "docs/448-r1-review-derivation-manifest-0-2-private-implementation-authorization-publication.md",
+          "added": 200,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/milestones.md",
+          "added": 28,
+          "deleted": 0,
+          "binary": false
+        }
+      ]
+    },
+    {
+      "commit": "43ecc7237f7c6479bb4f800341fd2853861faa41",
+      "parents": [
+        "e61b9a2c195633b238ba69884c43315b099ed1a6"
+      ],
+      "author_date": "2026-11-15T05:07:12+08:00",
+      "committer_date": "2026-11-15T05:07:12+08:00",
+      "subject": "docs: recover R1 browser failure boundary audit",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "added": 39,
+          "deleted": 6,
+          "binary": false
+        },
+        {
+          "path": "README.md",
+          "added": 7,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "docs/406-r1-same-attempt-continuity-private-implementation-exact-main-browser-smoke-failure-boundary-audit.md",
+          "added": 194,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/milestones.md",
+          "added": 31,
+          "deleted": 4,
+          "binary": false
+        }
+      ]
+    },
+    {
+      "commit": "44caffaa08ab67bcb83760d86bdbad7e30081b6f",
+      "parents": [
+        "559bf9b9a052f0b542227b1cea069dd15c696cc8"
+      ],
+      "author_date": "2026-09-21T02:50:47+08:00",
+      "committer_date": "2026-09-21T02:50:47+08:00",
+      "subject": "docs(r1): define relation observation qualification",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "added": 25,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "README.md",
+          "added": 15,
+          "deleted": 4,
+          "binary": false
+        },
+        {
+          "path": "docs/174-r1-declared-relation-observation-domain-and-composition-qualification-contract.md",
+          "added": 832,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/milestones.md",
+          "added": 41,
+          "deleted": 0,
+          "binary": false
+        }
+      ]
+    },
+    {
+      "commit": "53d03852e954bd218d264d52496d9851429f6d0f",
+      "parents": [
+        "6356f4abfa41ebe5abd548815ffc14b7b962cd1a"
+      ],
+      "author_date": "2026-12-04T06:38:18+08:00",
+      "committer_date": "2026-12-04T06:38:18+08:00",
+      "subject": "docs: audit north star exact-main qualification failure",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "README.md",
+          "added": 10,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "docs/492-veritrail-goal-route-0.3-exact-main-qualification-failure-boundary-audit.md",
+          "added": 345,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/milestones.md",
+          "added": 38,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/project-state.md",
+          "added": 19,
+          "deleted": 3,
+          "binary": false
+        }
+      ]
+    },
+    {
+      "commit": "5510c62822979f2f1ec9880588852311a1c9f135",
+      "parents": [
+        "bb912680d55ca8c96df4d5b9ded88187bbaf42ef"
+      ],
+      "author_date": "2026-09-28T23:01:21+08:00",
+      "committer_date": "2026-09-28T23:01:21+08:00",
+      "subject": "docs(review): audit private parse implementation feasibility",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "added": 40,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "README.md",
+          "added": 16,
+          "deleted": 8,
+          "binary": false
+        },
+        {
+          "path": "docs/219-r1-parse-private-implementation-feasibility-audit.md",
+          "added": 387,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/milestones.md",
+          "added": 56,
+          "deleted": 0,
+          "binary": false
+        }
+      ]
+    },
+    {
+      "commit": "5599120d1c5966eae1b47f8c59015b979ca130f7",
+      "parents": [
+        "c65a9f7d915ea96b22c3ca4d641c12a09664b7ac"
+      ],
+      "author_date": "2026-10-12T03:19:47Z",
+      "committer_date": "2026-10-12T03:19:47Z",
+      "subject": "chore(deps-dev): bump the python-minor-patch group across 1 directory with 2 updates",
+      "files": [
+        {
+          "path": "pyproject.toml",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        }
+      ]
+    },
+    {
+      "commit": "62f5374a61f530ec1e03bbb9339f81f65965fc30",
+      "parents": [
+        "59708a6f6809d8f5ade794cfcaa7b7e73fb8633a"
+      ],
+      "author_date": "2026-10-15T19:20:42Z",
+      "committer_date": "2026-10-15T19:20:42Z",
+      "subject": "chore(deps): bump the actions-minor-patch group across 1 directory with 2 updates",
+      "files": [
+        {
+          "path": ".github/workflows/browser-smoke.yml",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": ".github/workflows/ci.yml",
+          "added": 8,
+          "deleted": 8,
+          "binary": false
+        }
+      ]
+    },
+    {
+      "commit": "65b0537e36a185a63abe34ef40136f7f882b097f",
+      "parents": [
+        "0a94b32f464f896b86de1cef18dc88dc126225be"
+      ],
+      "author_date": "2026-10-19T01:18:42Z",
+      "committer_date": "2026-10-19T01:18:42Z",
+      "subject": "build(deps-dev): bump the workbench-development group across 1 directory with 10 updates",
+      "files": [
+        {
+          "path": "web/package-lock.json",
+          "added": 394,
+          "deleted": 735,
+          "binary": false
+        },
+        {
+          "path": "web/package.json",
+          "added": 10,
+          "deleted": 10,
+          "binary": false
+        }
+      ]
+    },
+    {
+      "commit": "833e12e50e96fb6b786093f59fb2d7f9d6bbca53",
+      "parents": [
+        "ffe57f80d3c0eef85dcb5ad39753a0d7a1abbb11"
+      ],
+      "author_date": "2026-11-11T12:33:33+08:00",
+      "committer_date": "2026-11-11T13:04:10+08:00",
+      "subject": "docs: record engineering liveness reflection",
+      "files": [
+        {
+          "path": "docs/engineering-liveness-and-goal-continuity-reflection.md",
+          "added": 221,
+          "deleted": 0,
+          "binary": false
+        }
+      ]
+    },
+    {
+      "commit": "87bb6aaad80539baba599204f260c53726dfaf24",
+      "parents": [
+        "0a94b32f464f896b86de1cef18dc88dc126225be"
+      ],
+      "author_date": "2026-10-19T01:17:49Z",
+      "committer_date": "2026-10-19T01:17:49Z",
+      "subject": "build(deps): bump vue in /web in the workbench-production group",
+      "files": [
+        {
+          "path": "web/package-lock.json",
+          "added": 59,
+          "deleted": 59,
+          "binary": false
+        },
+        {
+          "path": "web/package.json",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        }
+      ]
+    },
+    {
+      "commit": "8e5dbdf2cf654bbde8f13f371e3aa10b3401a2d9",
+      "parents": [
+        "8075d61352b8f4719e625b0c48be3b6e941da6d8"
+      ],
+      "author_date": "2026-11-21T05:34:35+08:00",
+      "committer_date": "2026-11-21T05:34:35+08:00",
+      "subject": "docs: retain 0.1.1 exact-main formal failure",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "added": 34,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "README.md",
+          "added": 11,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "docs/443-r1-github-evidence-0-1-1-release-preparation-exact-main-formal-failure-boundary.md",
+          "added": 170,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/milestones.md",
+          "added": 40,
+          "deleted": 0,
+          "binary": false
+        }
+      ]
+    },
+    {
+      "commit": "8fd4796c8dc2784852ae392951603051beb67262",
+      "parents": [
+        "dd734631a335b075aaef534c539177f1d9204e5d"
+      ],
+      "author_date": "2026-11-22T12:50:34+08:00",
+      "committer_date": "2026-11-22T12:50:34+08:00",
+      "subject": "docs: audit manifest 0.2 CI budget recovery",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "added": 34,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "README.md",
+          "added": 8,
+          "deleted": 5,
+          "binary": false
+        },
+        {
+          "path": "docs/451-r1-review-derivation-manifest-0-2-ci-budget-recovery-test-support-topology-audit.md",
+          "added": 217,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/milestones.md",
+          "added": 28,
+          "deleted": 0,
+          "binary": false
+        }
+      ]
+    },
+    {
+      "commit": "972fd582e0de6ad49dbfb97810dc1ffcf3109ab1",
+      "parents": [
+        "3d2b230d0d00695a10fe2ff2f73d950e1674d2e6"
+      ],
+      "author_date": "2026-10-20T21:22:37Z",
+      "committer_date": "2026-10-20T21:22:37Z",
+      "subject": "chore(deps): bump vue",
+      "files": [
+        {
+          "path": "web/package-lock.json",
+          "added": 59,
+          "deleted": 59,
+          "binary": false
+        },
+        {
+          "path": "web/package.json",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        }
+      ]
+    },
+    {
+      "commit": "9896b654f57774594057566b5ab7fa662768dc77",
+      "parents": [
+        "aabab17ee183f6eec29b38658b044734016b197f"
+      ],
+      "author_date": "2026-10-20T19:08:48+08:00",
+      "committer_date": "2026-10-20T19:08:48+08:00",
+      "subject": "feat(review): add private fact relation transition",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "added": 47,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "README.md",
+          "added": 10,
+          "deleted": 4,
+          "binary": false
+        },
+        {
+          "path": "docs/309-r1-fact-handoff-relation-corrected-successor-private-transition-implementation-candidate.md",
+          "added": 259,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/milestones.md",
+          "added": 72,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "plugins/review-attention/src/veritrail_review/_fact_fulfillment.py",
+          "added": 110,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "plugins/review-attention/src/veritrail_review/_fact_fulfillment_binding.py",
+          "added": 164,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "plugins/review-attention/src/veritrail_review/_fact_relation_transition.py",
+          "added": 1422,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "plugins/review-attention/tests/test_fact_relation_transition.py",
+          "added": 736,
+          "deleted": 0,
+          "binary": false
+        }
+      ]
+    },
+    {
+      "commit": "9f696888c4e8467069ed02aeaaf97ea4a80246de",
+      "parents": [
+        "b2626e8e31c7c2681dc87e74dff799471886648b"
+      ],
+      "author_date": "2026-10-23T12:52:28+08:00",
+      "committer_date": "2026-10-23T12:52:28+08:00",
+      "subject": "docs: capture Qingye semantic role-binding boundary",
+      "files": [
+        {
+          "path": "README.md",
+          "added": 3,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/323-external-semantic-role-binding-counterexample-intake.md",
+          "added": 102,
+          "deleted": 0,
+          "binary": false
+        }
+      ]
+    },
+    {
+      "commit": "a6374a4e4e1705fa502a841b1ae2697bf2796667",
+      "parents": [
+        "5d0769b8ce9d7823b5a095de3657531085d19e83"
+      ],
+      "author_date": "2026-09-28T01:12:01Z",
+      "committer_date": "2026-09-28T01:12:01Z",
+      "subject": "build(deps-dev): bump the python-minor-patch group across 1 directory with 2 updates",
+      "files": [
+        {
+          "path": "pyproject.toml",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        }
+      ]
+    },
+    {
+      "commit": "ab0850c4649894e6097fdb26b7fca80f417fe264",
+      "parents": [
+        "0a94b32f464f896b86de1cef18dc88dc126225be"
+      ],
+      "author_date": "2026-10-19T01:09:21Z",
+      "committer_date": "2026-10-19T01:09:21Z",
+      "subject": "build(deps-dev): bump the python-minor-patch group across 1 directory with 2 updates",
+      "files": [
+        {
+          "path": "pyproject.toml",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        }
+      ]
+    },
+    {
+      "commit": "abe6897782916f1a6aa3a9ef51ca27ab81842401",
+      "parents": [
+        "962251d91bc2695afe984ee47845ac4fe1a80f7e"
+      ],
+      "author_date": "2026-09-21T02:50:47+08:00",
+      "committer_date": "2026-09-21T04:04:53+08:00",
+      "subject": "docs(r1): define relation observation qualification",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "added": 28,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "README.md",
+          "added": 15,
+          "deleted": 4,
+          "binary": false
+        },
+        {
+          "path": "docs/175-r1-declared-relation-observation-domain-and-composition-qualification-contract.md",
+          "added": 832,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/milestones.md",
+          "added": 41,
+          "deleted": 0,
+          "binary": false
+        }
+      ]
+    },
+    {
+      "commit": "b5961332ea91547f2df17d1aed00c3f8c4004a4e",
+      "parents": [
+        "fb6c236086ffe6ce03662a793c88d47e3782688a"
+      ],
+      "author_date": "2026-09-21T22:46:59+08:00",
+      "committer_date": "2026-09-21T22:46:59+08:00",
+      "subject": "docs: separate relation admission witness authority",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "added": 6,
+          "deleted": 4,
+          "binary": false
+        },
+        {
+          "path": "README.md",
+          "added": 6,
+          "deleted": 4,
+          "binary": false
+        },
+        {
+          "path": "docs/114-capability-boundary-and-system-map.md",
+          "added": 5,
+          "deleted": 4,
+          "binary": false
+        },
+        {
+          "path": "docs/182-r1-post-qualification-relation-set-admission-and-evidence-binding-system-audit.md",
+          "added": 129,
+          "deleted": 37,
+          "binary": false
+        },
+        {
+          "path": "docs/milestones.md",
+          "added": 9,
+          "deleted": 6,
+          "binary": false
+        }
+      ]
+    },
+    {
+      "commit": "c2b16426e2170419c457c3a66cc70ad788073570",
+      "parents": [
+        "3d2b230d0d00695a10fe2ff2f73d950e1674d2e6"
+      ],
+      "author_date": "2026-10-20T21:23:30Z",
+      "committer_date": "2026-10-20T21:23:30Z",
+      "subject": "chore(deps-dev): bump the workbench-development group across 1 directory with 10 updates",
+      "files": [
+        {
+          "path": "web/package-lock.json",
+          "added": 394,
+          "deleted": 735,
+          "binary": false
+        },
+        {
+          "path": "web/package.json",
+          "added": 10,
+          "deleted": 10,
+          "binary": false
+        }
+      ]
+    },
+    {
+      "commit": "c4f428b68940be24b8765068e79163356e81aa30",
+      "parents": [
+        "0a94b32f464f896b86de1cef18dc88dc126225be"
+      ],
+      "author_date": "2026-10-19T01:35:23Z",
+      "committer_date": "2026-10-19T01:35:23Z",
+      "subject": "build(deps): bump the actions-minor-patch group across 1 directory with 2 updates",
+      "files": [
+        {
+          "path": ".github/workflows/browser-smoke.yml",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": ".github/workflows/ci.yml",
+          "added": 8,
+          "deleted": 8,
+          "binary": false
+        }
+      ]
+    },
+    {
+      "commit": "f0a65f40db57fc4d5287637bfc03cc098171e0e1",
+      "parents": [
+        "999b6662e81cd466ce9b7f654cea5f4857932008"
+      ],
+      "author_date": "2026-10-05T01:09:33Z",
+      "committer_date": "2026-10-05T01:09:33Z",
+      "subject": "chore(deps-dev): bump the python-minor-patch group across 1 directory with 2 updates",
+      "files": [
+        {
+          "path": "pyproject.toml",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        }
+      ]
+    },
+    {
+      "commit": "fcbec9d752dbdc6417c7f0c5e8c93ee5a789eff7",
+      "parents": [
+        "65bdfa0a05f96693a7df9a1a86e27ecdb503b875"
+      ],
+      "author_date": "2026-09-21T01:12:16Z",
+      "committer_date": "2026-09-21T01:12:16Z",
+      "subject": "build(deps-dev): bump the python-minor-patch group across 1 directory with 2 updates",
+      "files": [
+        {
+          "path": "pyproject.toml",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        }
+      ]
+    }
+  ],
+  "minimal_tips": [
+    "015bf8f19ca1269933749c53f67eebe33186bc58",
+    "02d246240eafe99a31cb17aca0dab8fee58e39d5",
+    "092bf0dca0718221d0ec7ca9178b15cc4f9869df",
+    "1d7a398e66ac931669bff902465141b332f561e0",
+    "2e2b325ff5e8e43a7370a85e59d41eec12006768",
+    "43ecc7237f7c6479bb4f800341fd2853861faa41",
+    "44caffaa08ab67bcb83760d86bdbad7e30081b6f",
+    "53d03852e954bd218d264d52496d9851429f6d0f",
+    "5510c62822979f2f1ec9880588852311a1c9f135",
+    "5599120d1c5966eae1b47f8c59015b979ca130f7",
+    "62f5374a61f530ec1e03bbb9339f81f65965fc30",
+    "65b0537e36a185a63abe34ef40136f7f882b097f",
+    "833e12e50e96fb6b786093f59fb2d7f9d6bbca53",
+    "87bb6aaad80539baba599204f260c53726dfaf24",
+    "8e5dbdf2cf654bbde8f13f371e3aa10b3401a2d9",
+    "8fd4796c8dc2784852ae392951603051beb67262",
+    "972fd582e0de6ad49dbfb97810dc1ffcf3109ab1",
+    "9896b654f57774594057566b5ab7fa662768dc77",
+    "9f696888c4e8467069ed02aeaaf97ea4a80246de",
+    "a6374a4e4e1705fa502a841b1ae2697bf2796667",
+    "ab0850c4649894e6097fdb26b7fca80f417fe264",
+    "abe6897782916f1a6aa3a9ef51ca27ab81842401",
+    "b5961332ea91547f2df17d1aed00c3f8c4004a4e",
+    "c2b16426e2170419c457c3a66cc70ad788073570",
+    "c4f428b68940be24b8765068e79163356e81aa30",
+    "f0a65f40db57fc4d5287637bfc03cc098171e0e1",
+    "fcbec9d752dbdc6417c7f0c5e8c93ee5a789eff7"
+  ],
+  "new_ancestor_commits_outside_this_list": 0,
+  "sensitive_content_scan": {
+    "added_lines_checked": 12756,
+    "credential_or_private_key_matches": 0
+  },
+  "publication": "Historical archive only; this branch is not merged into product main."
+}
