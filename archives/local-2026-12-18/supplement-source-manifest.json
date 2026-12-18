@@ -1,0 +1,1146 @@
+[
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/business-maintenance-veritrail-final/darkroom-jdk25-reentry-scope.md",
+    "destination": "supplement/tmp/business-maintenance-veritrail-final/darkroom-jdk25-reentry-scope.md",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 500,
+    "sha256": "da6748f2fc7a1be21dc5c1ee24115c55adda993b14d8f318afb9b5b83b59359d"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/business-maintenance-veritrail-final/public-case-review-current.md",
+    "destination": "supplement/tmp/business-maintenance-veritrail-final/public-case-review-current.md",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 3156,
+    "sha256": "ace72779ebb973a856f2f7984d7a3559784d47922acb7153c58e950c5a920cbc"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/business-maintenance-veritrail-final/scope.md",
+    "destination": "supplement/tmp/business-maintenance-veritrail-final/scope.md",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 70011,
+    "sha256": "f901b786b9e425991499dbeafdd5ef9b040e6ba087ab838be0e180aafb61e2e4"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/run_r1_evidence_schema_correction_candidate_readback.py",
+    "destination": "supplement/tmp/run_r1_evidence_schema_correction_candidate_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 10219,
+    "sha256": "a00eb6e2487f65f9bd9b58b6072453581c72a72b243b444bc30edff2b55f7333"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/run_r1_evidence_schema_correction_final_readback.py",
+    "destination": "supplement/tmp/run_r1_evidence_schema_correction_final_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 1643,
+    "sha256": "494170db9b06eaced7de6bd1be088a81bdeb890db614e8ad7d498a243433f12e"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-0-2-candidate-readback-936e603/check_public_bytes.py",
+    "destination": "supplement/tmp/veritrail-language-support-0-2-candidate-readback-936e603/check_public_bytes.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 1711,
+    "sha256": "0ff1cc88a6e9e73759629e9bec24af7a3c9d0370f6ebe45caed7be7f14720763"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-0-2-candidate-readback-936e603/run_readback.py",
+    "destination": "supplement/tmp/veritrail-language-support-0-2-candidate-readback-936e603/run_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 7545,
+    "sha256": "d72f03ccdfd9a2f562682d0228dd4dbaf2502eaa615ebf844a3a9503007b42c5"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-0-2-candidate-readback-936e603/verify_readbacks.py",
+    "destination": "supplement/tmp/veritrail-language-support-0-2-candidate-readback-936e603/verify_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 16525,
+    "sha256": "affdb31cfcde78eceabbd83d8c4cbfa8d758dd6b345e32396772b9178bd1dd49"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-0-2-final-readback-fa74ae2/check_public_bytes.py",
+    "destination": "supplement/tmp/veritrail-language-support-0-2-final-readback-fa74ae2/check_public_bytes.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 1795,
+    "sha256": "08c734b0a2268156b7e6180f73c6295eb88445a830ce9af292ab60dee021f2ee"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-0-2-final-readback-fa74ae2/prepare_environment_evidence.py",
+    "destination": "supplement/tmp/veritrail-language-support-0-2-final-readback-fa74ae2/prepare_environment_evidence.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 3351,
+    "sha256": "4420eda811a7090722ee70429687d4c3ae61eb969f8049789ac07b11dbd49b5d"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-0-2-final-readback-fa74ae2/run_readback.py",
+    "destination": "supplement/tmp/veritrail-language-support-0-2-final-readback-fa74ae2/run_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 7539,
+    "sha256": "44c5ab2b7b7382a48916dbae200c23950507ce77c6f39dbd1e2de21c57e45498"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-0-2-final-readback-fa74ae2/verify_readbacks.py",
+    "destination": "supplement/tmp/veritrail-language-support-0-2-final-readback-fa74ae2/verify_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 16890,
+    "sha256": "eea5ac07dac4146ee531f6d75a84c9e72aa5bea00485b15fd7c0079d298287d0"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-classifier-candidate-readback-f79d6d1/check_public_bytes.py",
+    "destination": "supplement/tmp/veritrail-language-support-classifier-candidate-readback-f79d6d1/check_public_bytes.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 1757,
+    "sha256": "03f92f95985805c84e641a4d56e24e76cabf4b82c75a4710462ebafb33e57fb9"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-classifier-candidate-readback-f79d6d1/prepare_environment_evidence.py",
+    "destination": "supplement/tmp/veritrail-language-support-classifier-candidate-readback-f79d6d1/prepare_environment_evidence.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 3351,
+    "sha256": "4420eda811a7090722ee70429687d4c3ae61eb969f8049789ac07b11dbd49b5d"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-classifier-candidate-readback-f79d6d1/run_readback.py",
+    "destination": "supplement/tmp/veritrail-language-support-classifier-candidate-readback-f79d6d1/run_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 7587,
+    "sha256": "22ca79da66752caa21b76f5a97865e4f5ba9bd2ecdd8382c83ed171bb46085cf"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-classifier-candidate-readback-f79d6d1/verify_readbacks.py",
+    "destination": "supplement/tmp/veritrail-language-support-classifier-candidate-readback-f79d6d1/verify_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 16793,
+    "sha256": "2790d83795b9d9367d4195a90b892f8e69bceaf7a3f8dd69a7d660c26171508a"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-classifier-final-readback-476fa8c/check_public_bytes.py",
+    "destination": "supplement/tmp/veritrail-language-support-classifier-final-readback-476fa8c/check_public_bytes.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 1759,
+    "sha256": "432b67ef60751418845f2a400eb695e853fd04bf8ae4eb7e0db88f17dd86ad07"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-classifier-final-readback-476fa8c/prepare_environment_evidence.py",
+    "destination": "supplement/tmp/veritrail-language-support-classifier-final-readback-476fa8c/prepare_environment_evidence.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 3351,
+    "sha256": "4420eda811a7090722ee70429687d4c3ae61eb969f8049789ac07b11dbd49b5d"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-classifier-final-readback-476fa8c/run_readback.py",
+    "destination": "supplement/tmp/veritrail-language-support-classifier-final-readback-476fa8c/run_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 7585,
+    "sha256": "f1c97e26e3f092ce2bf5222298fdabf9526d037a5560e1581a2f21a55f539bfc"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-classifier-final-readback-476fa8c/verify_readbacks.py",
+    "destination": "supplement/tmp/veritrail-language-support-classifier-final-readback-476fa8c/verify_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 16770,
+    "sha256": "476e146d2ed6f204a9cf1d8110f7c803db15239249f3b9f626532198029e4f66"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-classifier-readback-c3f8a07/verify_readback.py",
+    "destination": "supplement/tmp/veritrail-language-support-classifier-readback-c3f8a07/verify_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 4542,
+    "sha256": "457bbb98caba6cfa7f8cf5e86b3b73ef4cf04f1a9aa0f32ca9f7c8d2314a2c07"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-contract-pr-body.md",
+    "destination": "supplement/tmp/veritrail-language-support-contract-pr-body.md",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 4317,
+    "sha256": "27dfa7cfdb9b26e6579ecc9e5b65b938333665d14d7415c4bdd775fbe30859e9"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-contract-readback-78014cd/check_public_bytes.py",
+    "destination": "supplement/tmp/veritrail-language-support-contract-readback-78014cd/check_public_bytes.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 1745,
+    "sha256": "d6f1254aa26d242ff30e9eece85d71a4522fc7717f418630f77fdcc631820096"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-contract-readback-78014cd/continuation-status.md",
+    "destination": "supplement/tmp/veritrail-language-support-contract-readback-78014cd/continuation-status.md",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 7135,
+    "sha256": "b4803b3c417264da6fb73f4a097b22d25fd889d88a26a1dab486802d712e3ee7"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-contract-readback-78014cd/diagnose_api_availability.py",
+    "destination": "supplement/tmp/veritrail-language-support-contract-readback-78014cd/diagnose_api_availability.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 1126,
+    "sha256": "94a13df2022e8b5879267524db906284d37fe21b3cb6f26d20beac098c19c980"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-contract-readback-78014cd/prepare_verifier.py",
+    "destination": "supplement/tmp/veritrail-language-support-contract-readback-78014cd/prepare_verifier.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 6092,
+    "sha256": "5e94ec87a219a5bb2a0b0d422f2b5f85b1f0bbb1909f926eae47b9d6fc62bcac"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-contract-readback-78014cd/run_readback.py",
+    "destination": "supplement/tmp/veritrail-language-support-contract-readback-78014cd/run_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 7222,
+    "sha256": "4f66087318b6e0c85682a6c1049706f00261797f83d136da8d59a3fadee58ff6"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-contract-readback-78014cd/verify_readbacks.py",
+    "destination": "supplement/tmp/veritrail-language-support-contract-readback-78014cd/verify_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 17099,
+    "sha256": "9995497b0a72f618fb4e5542ef6dd9c7a97afb122a007d1de814fcc07943e2ad"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-freeze-local-gates/check_docs.py",
+    "destination": "supplement/tmp/veritrail-language-support-freeze-local-gates/check_docs.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 2576,
+    "sha256": "2327f1b24e17d3f9600206bb571e850e8923ad7498211f5ba1ded22a1eb7ebfb"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-freeze-pr-body.md",
+    "destination": "supplement/tmp/veritrail-language-support-freeze-pr-body.md",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 1700,
+    "sha256": "442be44d170b4f07c178356e940d647968f160109d910440d4a0ef7ad317696f"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-freeze-readback-0bf1393/check_public_bytes.py",
+    "destination": "supplement/tmp/veritrail-language-support-freeze-readback-0bf1393/check_public_bytes.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 1767,
+    "sha256": "a574f8c11b0f7fb888115b561950ef278a215d834c7acad492786c1c0173d69b"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-freeze-readback-0bf1393/continuation-status.md",
+    "destination": "supplement/tmp/veritrail-language-support-freeze-readback-0bf1393/continuation-status.md",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 2900,
+    "sha256": "e4a19a8cb98cb04f8f50961326f849c281d67ce7f7c03a541a4adf54a30a42a8"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-freeze-readback-0bf1393/prepare_tools.py",
+    "destination": "supplement/tmp/veritrail-language-support-freeze-readback-0bf1393/prepare_tools.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 6042,
+    "sha256": "c8bdcebb530790cab354eb6a9cc461358f33845bb73234ee77929a7f0d06bcfd"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-freeze-readback-0bf1393/run_readback.py",
+    "destination": "supplement/tmp/veritrail-language-support-freeze-readback-0bf1393/run_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 7503,
+    "sha256": "de8706131aad72101f329308b085983d6fc86171be710263437e3511b19fd73c"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-freeze-readback-0bf1393/verify_readbacks.py",
+    "destination": "supplement/tmp/veritrail-language-support-freeze-readback-0bf1393/verify_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 18286,
+    "sha256": "a229ef7927659d452e48ad1028f0b59c1ed3823d287a75564d6692cd89eff66e"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-parse-gate-contract-readback-f4d531b/adapt_readback_assets.py",
+    "destination": "supplement/tmp/veritrail-language-support-parse-gate-contract-readback-f4d531b/adapt_readback_assets.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 5453,
+    "sha256": "b216e2cb6b3ed625059f3cbc5cf340f72f3274c6bf66cb74e9ec9ad8072f5413"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-parse-gate-contract-readback-f4d531b/check_public_bytes.py",
+    "destination": "supplement/tmp/veritrail-language-support-parse-gate-contract-readback-f4d531b/check_public_bytes.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 1745,
+    "sha256": "07f151d86f429f5f6e0791fc0019cc3abc32693c5225293f1819ea3fcb5bef78"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-parse-gate-contract-readback-f4d531b/prepare_environment_evidence.py",
+    "destination": "supplement/tmp/veritrail-language-support-parse-gate-contract-readback-f4d531b/prepare_environment_evidence.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 3365,
+    "sha256": "1a8d13991d7a973260187aa2df5eb61e877537bc53f7c0f6173a32a73c455c0d"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-parse-gate-contract-readback-f4d531b/run_readback.py",
+    "destination": "supplement/tmp/veritrail-language-support-parse-gate-contract-readback-f4d531b/run_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 7642,
+    "sha256": "c856f2351ad8ceb2101887713ab255361506368272be78fa581ecf64987748a0"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-parse-gate-contract-readback-f4d531b/verify_readbacks.py",
+    "destination": "supplement/tmp/veritrail-language-support-parse-gate-contract-readback-f4d531b/verify_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 16878,
+    "sha256": "7c22f56bca7cafd34186c14974a8aa882022619bf9aa41c5cafffdfe88635f0d"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-parse-gate-freeze-readback-e099726/adapt_final_readback_assets.py",
+    "destination": "supplement/tmp/veritrail-language-support-parse-gate-freeze-readback-e099726/adapt_final_readback_assets.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 5855,
+    "sha256": "2fb96d515c1d12f8938687bdbc25531bebb566d6bd77802958d4e1850c97fc21"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-parse-gate-freeze-readback-e099726/check_public_bytes.py",
+    "destination": "supplement/tmp/veritrail-language-support-parse-gate-freeze-readback-e099726/check_public_bytes.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 1837,
+    "sha256": "6d7e54c3004a19c6a32f7360b7c33fe33ed1b0c78c9e93dc95316a7f5273c1e4"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-parse-gate-freeze-readback-e099726/prepare_environment_evidence.py",
+    "destination": "supplement/tmp/veritrail-language-support-parse-gate-freeze-readback-e099726/prepare_environment_evidence.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 3363,
+    "sha256": "f720d1e054c6172f0678a0ce46c49ebb4e12c640aa9496bcbf1acc8b1d17fb37"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-parse-gate-freeze-readback-e099726/run_readback.py",
+    "destination": "supplement/tmp/veritrail-language-support-parse-gate-freeze-readback-e099726/run_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 7621,
+    "sha256": "9a55ed52ddc2915c883e4b118d98842d31709094aceb6945a1cd4f4b21a76c8b"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-parse-gate-freeze-readback-e099726/verify_readbacks.py",
+    "destination": "supplement/tmp/veritrail-language-support-parse-gate-freeze-readback-e099726/verify_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 17227,
+    "sha256": "78bc3320a4b4d3f193d59ef7b09529553b59fd27d770ba954ea725fe6ad9127f"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-parse-gate-implementation-candidate-readback-e69ff64/check_public_bytes.py",
+    "destination": "supplement/tmp/veritrail-language-support-parse-gate-implementation-candidate-readback-e69ff64/check_public_bytes.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 1768,
+    "sha256": "7c8cd654a7b6e0df3a5c11488def231b8d8a7cc815373d0167da277fb037c1bf"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-parse-gate-implementation-candidate-readback-e69ff64/prepare_environment_evidence.py",
+    "destination": "supplement/tmp/veritrail-language-support-parse-gate-implementation-candidate-readback-e69ff64/prepare_environment_evidence.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 3381,
+    "sha256": "e04552949862951e57a757225af085fd8ada790991f2338620fe888400673e41"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-parse-gate-implementation-candidate-readback-e69ff64/prepare_lspg_impl_candidate_readback.py",
+    "destination": "supplement/tmp/veritrail-language-support-parse-gate-implementation-candidate-readback-e69ff64/prepare_lspg_impl_candidate_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 6985,
+    "sha256": "615e3bbd61cbbc75f86c2a7005b1fbe53cf7a581ddd9cc4c42dea0e94f62e991"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-parse-gate-implementation-candidate-readback-e69ff64/run_readback.py",
+    "destination": "supplement/tmp/veritrail-language-support-parse-gate-implementation-candidate-readback-e69ff64/run_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 7699,
+    "sha256": "2400b3bbeac782c8039d895725c8de0efc9f6e655beb79f6ebea407f683c34ed"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-parse-gate-implementation-candidate-readback-e69ff64/verify_readbacks.py",
+    "destination": "supplement/tmp/veritrail-language-support-parse-gate-implementation-candidate-readback-e69ff64/verify_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 17009,
+    "sha256": "afe64d75c322e2293213216a76072bd4250357028339a8562ca37e0250e56325"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-parse-gate-implementation-freeze-requalification-readback-0c82c55/check_public_bytes.py",
+    "destination": "supplement/tmp/veritrail-language-support-parse-gate-implementation-freeze-requalification-readback-0c82c55/check_public_bytes.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 1774,
+    "sha256": "c4f35068904b07173c76e8ad52da5337728a777852791f95c303b72ae30c33e2"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-parse-gate-implementation-freeze-requalification-readback-0c82c55/prepare_environment_evidence.py",
+    "destination": "supplement/tmp/veritrail-language-support-parse-gate-implementation-freeze-requalification-readback-0c82c55/prepare_environment_evidence.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 3394,
+    "sha256": "9657a6e97db44ff03d084885e01ebfda77e3ba502abf92fc4084163fa3b87d55"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-parse-gate-implementation-freeze-requalification-readback-0c82c55/prepare_lspg_impl_requalification_readback.py",
+    "destination": "supplement/tmp/veritrail-language-support-parse-gate-implementation-freeze-requalification-readback-0c82c55/prepare_lspg_impl_requalification_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 7149,
+    "sha256": "01ad7d1533aea54b62fa2912ae6cef739a0ff459b52b71bc4c0b363b6888e02f"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-parse-gate-implementation-freeze-requalification-readback-0c82c55/record_formal_observation_history.py",
+    "destination": "supplement/tmp/veritrail-language-support-parse-gate-implementation-freeze-requalification-readback-0c82c55/record_formal_observation_history.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 3259,
+    "sha256": "7c8362f01ecbbafd01f88b240acbc9428118923cdc73657809cbc9216b401441"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-parse-gate-implementation-freeze-requalification-readback-0c82c55/run_readback.py",
+    "destination": "supplement/tmp/veritrail-language-support-parse-gate-implementation-freeze-requalification-readback-0c82c55/run_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 7783,
+    "sha256": "8467da3597aad1d1ec14c38c360c666390f519c98afc39a6c1b8aa5225c5b84e"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-parse-gate-implementation-freeze-requalification-readback-0c82c55/verify_readbacks.py",
+    "destination": "supplement/tmp/veritrail-language-support-parse-gate-implementation-freeze-requalification-readback-0c82c55/verify_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 20836,
+    "sha256": "1bec6cc93f61d6a81fc5e0679dc7bacb6feea129f2d59be027026d6df7f65f1e"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-parse-gate-precontract-readback-940b6fc/adapt_readback_assets.py",
+    "destination": "supplement/tmp/veritrail-language-support-parse-gate-precontract-readback-940b6fc/adapt_readback_assets.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 5638,
+    "sha256": "a6206108b0ff78b870ef822c7bfb32dde53bb7546b81d70212908b8089cc3628"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-parse-gate-precontract-readback-940b6fc/check_public_bytes.py",
+    "destination": "supplement/tmp/veritrail-language-support-parse-gate-precontract-readback-940b6fc/check_public_bytes.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 1754,
+    "sha256": "48e281ef47cd3dc40e4a3c10a6b4737ba71f52d64a22155a19caa4bb76d9f117"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-parse-gate-precontract-readback-940b6fc/prepare_environment_evidence.py",
+    "destination": "supplement/tmp/veritrail-language-support-parse-gate-precontract-readback-940b6fc/prepare_environment_evidence.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 3368,
+    "sha256": "1e1ed000222a033d211b33a2c4cad25c5824788b4a34dbe94fd61746bd8b4c9a"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-parse-gate-precontract-readback-940b6fc/run_readback.py",
+    "destination": "supplement/tmp/veritrail-language-support-parse-gate-precontract-readback-940b6fc/run_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 7607,
+    "sha256": "e2b02fe37b8abe66b836ea843f9e112f91af54d01662cd8daee27d0dbb3ea44c"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-parse-gate-precontract-readback-940b6fc/verify_readbacks.py",
+    "destination": "supplement/tmp/veritrail-language-support-parse-gate-precontract-readback-940b6fc/verify_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 16843,
+    "sha256": "2f1541bd0638e4931901a06ae877731af19906e422bde084f88ad13041b4019a"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-private-implementation-audit/audit_encoding_contract_reduction.py",
+    "destination": "supplement/tmp/veritrail-language-support-private-implementation-audit/audit_encoding_contract_reduction.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 5892,
+    "sha256": "e027bc4fc7cfc2357d80075aa37ffe752fbb3f443a289056e33151af232d9c79"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-private-implementation-audit/audit_host_codec_lookup.py",
+    "destination": "supplement/tmp/veritrail-language-support-private-implementation-audit/audit_host_codec_lookup.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 1149,
+    "sha256": "e3870159be6aee5df1841e9c1533c448460cf46c1bd5e234e7acf10cf1949a94"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-language-support-private-implementation-audit/audit_text_decoder_behavior.py",
+    "destination": "supplement/tmp/veritrail-language-support-private-implementation-audit/audit_text_decoder_behavior.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 2091,
+    "sha256": "4ead0e30fe42b9662f7d1c0822e7fb752dac5c99c861db38060d026d22256d30"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-ls02-freeze-pr-body.md",
+    "destination": "supplement/tmp/veritrail-ls02-freeze-pr-body.md",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 921,
+    "sha256": "7ba607d6cf26d1e1ab136c1d26c398292f3d7575746e77585dbd5334b408833e"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-o0-t0-readback-assets-de0fdc6/run_public_render_readback.py",
+    "destination": "supplement/tmp/veritrail-o0-t0-readback-assets-de0fdc6/run_public_render_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 8308,
+    "sha256": "421932ea5abe9aa44bfa2e9078de55071aa5b0e2a67aebf97a4082b138233b77"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-o0-t0-readback-assets-de0fdc6/r_relation_set_admission_identity_matrix.py",
+    "destination": "supplement/tmp/veritrail-o0-t0-readback-assets-de0fdc6/r_relation_set_admission_identity_matrix.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 6131,
+    "sha256": "18ab56fc18877e99e5d315268119de39760bbc202031e8493cdeb0fe4bcef75a"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-o0-t0-readback-assets-de0fdc6/r_relation_set_qualification_h2_detail.py",
+    "destination": "supplement/tmp/veritrail-o0-t0-readback-assets-de0fdc6/r_relation_set_qualification_h2_detail.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 716,
+    "sha256": "2bbd06f60ba536f2d97dd4025cbdb37c8de2fe617be50a8368ff8c8032db0a77"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-o0-t0-readback-assets-de0fdc6/r_relation_set_qualification_h2_probe.py",
+    "destination": "supplement/tmp/veritrail-o0-t0-readback-assets-de0fdc6/r_relation_set_qualification_h2_probe.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 3613,
+    "sha256": "500ec2b6e83cbb38004021b8fe747767213785242dcfee5ccb822bf003d67799"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-o0-t0-readback-assets-de0fdc6/r_relation_set_qualification_projection_falsifier.py",
+    "destination": "supplement/tmp/veritrail-o0-t0-readback-assets-de0fdc6/r_relation_set_qualification_projection_falsifier.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 8270,
+    "sha256": "af98036fd30d93eed8fb987095d705f71bbcf957b826058da57bc39846356568"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-o0-t0-readback-assets-de0fdc6/verify_public_render_readbacks.py",
+    "destination": "supplement/tmp/veritrail-o0-t0-readback-assets-de0fdc6/verify_public_render_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 13726,
+    "sha256": "370fbb482ff37fb607ab1e4edeaa13737d6981ae5b2f7b44758e6bcb1120f332"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-p4-contract-readback-runner.py",
+    "destination": "supplement/tmp/veritrail-p4-contract-readback-runner.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 13642,
+    "sha256": "3440a9fd4934a5ca27f7f5eec8b33ed5310aafb41897a0502b925952ac7fc781"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-p4-final-install-548b17c/p3_wheel_probe.py",
+    "destination": "supplement/tmp/veritrail-p4-final-install-548b17c/p3_wheel_probe.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 9022,
+    "sha256": "0dfe59487806e2906529a74eb75b38a5eaa5cd48028dcdac5197665da2eef594"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-p4-final-install-548b17c/p4_real_github_acceptance.py",
+    "destination": "supplement/tmp/veritrail-p4-final-install-548b17c/p4_real_github_acceptance.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 15584,
+    "sha256": "b9a836b579e9a16ef03291d56827b2b07d27fc2d6886df829770607d419af5ff"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-p4-final-install-548b17c/test_public_render_network.py",
+    "destination": "supplement/tmp/veritrail-p4-final-install-548b17c/test_public_render_network.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 23438,
+    "sha256": "e6200396155dc81e20b85e7680dbbd4ded60afa3c9ca400ce832df45c262ef3e"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-p4-final-install-548b17c/test_public_render_runtime.py",
+    "destination": "supplement/tmp/veritrail-p4-final-install-548b17c/test_public_render_runtime.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 2650,
+    "sha256": "7ce71660c098b3ac5a9bf75c2d790628f62e48e3f5511ea58931a0ff3568c21d"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-p4-public-install-548b17c/p3_wheel_probe.py",
+    "destination": "supplement/tmp/veritrail-p4-public-install-548b17c/p3_wheel_probe.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 9022,
+    "sha256": "0dfe59487806e2906529a74eb75b38a5eaa5cd48028dcdac5197665da2eef594"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-p4-public-install-548b17c/test_public_render_network.py",
+    "destination": "supplement/tmp/veritrail-p4-public-install-548b17c/test_public_render_network.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 23438,
+    "sha256": "e6200396155dc81e20b85e7680dbbd4ded60afa3c9ca400ce832df45c262ef3e"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-p4-public-install-548b17c/test_public_render_runtime.py",
+    "destination": "supplement/tmp/veritrail-p4-public-install-548b17c/test_public_render_runtime.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 2650,
+    "sha256": "7ce71660c098b3ac5a9bf75c2d790628f62e48e3f5511ea58931a0ff3568c21d"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-pr-a-body.md",
+    "destination": "supplement/tmp/veritrail-pr-a-body.md",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 2275,
+    "sha256": "c5c670c7f7545057cef8ca9e731c80157be7565324c92081f3d0453441ed08bb"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-pr-freeze-body.md",
+    "destination": "supplement/tmp/veritrail-pr-freeze-body.md",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 885,
+    "sha256": "42f982f63c660de2baede24cdd9c660e24147e8102134f96183c14d21b4395ba"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-pr-parse-gate-contract.md",
+    "destination": "supplement/tmp/veritrail-pr-parse-gate-contract.md",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 1423,
+    "sha256": "d45c4d6662bb55f65ea555a6d4af0e3dddb35715ef5fd1806a0a4be186aadd03"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-pr176-body.md",
+    "destination": "supplement/tmp/veritrail-pr176-body.md",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 1383,
+    "sha256": "2b2df577da6f7ebf809ddbbd6c3b78be891e4ddc702976f90f7ca905bb5851b6"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-private-classifier-auth-final-readback-ad52dbb/check_public_bytes.py",
+    "destination": "supplement/tmp/veritrail-private-classifier-auth-final-readback-ad52dbb/check_public_bytes.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 1760,
+    "sha256": "ebd51a776e35365dabf333a886b54c9a4e0d6b5be18952f67e6311ed7005a37f"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-private-classifier-auth-final-readback-ad52dbb/prepare_environment_evidence.py",
+    "destination": "supplement/tmp/veritrail-private-classifier-auth-final-readback-ad52dbb/prepare_environment_evidence.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 3351,
+    "sha256": "4420eda811a7090722ee70429687d4c3ae61eb969f8049789ac07b11dbd49b5d"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-private-classifier-auth-final-readback-ad52dbb/run_readback.py",
+    "destination": "supplement/tmp/veritrail-private-classifier-auth-final-readback-ad52dbb/run_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 7586,
+    "sha256": "9e1f6102f6ee41cb449de6b449ea01a228b1fd0dfef0c828ace2eb0d392ee4cd"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-private-classifier-auth-final-readback-ad52dbb/verify_readbacks.py",
+    "destination": "supplement/tmp/veritrail-private-classifier-auth-final-readback-ad52dbb/verify_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 16840,
+    "sha256": "951e1f13b2c19ee84fc3f8503a7eb0234821f1a77ca839e872b20a2b3fa072c4"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-q0-final-readback-5c9462a-runner.py",
+    "destination": "supplement/tmp/veritrail-q0-final-readback-5c9462a-runner.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 1264,
+    "sha256": "b72404760aa1d42fb64502980ed113e37d7bad5a79e0c2aec73139fbd095fa12"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-q0-recovery-readback-c2f488e-runner.py",
+    "destination": "supplement/tmp/veritrail-q0-recovery-readback-c2f488e-runner.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 1263,
+    "sha256": "241c75ced1354b4447b1f0e98d52953fcd24cf41cee2c8275307c0d2bc9259b6"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-admission-audit-readback-assets-1ffc449/run_public_render_readback.py",
+    "destination": "supplement/tmp/veritrail-r1-admission-audit-readback-assets-1ffc449/run_public_render_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 8369,
+    "sha256": "244521ac614b262342bbe7ed6e75331e75aa1e0014225308a4c3609cba9ac3c5"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-admission-audit-readback-assets-1ffc449/run_r1_admission_audit_paired_readback.py",
+    "destination": "supplement/tmp/veritrail-r1-admission-audit-readback-assets-1ffc449/run_r1_admission_audit_paired_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 6043,
+    "sha256": "9727104c246da962a66777f4d1240d660677f888228f064b00bc628ac48e0cd3"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-admission-audit-readback-assets-1ffc449/verify_r1_admission_audit_readbacks.py",
+    "destination": "supplement/tmp/veritrail-r1-admission-audit-readback-assets-1ffc449/verify_r1_admission_audit_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 10476,
+    "sha256": "bae76b75c599abbed8923773c242a3950f99ebb5544195f8ce861fd94520a52f"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-admission-contract-freeze-readback-assets-f307f2b/run_r1_admission_freeze_paired_readback.py",
+    "destination": "supplement/tmp/veritrail-r1-admission-contract-freeze-readback-assets-f307f2b/run_r1_admission_freeze_paired_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 6116,
+    "sha256": "f4d39a19ee2e7e1ddb1674eccc1692e1bd8df2a512a6ee00edca82d8d714ec76"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-admission-contract-freeze-readback-assets-f307f2b/run_r1_admission_freeze_public_render_readback.py",
+    "destination": "supplement/tmp/veritrail-r1-admission-contract-freeze-readback-assets-f307f2b/run_r1_admission_freeze_public_render_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 8399,
+    "sha256": "b49aa299cd62c4596a5c896f0e95d33da4af7f7cb2f1bcdf6eb55ab830d52e32"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-admission-contract-freeze-readback-assets-f307f2b/verify_r1_admission_freeze_readbacks.py",
+    "destination": "supplement/tmp/veritrail-r1-admission-contract-freeze-readback-assets-f307f2b/verify_r1_admission_freeze_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 20429,
+    "sha256": "5168714cc8755de523565364bc5b6002722db8d8fab97af7f9bc5e361a55eac3"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-admission-contract-readback-assets-9299c24/run_public_render_readback.py",
+    "destination": "supplement/tmp/veritrail-r1-admission-contract-readback-assets-9299c24/run_public_render_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 8369,
+    "sha256": "244521ac614b262342bbe7ed6e75331e75aa1e0014225308a4c3609cba9ac3c5"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-admission-contract-readback-assets-9299c24/run_r1_admission_audit_paired_readback.py",
+    "destination": "supplement/tmp/veritrail-r1-admission-contract-readback-assets-9299c24/run_r1_admission_audit_paired_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 6043,
+    "sha256": "9727104c246da962a66777f4d1240d660677f888228f064b00bc628ac48e0cd3"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-admission-contract-readback-assets-9299c24/run_r1_admission_contract_paired_readback.py",
+    "destination": "supplement/tmp/veritrail-r1-admission-contract-readback-assets-9299c24/run_r1_admission_contract_paired_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 6040,
+    "sha256": "d0955b584728f0a4be887bbb2a3380c95ac62a597311078f38bd1e4bd2efc13f"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-admission-contract-readback-assets-9299c24/run_r1_admission_contract_public_render_readback.py",
+    "destination": "supplement/tmp/veritrail-r1-admission-contract-readback-assets-9299c24/run_r1_admission_contract_public_render_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 8366,
+    "sha256": "c9082e6e0feb3641f1569dd466209f247bb3c99e0183e0c3390aa179c9e2bbdc"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-admission-contract-readback-assets-9299c24/verify_r1_admission_audit_readbacks.py",
+    "destination": "supplement/tmp/veritrail-r1-admission-contract-readback-assets-9299c24/verify_r1_admission_audit_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 10476,
+    "sha256": "bae76b75c599abbed8923773c242a3950f99ebb5544195f8ce861fd94520a52f"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-admission-contract-readback-assets-9299c24/verify_r1_admission_contract_readbacks.py",
+    "destination": "supplement/tmp/veritrail-r1-admission-contract-readback-assets-9299c24/verify_r1_admission_contract_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 19902,
+    "sha256": "806b1c2b6562d251e21844e3656a114e466f4447dde1bf6847fdaa462671d0cb"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-admission-final-freeze-readback-assets-54046c7/run_r1_admission_final_freeze_readback.py",
+    "destination": "supplement/tmp/veritrail-r1-admission-final-freeze-readback-assets-54046c7/run_r1_admission_final_freeze_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 7247,
+    "sha256": "24254592ba5e2521c534f33d3566b3d13c260039c263388b8424eca47110a022"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-admission-final-freeze-readback-assets-54046c7/verify_r1_admission_final_freeze_readbacks.py",
+    "destination": "supplement/tmp/veritrail-r1-admission-final-freeze-readback-assets-54046c7/verify_r1_admission_final_freeze_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 19582,
+    "sha256": "86ec0d151f750ceb94237f21e99a7e66b3e721517699747f43cce6816f72d0a5"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-admission-implementation-candidate-readback-assets-bf1d941/run_r1_admission_implementation_candidate_readback.py",
+    "destination": "supplement/tmp/veritrail-r1-admission-implementation-candidate-readback-assets-bf1d941/run_r1_admission_implementation_candidate_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 7298,
+    "sha256": "743c9ffde0f9dd78f198a93d73b5859210b4617b0afffd9dfe9e991afddd8d03"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-admission-implementation-candidate-readback-assets-bf1d941/verify_r1_admission_implementation_candidate_readbacks.py",
+    "destination": "supplement/tmp/veritrail-r1-admission-implementation-candidate-readback-assets-bf1d941/verify_r1_admission_implementation_candidate_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 17991,
+    "sha256": "697503d8485bfd7fc6be3176d96a00646596054198be4ece6c3c0c25e94b4d54"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-fact-evidence-candidate-readback-a4c6360/r1_candidate_readback.py",
+    "destination": "supplement/tmp/veritrail-r1-fact-evidence-candidate-readback-a4c6360/r1_candidate_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 5723,
+    "sha256": "a47ce94471ff094ae59a4d4558ba421b17abed9b8da3ed4d3c948ac874087b07"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-fact-evidence-final-readback-7141999/r1_final_freeze_readback.py",
+    "destination": "supplement/tmp/veritrail-r1-fact-evidence-final-readback-7141999/r1_final_freeze_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 5757,
+    "sha256": "5886a28653116f966aed1e7b33fa67f8195fedfcce3ffb499af999b5e156faef"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-language-support-parse-gate-audit-476fa8c/audit_projection_worlds.py",
+    "destination": "supplement/tmp/veritrail-r1-language-support-parse-gate-audit-476fa8c/audit_projection_worlds.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 5610,
+    "sha256": "103611f30be851ed56c1f128a941879be348916f199c6bcf960418b55ebb1817"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-language-support-parse-gate-audit-476fa8c/validate_doc_candidate.py",
+    "destination": "supplement/tmp/veritrail-r1-language-support-parse-gate-audit-476fa8c/validate_doc_candidate.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 2411,
+    "sha256": "cd3c6c9fd19cb593cce3c0dd1ff99e88460f15c95272a725570aba3392a352f8"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-parse-fulfillment-audit-0c82c55/audit_parse_fulfillment.py",
+    "destination": "supplement/tmp/veritrail-r1-parse-fulfillment-audit-0c82c55/audit_parse_fulfillment.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 7486,
+    "sha256": "07448701daa0cb5621de3dea9da89f04ffe280be26faec95253410e4d8ff1ffa"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-post-admission-audit-falsifier/run_f0.py",
+    "destination": "supplement/tmp/veritrail-r1-post-admission-audit-falsifier/run_f0.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 3410,
+    "sha256": "fda9db063eae5a995907dadbbdea623e8d738d6b5ba21316de0348343941b5fb"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-post-admission-audit-falsifier/run_f1.py",
+    "destination": "supplement/tmp/veritrail-r1-post-admission-audit-falsifier/run_f1.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 2672,
+    "sha256": "7ed0df4bb784d1a5e8060ff309401b1cf1a9217a0a554f93f543d3e75abe9607"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-post-admission-audit-falsifier/run_f2.py",
+    "destination": "supplement/tmp/veritrail-r1-post-admission-audit-falsifier/run_f2.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 3926,
+    "sha256": "3dc3220113a277363b9c47376759c1ab94bfe64cb8021c7dc02da14966f1a891"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-post-admission-audit-readback-assets-6781463/run_r1_post_admission_audit_readback.py",
+    "destination": "supplement/tmp/veritrail-r1-post-admission-audit-readback-assets-6781463/run_r1_post_admission_audit_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 7272,
+    "sha256": "8c9b9f631674b1e0ebfa568a5559a1c50bc9a20e29170169581671d0e3622436"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-post-admission-audit-readback-assets-6781463/verify_r1_post_admission_audit_readbacks.py",
+    "destination": "supplement/tmp/veritrail-r1-post-admission-audit-readback-assets-6781463/verify_r1_post_admission_audit_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 14708,
+    "sha256": "7ff64dab8f042787b0faa2e7b9be00f6fff4198711e3c1a0c8e3bff5e3070a40"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-post-admission-readme-status-sync-readback-assets-0c2ab31/run_r1_post_admission_readme_status_sync_readback.py",
+    "destination": "supplement/tmp/veritrail-r1-post-admission-readme-status-sync-readback-assets-0c2ab31/run_r1_post_admission_readme_status_sync_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 7243,
+    "sha256": "66e549385835c3349ebd31e86da670103b2e3850e84bb81b112fc6a44a465419"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-post-admission-readme-status-sync-readback-assets-0c2ab31/verify_r1_post_admission_readme_status_sync_readback.py",
+    "destination": "supplement/tmp/veritrail-r1-post-admission-readme-status-sync-readback-assets-0c2ab31/verify_r1_post_admission_readme_status_sync_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 12194,
+    "sha256": "2c6647e93fb31c4a31139bfe55db93507d15591e9d5becd91bd032b486b1d65e"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-relation-freeze-readback-assets-d54ee43/verify_final_freeze_readbacks.py",
+    "destination": "supplement/tmp/veritrail-r1-relation-freeze-readback-assets-d54ee43/verify_final_freeze_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 14204,
+    "sha256": "9f96465a58322297b120cbfa091d5c42ef7f37b116f652713ccde4ec58fccc4a"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-relation-observation-audit-readback-assets-559bf9b/readback_base.py",
+    "destination": "supplement/tmp/veritrail-r1-relation-observation-audit-readback-assets-559bf9b/readback_base.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 5801,
+    "sha256": "22082bcb978c1a3655492a21b09b14cd70bd988e98d3934f47e8b866f1db1021"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-relation-observation-audit-readback-assets-559bf9b/run_observation_audit_readback.py",
+    "destination": "supplement/tmp/veritrail-r1-relation-observation-audit-readback-assets-559bf9b/run_observation_audit_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 1490,
+    "sha256": "34acf5098438bc0ab3dd60e86191373738ae9b919c4d3001ef65c0aed888b5da"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-relation-observation-audit-readback-assets-559bf9b/verify_observation_audit_readbacks.py",
+    "destination": "supplement/tmp/veritrail-r1-relation-observation-audit-readback-assets-559bf9b/verify_observation_audit_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 10657,
+    "sha256": "ea5a9eef8e1ada75382530694cf489a93d2f1be5c07c06f42a7c5eff391daa8d"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-relation-observation-contract-freeze-readback-assets-65bdfa0/readback_base.py",
+    "destination": "supplement/tmp/veritrail-r1-relation-observation-contract-freeze-readback-assets-65bdfa0/readback_base.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 5801,
+    "sha256": "22082bcb978c1a3655492a21b09b14cd70bd988e98d3934f47e8b866f1db1021"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-relation-observation-contract-freeze-readback-assets-65bdfa0/run_contract_freeze_readback.py",
+    "destination": "supplement/tmp/veritrail-r1-relation-observation-contract-freeze-readback-assets-65bdfa0/run_contract_freeze_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 1534,
+    "sha256": "f563c699d8a08be538660f8493dbd946c6aaf9b16550bda2cf2e3f3089ee9d09"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-relation-observation-contract-freeze-readback-assets-65bdfa0/verify_contract_freeze_readbacks.py",
+    "destination": "supplement/tmp/veritrail-r1-relation-observation-contract-freeze-readback-assets-65bdfa0/verify_contract_freeze_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 11975,
+    "sha256": "59fbfdbb18a42977799654db782170364aa3acb1590063f7f77fc4d80a163b14"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-relation-observation-contract-readback-assets-bc495eb/readback_base.py",
+    "destination": "supplement/tmp/veritrail-r1-relation-observation-contract-readback-assets-bc495eb/readback_base.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 5801,
+    "sha256": "22082bcb978c1a3655492a21b09b14cd70bd988e98d3934f47e8b866f1db1021"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-relation-observation-contract-readback-assets-bc495eb/run_contract_candidate_readback.py",
+    "destination": "supplement/tmp/veritrail-r1-relation-observation-contract-readback-assets-bc495eb/run_contract_candidate_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 1520,
+    "sha256": "22e09e6ea989cdca0005353ac201fcde583e086858f50c4514168b86bbdac438"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-relation-observation-contract-readback-assets-bc495eb/verify_contract_candidate_readbacks.py",
+    "destination": "supplement/tmp/veritrail-r1-relation-observation-contract-readback-assets-bc495eb/verify_contract_candidate_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 11296,
+    "sha256": "40b82f0a1a45661a271ae76eb61615b6f8c190d3e3047fe2ec87dc04463e23d5"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-relation-observation-implementation-readback-assets-49b7cbc/run_implementation_candidate_readback.py",
+    "destination": "supplement/tmp/veritrail-r1-relation-observation-implementation-readback-assets-49b7cbc/run_implementation_candidate_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 6277,
+    "sha256": "22a8070fc9a99620251fa46559185e3765cafb863c273d292efbf430458ad567"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-relation-observation-implementation-readback-assets-49b7cbc/verify_implementation_candidate_readbacks.py",
+    "destination": "supplement/tmp/veritrail-r1-relation-observation-implementation-readback-assets-49b7cbc/verify_implementation_candidate_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 18731,
+    "sha256": "f9227fc35d4d84537e4509008a5db282492fa4b10b2917b958d3b8faa85ef04b"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-relation-observation-qualification-freeze-readback-assets-672a1c1/run_freeze_publication_readback.py",
+    "destination": "supplement/tmp/veritrail-r1-relation-observation-qualification-freeze-readback-assets-672a1c1/run_freeze_publication_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 6271,
+    "sha256": "9a6b291a100592e4c332482652902d6afc4bef49ce7c4cfa9a6ed1e4e3e4c0c8"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-relation-observation-qualification-freeze-readback-assets-672a1c1/verify_freeze_publication_readbacks.py",
+    "destination": "supplement/tmp/veritrail-r1-relation-observation-qualification-freeze-readback-assets-672a1c1/verify_freeze_publication_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 13132,
+    "sha256": "8773502477dc74097180b1b4aa8dd5d490d62d31ee58e6186ff1f6d8559d5932"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-relation-pr-body.md",
+    "destination": "supplement/tmp/veritrail-r1-relation-pr-body.md",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 4068,
+    "sha256": "848c0a7eecb4aafdf54ce704fe14bace37a6806d3ab5be0e001b4b4339040857"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-relation-readback-assets-eb75d36/aggregate_candidate_gate.py",
+    "destination": "supplement/tmp/veritrail-r1-relation-readback-assets-eb75d36/aggregate_candidate_gate.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 4641,
+    "sha256": "5fddcd34dc01b4b626e1d45b56c17d246939e7339bbea8414702367b812359c6"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-relation-readback-assets-eb75d36/diagnose_response_stage.py",
+    "destination": "supplement/tmp/veritrail-r1-relation-readback-assets-eb75d36/diagnose_response_stage.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 5002,
+    "sha256": "e773c4688d502009575148f661bf469027f6b2b0bccdc9f2b3ae4274120313ab"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-relation-readback-assets-eb75d36/pr-158-body.md",
+    "destination": "supplement/tmp/veritrail-r1-relation-readback-assets-eb75d36/pr-158-body.md",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 1151,
+    "sha256": "5b187f83e040e0f6e49931147e527cb9e55ab1f3be295827f6e3b9434afc2fd6"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-relation-readback-assets-eb75d36/validate_final_publication_docs.py",
+    "destination": "supplement/tmp/veritrail-r1-relation-readback-assets-eb75d36/validate_final_publication_docs.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 2890,
+    "sha256": "5fa5145151b90bff72d6a337ac0eab004664d3bb1e242e7f1a9d2bfefbe7c4f9"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-review-slice-contract-freeze-readback-assets-85ea4be/run_r1_review_slice_contract_freeze_render_diagnostic.py",
+    "destination": "supplement/tmp/veritrail-r1-review-slice-contract-freeze-readback-assets-85ea4be/run_r1_review_slice_contract_freeze_render_diagnostic.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 8410,
+    "sha256": "fb7239e0bec59d70abebd60c3fdbbfe96f00a7a0a1601a91e1da8feb73e1af5d"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-review-slice-contract-freeze-readback-assets-85ea4be/run_r1_review_slice_input_obligation_contract_freeze_readback.py",
+    "destination": "supplement/tmp/veritrail-r1-review-slice-contract-freeze-readback-assets-85ea4be/run_r1_review_slice_input_obligation_contract_freeze_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 7367,
+    "sha256": "0b03edd2affb01a84fe854eb2c6533ffdc3eaccc4540168a9b42f3e76176ac49"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-review-slice-contract-freeze-readback-assets-85ea4be/verify_r1_review_slice_input_obligation_contract_freeze_readbacks.py",
+    "destination": "supplement/tmp/veritrail-r1-review-slice-contract-freeze-readback-assets-85ea4be/verify_r1_review_slice_input_obligation_contract_freeze_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 25681,
+    "sha256": "bbe490d00991aaf73dddd6430afee7379b9569acd53f6732ddf564e30dec3a8f"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-review-slice-input-obligation-contract-readback-assets-adbf2e5/run_r1_review_slice_input_obligation_contract_readback.py",
+    "destination": "supplement/tmp/veritrail-r1-review-slice-input-obligation-contract-readback-assets-adbf2e5/run_r1_review_slice_input_obligation_contract_readback.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 7321,
+    "sha256": "6583c3cc8c13b419b6d49941768615d8248611b62e9db59409ea7b7680d69290"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-review-slice-input-obligation-contract-readback-assets-adbf2e5/verify_r1_review_slice_input_obligation_contract_readbacks.py",
+    "destination": "supplement/tmp/veritrail-r1-review-slice-input-obligation-contract-readback-assets-adbf2e5/verify_r1_review_slice_input_obligation_contract_readbacks.py",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 14983,
+    "sha256": "74695e1fb5f81af8f533e656f8fa1eb6da7d42f3cc5e4c2f43c90466a8c8210b"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-whole-local-whole-2026-09-15.md",
+    "destination": "supplement/tmp/veritrail-whole-local-whole-2026-09-15.md",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 7836,
+    "sha256": "6b86c10c120ad36f412fa916fc3b85913bf6179604fafff28a70d8dfec9204bb"
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-working-method-pr-body.md",
+    "destination": "supplement/tmp/veritrail-working-method-pr-body.md",
+    "status": "outside-git",
+    "base_commit": null,
+    "bytes": 1016,
+    "sha256": "103af4c6a2bf93f953aa5550fd0fcfdfb485a02849d0b9e6bef24ddc51ae6075"
+  }
+]
