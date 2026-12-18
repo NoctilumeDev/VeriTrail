@@ -33,22 +33,25 @@ See the repository-level contracts before using or changing these capabilities:
 
 ## Stable distribution
 
-Version `0.1.0` remains the current published, immutable, non-Latest GitHub
-Release until the separately qualified `0.1.1` maintenance publication closes:
+Version `0.1.1` is published as an independent, non-Latest GitHub Release.
+The release and download records are preserved in
+[doc445](../../docs/445-r1-github-evidence-0-1-1-public-release-readback-facts.md);
+[doc446 §3](../../docs/446-r1-picomatch-advisory-withdrawal-workbench-audit-readback-qualification-recovery.md#3-public-011-产品坐标已经形成并冻结)
+records the subsequent qualification closure. Version `0.1.0` remains available
+as immutable release history:
 
+- [GitHub Evidence Plugin 0.1.1](https://github.com/NoctilumeDev/VeriTrail/releases/tag/github-evidence-v0.1.1)
 - [GitHub Evidence Plugin 0.1.0](https://github.com/NoctilumeDev/VeriTrail/releases/tag/github-evidence-v0.1.0)
 
-The current source tree is the `0.1.1` release-preparation candidate. It restores
+The `0.1.1` maintenance source restores
 merged-commit provenance for GitHub REST API `2026-03-10`, strengthens Check Run
 identity, and aligns P1/P2 implementation provenance with the maintenance distribution
 without changing normalization semantics or the immutable `0.1.0` release artifacts.
-It is not a public `0.1.1` coordinate until the protected tag, non-Latest Release,
-anonymous downloads, dual-Python installed-product matrix, and independent release-facts
-publication all close. Commit-scoped Check Run evidence is not workflow-attempt evidence,
+Commit-scoped Check Run evidence is not workflow-attempt evidence,
 and the plugin does not infer an Actions artifact's producer job or attempt from its run
 association.
 
-The candidate's implementation versions are deliberately provenance only.
+The implementation versions are deliberately provenance only.
 `github-rest-facts/0.3` and `github-public-render-facts/0.1` remain the frozen
 normalization semantics, and direct regression vectors require the same normalized
 facts to retain the same `facts_digest` while the Evidence artifact identity changes
