@@ -1,0 +1,74 @@
+[
+  {
+    "path": "C:/Users/lenovo/.codex/worktrees/r1-workbench-picomatch-maintenance/VeriTrail/web/package-lock.json",
+    "destination": "r1-workbench-picomatch-maintenance/web/package-lock.json",
+    "base_commit": "8a9233582a519760e2c3008e6d8e1324442ba687",
+    "branch": "refs/heads/codex/r1-workbench-picomatch-advisory-maintenance",
+    "status": " M",
+    "sha256": "42498372ac5a1646388b29f8aa92eddf3bbe1c9f3f6ab96c72a1f3272e89033c",
+    "bytes": 172812
+  },
+  {
+    "path": "C:/Users/lenovo/.codex/worktrees/r1-workbench-picomatch-maintenance/VeriTrail/web/package.json",
+    "destination": "r1-workbench-picomatch-maintenance/web/package.json",
+    "base_commit": "8a9233582a519760e2c3008e6d8e1324442ba687",
+    "branch": "refs/heads/codex/r1-workbench-picomatch-advisory-maintenance",
+    "status": " M",
+    "sha256": "997e70d905fa2e22bbd4f78c77a30c6af22f46d95ffe88f12930a1b368c4699f",
+    "bytes": 1018
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-relation-candidate-readback-eb75d36/scripts/r1_relation_candidate_readback_probe.py",
+    "destination": "veritrail-r1-relation-candidate-readback-eb75d36/scripts/r1_relation_candidate_readback_probe.py",
+    "base_commit": "eb75d360b828fd45007be9f94892e4101af27e50",
+    "branch": null,
+    "status": "??",
+    "sha256": "4ed3f336c2de104f92bdfe68acdcc678413496b6a978da185af1b30745003b5a",
+    "bytes": 15614
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-relation-freeze-readback-d54ee43/scripts/r1_relation_freeze_readback_probe.py",
+    "destination": "veritrail-r1-relation-freeze-readback-d54ee43/scripts/r1_relation_freeze_readback_probe.py",
+    "base_commit": "d54ee43170779f54ec88b9839ad80d48056aa033",
+    "branch": null,
+    "status": "??",
+    "sha256": "d73beed516d12043110817bc0728d54697d74eb556147617398311e7a54cf918",
+    "bytes": 15639
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-r1-relation-observation-implementation-readback-49b7cbc/scripts/r1_relation_candidate_readback_probe.py",
+    "destination": "veritrail-r1-relation-observation-implementation-readback-49b7cbc/scripts/r1_relation_candidate_readback_probe.py",
+    "base_commit": "49b7cbc877049377f78f2c845db75ad89ec189a1",
+    "branch": null,
+    "status": "??",
+    "sha256": "4ed3f336c2de104f92bdfe68acdcc678413496b6a978da185af1b30745003b5a",
+    "bytes": 15614
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-v0122-host-socket-diagnostic/src/veritrail/browser.py",
+    "destination": "veritrail-v0122-host-socket-diagnostic/src/veritrail/browser.py",
+    "base_commit": "f961930ae1e69d7d88849fa2b0d40befb3e94c89",
+    "branch": null,
+    "status": " M",
+    "sha256": "22a968126f0b14e8e781b7397ead45fe18519dfee668d866953b6fa18bbf2abf",
+    "bytes": 27860
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-v0122-host-socket-diagnostic/tests/test_browser_evidence.py",
+    "destination": "veritrail-v0122-host-socket-diagnostic/tests/test_browser_evidence.py",
+    "base_commit": "f961930ae1e69d7d88849fa2b0d40befb3e94c89",
+    "branch": null,
+    "status": " M",
+    "sha256": "a61e29ef9e9db54f8dcf32819a1901c452c3a7ef37c9b17318bfb72e688febc8",
+    "bytes": 18074
+  },
+  {
+    "path": "C:/Users/lenovo/Desktop/GitHubProjects/tmp/veritrail-v0123-release-coordinate-diagnostic/src/veritrail/browser.py",
+    "destination": "veritrail-v0123-release-coordinate-diagnostic/src/veritrail/browser.py",
+    "base_commit": "f961930ae1e69d7d88849fa2b0d40befb3e94c89",
+    "branch": null,
+    "status": " M",
+    "sha256": "22a968126f0b14e8e781b7397ead45fe18519dfee668d866953b6fa18bbf2abf",
+    "bytes": 27860
+  }
+]
